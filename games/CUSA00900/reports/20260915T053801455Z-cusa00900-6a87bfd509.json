@@ -3,7 +3,7 @@
   "reportId": "20260915T053801455Z-cusa00900-6a87bfd509",
   "cusaId": "CUSA00900",
   "testedAt": "2026-09-15T05:38:03.217645Z",
-  "status": "ingame",
+  "status": "nothing",
   "release": {
     "tag": "v0.2.1",
     "commit": "28d2a1628ed533e3e52dda87287edbae0dcb9088"
