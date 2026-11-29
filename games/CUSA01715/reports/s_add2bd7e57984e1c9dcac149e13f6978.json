@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_add2bd7e57984e1c9dcac149e13f6978",
+  "cusaId": "CUSA01715",
+  "testedAt": "2026-11-29T18:54:24.077219Z",
+  "status": "ingame",
+  "game": {
+    "version": "01.02",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "samsung",
+    "model": "SM-S931B",
+    "socId": "sm8750",
+    "socName": "Snapdragon 8 Elite",
+    "gpu": "Adreno 830",
+    "androidVersion": "17",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "turnip-ee5dda7a5c67966f",
+    "type": "turnip",
+    "name": "Turnip mojo-26.1 v2",
+    "version": "mojo-26.1-v2",
+    "build": "ee5dda7a5c67966f",
+    "source": "JICA98/bachata-s4-drivers mojo-26.1-v2"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": true,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 2,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "general.big_core_affinity": true,
+      "gpu.readbacks_mode": 2
+    },
+    "driverId": "turnip-ee5dda7a5c67966f",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "PERFORMANCE",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": true,
+    "maliGpuOptimizations": false
+  },
+  "patches": [
+    {
+      "id": "disable-bloom",
+      "preset": "mobile-performance",
+      "revision": "2026.11.28.9447706269968809261"
+    },
+    {
+      "id": "disable-depth-of-field",
+      "preset": "mobile-performance",
+      "revision": "2026.11.28.9447706269968809261"
+    },
+    {
+      "id": "disable-dynamic-shadows",
+      "preset": "mobile-performance",
+      "revision": "2026.11.28.9447706269968809261"
+    },
+    {
+      "id": "disable-motion-blur",
+      "preset": "mobile-performance",
+      "revision": "2026.11.28.9447706269968809261"
+    },
+    {
+      "id": "disable-soft-particles",
+      "preset": "mobile-performance",
+      "revision": "2026.11.28.9447706269968809261"
+    },
+    {
+      "id": "disable-ssao",
+      "preset": "mobile-performance",
+      "revision": "2026.11.28.9447706269968809261"
+    },
+    {
+      "id": "resolution-patch-1920x1080",
+      "preset": "mobile-performance",
+      "revision": "2026.11.28.9447706269968809261"
+    },
+    {
+      "id": "skip-any-video-with-x-button",
+      "preset": "mobile-performance",
+      "revision": "2026.11.28.9447706269968809261"
+    },
+    {
+      "id": "skip-intro",
+      "preset": "mobile-performance",
+      "revision": "2026.11.28.9447706269968809261"
+    }
+  ],
+  "result": {
+    "summary": "God of War III Remastered: Hera's  glitch",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-4d4cc3f796fb"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "performance": {
+    "nativeAverageFps": 23.84,
+    "testDurationSeconds": 180,
+    "framePacing": "stuttery",
+    "nativeOnePercentLowFps": 14.4
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA01715/s_add2bd7e57984e1c9dcac149e13f6978/screenshots/01.webp",
+        "sha256": "8721e157fbd892657d033f981e17ca17749653f21fde93a332046e1a7eb19ef5",
+        "caption": "God of War III Remastered — capture 1 · 2026-11-29T18:54:24.043Z"
+      },
+      {
+        "path": "assets/CUSA01715/s_add2bd7e57984e1c9dcac149e13f6978/screenshots/02.webp",
+        "sha256": "daef6b463563d50ea2099be4fcec79110280d7a357c4f6212a7380eaf9f7baf2",
+        "caption": "God of War III Remastered — capture 2 · 2026-11-29T18:55:25.571Z"
+      },
+      {
+        "path": "assets/CUSA01715/s_add2bd7e57984e1c9dcac149e13f6978/screenshots/03.webp",
+        "sha256": "8b382eccc2b2bf1d6f17aa7dc10f0fb4830a0f30da8efbaa3b5067527941725c",
+        "caption": "God of War III Remastered — capture 3 · 2026-11-29T18:56:51.247Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA01715/s_add2bd7e57984e1c9dcac149e13f6978/logs/01-application.log.gz",
+        "sha256": "8936affa874047cc2821dcc4bc19fd4b817203739fe655f788574dc4798259f3",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA01715/s_add2bd7e57984e1c9dcac149e13f6978/logs/02-shadps4.log.gz",
+        "sha256": "21226ea90023122106c780375447c2b2f1a79f39530b0300f6a95f3b34fddb85",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
