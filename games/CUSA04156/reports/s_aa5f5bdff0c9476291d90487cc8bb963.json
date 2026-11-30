@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_aa5f5bdff0c9476291d90487cc8bb963",
+  "cusaId": "CUSA04156",
+  "testedAt": "2026-11-30T09:22:56.519278Z",
+  "status": "boots",
+  "game": {
+    "version": "01.00",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "samsung",
+    "model": "SM-S928B",
+    "socId": "sm8650",
+    "socName": "SM8650",
+    "gpu": "Unknown",
+    "androidVersion": "17",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "turnip-ee5dda7a5c67966f",
+    "type": "turnip",
+    "name": "Turnip mojo-26.1 v2",
+    "version": "26.1.0",
+    "build": "ee5dda7a5c67966f",
+    "source": "JICA98/bachata-s4-drivers mojo-26.1-v2"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-ee5dda7a5c67966f",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "DEFAULT",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": true
+  },
+  "patches": [],
+  "result": {
+    "summary": "METAL SLUG™ ANTHOLOGY: observed boots during this test session.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-27ae40b0cd28"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA04156/s_aa5f5bdff0c9476291d90487cc8bb963/screenshots/01.webp",
+        "sha256": "dbf4d96a2061191d91658adb1f34aec339a9ce70e5245e454836c80801870fd3",
+        "caption": "METAL SLUG™ ANTHOLOGY — capture 1 · 2026-11-30T09:22:56.340Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA04156/s_aa5f5bdff0c9476291d90487cc8bb963/logs/01-application.log.gz",
+        "sha256": "568ac62de72d7c7d8705501a83f877ee48e4c34f4d6c427014ba9a9589e0db65",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA04156/s_aa5f5bdff0c9476291d90487cc8bb963/logs/02-shadps4.log.gz",
+        "sha256": "6fc88951cafff66e965c57b595641fdd3a04aba50185cb16dfa9243c0b3a03f9",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
