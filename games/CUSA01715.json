@@ -8,19 +8,19 @@
     "publisher": "Unknown"
   },
   "general": {
-    "score": 69,
+    "score": 75,
     "status": "ingame",
-    "confidence": "high",
-    "reportCount": 21,
-    "testerCount": 21,
-    "deviceCount": 19,
-    "releaseTag": "v0.2.5",
-    "hasCurrentReports": false,
+    "confidence": "low",
+    "reportCount": 1,
+    "testerCount": 1,
+    "deviceCount": 1,
+    "releaseTag": "v0.2.7",
+    "hasCurrentReports": true,
     "performance": {
-      "min": 11.91,
-      "max": 78.56,
-      "average": 36.04,
-      "sampleCount": 20
+      "min": 23.84,
+      "max": 23.84,
+      "average": 23.84,
+      "sampleCount": 1
     }
   },
   "socs": {
@@ -1314,35 +1314,36 @@
       }
     },
     "sm8750": {
-      "score": 65,
+      "score": 75,
       "status": "ingame",
-      "confidence": "medium",
-      "reportCount": 3,
-      "testerCount": 3,
-      "deviceCount": 3,
-      "releaseTag": "v0.2.5",
-      "hasCurrentReports": false,
+      "confidence": "low",
+      "reportCount": 1,
+      "testerCount": 1,
+      "deviceCount": 1,
+      "releaseTag": "v0.2.7",
+      "hasCurrentReports": true,
       "performance": {
-        "min": 43.54,
-        "max": 59.94,
-        "average": 53.84,
-        "sampleCount": 3
+        "min": 23.84,
+        "max": 23.84,
+        "average": 23.84,
+        "sampleCount": 1
       },
       "recommendedSetup": {
         "label": "known-working",
-        "reportId": "s_0d6eff03abdd4889aaece674ffecbef3",
+        "reportId": "s_add2bd7e57984e1c9dcac149e13f6978",
         "supportingReports": 1,
         "supportingTesters": 1,
         "driver": {
           "id": "turnip-ee5dda7a5c67966f",
           "type": "turnip",
           "name": "Turnip mojo-26.1 v2",
-          "version": "26.1.0",
+          "version": "mojo-26.1-v2",
           "build": "ee5dda7a5c67966f"
         },
         "config": {
           "requiredOverrides": {
-            "gpu.readbacks_mode": 0
+            "general.big_core_affinity": true,
+            "gpu.readbacks_mode": 2
           },
           "driverId": "turnip-ee5dda7a5c67966f",
           "guestBackend": "FEX",
@@ -1354,24 +1355,49 @@
         },
         "patches": [
           {
+            "id": "disable-bloom",
+            "preset": "mobile-performance",
+            "revision": "2026.11.28.9447706269968809261"
+          },
+          {
+            "id": "disable-depth-of-field",
+            "preset": "mobile-performance",
+            "revision": "2026.11.28.9447706269968809261"
+          },
+          {
             "id": "disable-dynamic-shadows",
-            "revision": "2026.10.14.11637158210346386359"
+            "preset": "mobile-performance",
+            "revision": "2026.11.28.9447706269968809261"
           },
           {
             "id": "disable-motion-blur",
-            "revision": "2026.10.14.11637158210346386359"
+            "preset": "mobile-performance",
+            "revision": "2026.11.28.9447706269968809261"
+          },
+          {
+            "id": "disable-soft-particles",
+            "preset": "mobile-performance",
+            "revision": "2026.11.28.9447706269968809261"
           },
           {
             "id": "disable-ssao",
-            "revision": "2026.10.14.11637158210346386359"
+            "preset": "mobile-performance",
+            "revision": "2026.11.28.9447706269968809261"
           },
           {
-            "id": "resolution-patch-960x540",
-            "revision": "2026.10.14.11637158210346386359"
+            "id": "resolution-patch-1920x1080",
+            "preset": "mobile-performance",
+            "revision": "2026.11.28.9447706269968809261"
+          },
+          {
+            "id": "skip-any-video-with-x-button",
+            "preset": "mobile-performance",
+            "revision": "2026.11.28.9447706269968809261"
           },
           {
             "id": "skip-intro",
-            "revision": "2026.10.14.11637158210346386359"
+            "preset": "mobile-performance",
+            "revision": "2026.11.28.9447706269968809261"
           }
         ]
       }
@@ -1563,8 +1589,129 @@
       "sm8850p"
     ]
   },
-  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA01715/s_0d6eff03abdd4889aaece674ffecbef3/screenshots/03.webp",
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA01715/s_add2bd7e57984e1c9dcac149e13f6978/screenshots/03.webp",
   "reports": [
+    {
+      "reportId": "s_add2bd7e57984e1c9dcac149e13f6978",
+      "schemaVersion": 2,
+      "testedAt": "2026-11-29T18:54:24.077219Z",
+      "status": "ingame",
+      "release": {
+        "tag": "v0.2.7",
+        "commit": "d61255db14c114885c2922880938081859c66415"
+      },
+      "gameVersion": "01.02",
+      "device": {
+        "manufacturer": "samsung",
+        "model": "SM-S931B",
+        "socId": "sm8750",
+        "socName": "Snapdragon 8 Elite",
+        "gpu": "Adreno 830",
+        "androidVersion": "17",
+        "ramBucketGb": 12
+      },
+      "driver": {
+        "id": "turnip-ee5dda7a5c67966f",
+        "type": "turnip",
+        "name": "Turnip mojo-26.1 v2",
+        "version": "mojo-26.1-v2",
+        "build": "ee5dda7a5c67966f"
+      },
+      "config": {
+        "requiredOverrides": {
+          "general.big_core_affinity": true,
+          "gpu.readbacks_mode": 2
+        },
+        "driverId": "turnip-ee5dda7a5c67966f",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "OFF",
+        "fexPreset": "PERFORMANCE",
+        "adrenoTurboMode": true,
+        "bigCoreAffinity": true,
+        "maliGpuOptimizations": false
+      },
+      "patches": [
+        {
+          "id": "disable-bloom",
+          "preset": "mobile-performance",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "disable-depth-of-field",
+          "preset": "mobile-performance",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "disable-dynamic-shadows",
+          "preset": "mobile-performance",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "disable-motion-blur",
+          "preset": "mobile-performance",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "disable-soft-particles",
+          "preset": "mobile-performance",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "disable-ssao",
+          "preset": "mobile-performance",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "resolution-patch-1920x1080",
+          "preset": "mobile-performance",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "skip-any-video-with-x-button",
+          "preset": "mobile-performance",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "skip-intro",
+          "preset": "mobile-performance",
+          "revision": "2026.11.28.9447706269968809261"
+        }
+      ],
+      "performance": {
+        "nativeAverageFps": 23.84,
+        "nativeOnePercentLowFps": 14.4,
+        "outputAverageFps": null,
+        "testDurationSeconds": 180,
+        "framePacing": "stuttery"
+      },
+      "result": {
+        "summary": "God of War III Remastered: Hera's  glitch",
+        "notes": "",
+        "issues": []
+      },
+      "contributor": {
+        "publicId": "tester-4d4cc3f796fb",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.7"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA01715/s_add2bd7e57984e1c9dcac149e13f6978/screenshots/01.webp",
+          "caption": "God of War III Remastered — capture 1 · 2026-11-29T18:54:24.043Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA01715/s_add2bd7e57984e1c9dcac149e13f6978/screenshots/02.webp",
+          "caption": "God of War III Remastered — capture 2 · 2026-11-29T18:55:25.571Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA01715/s_add2bd7e57984e1c9dcac149e13f6978/screenshots/03.webp",
+          "caption": "God of War III Remastered — capture 3 · 2026-11-29T18:56:51.247Z"
+        }
+      ]
+    },
     {
       "reportId": "s_0d6eff03abdd4889aaece674ffecbef3",
       "schemaVersion": 2,

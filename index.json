@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T07:42:19Z",
+  "generatedAt": "2026-11-30T03:21:54Z",
   "currentRelease": "v0.2.7",
   "gameCount": 139,
   "games": [
@@ -683,26 +683,26 @@
       "cusaId": "CUSA01715",
       "title": "God of War III Remastered",
       "general": {
-        "score": 69,
+        "score": 75,
         "status": "ingame",
-        "confidence": "high",
-        "reportCount": 21,
-        "testerCount": 21,
-        "deviceCount": 19,
-        "releaseTag": "v0.2.5",
-        "hasCurrentReports": false,
+        "confidence": "low",
+        "reportCount": 1,
+        "testerCount": 1,
+        "deviceCount": 1,
+        "releaseTag": "v0.2.7",
+        "hasCurrentReports": true,
         "performance": {
-          "min": 11.91,
-          "max": 78.56,
-          "average": 36.04,
-          "sampleCount": 20
+          "min": 23.84,
+          "max": 23.84,
+          "average": 23.84,
+          "sampleCount": 1
         }
       },
-      "reportCount": 89,
+      "reportCount": 90,
       "socCount": 27,
-      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA01715/s_0d6eff03abdd4889aaece674ffecbef3/screenshots/03.webp",
+      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA01715/s_add2bd7e57984e1c9dcac149e13f6978/screenshots/03.webp",
       "latestStatus": "ingame",
-      "latestTestedAt": "2026-11-17T02:51:41.888094Z"
+      "latestTestedAt": "2026-11-29T18:54:24.077219Z"
     },
     {
       "cusaId": "CUSA01716",
