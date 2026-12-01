@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_02e51fd9b0544cbfa66734df99b3a7bd",
+  "cusaId": "CUSA00785",
+  "testedAt": "2026-12-01T14:53:33.296916Z",
+  "status": "ingame",
+  "game": {
+    "version": "01.02",
+    "region": "North America"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "LENOVO",
+    "model": "TB321FU",
+    "socId": "sm8650",
+    "socName": "SM8650",
+    "gpu": "Unknown",
+    "androidVersion": "15",
+    "ramBucketGb": 16
+  },
+  "driver": {
+    "id": "turnip-1b594cbce6b01618",
+    "type": "turnip",
+    "name": "Turnip main 27.0-devel glibc (f2ccbe6)",
+    "version": "26.99.99",
+    "build": "1b594cbce6b01618",
+    "source": "local/mesa-main-27 main-27.0-f2ccbe6"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-1b594cbce6b01618",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "LSFG_2X",
+    "fexPreset": "PERFORMANCE",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [
+    {
+      "id": "16-9-aspect-ratio-full-screen",
+      "revision": "2026.11.28.9447706269968809261"
+    },
+    {
+      "id": "60-fps-unlock",
+      "revision": "2026.11.28.9447706269968809261"
+    },
+    {
+      "id": "disable-cloth-simulation",
+      "revision": "2026.11.28.9447706269968809261"
+    },
+    {
+      "id": "resolution-360p-ultra-performance",
+      "revision": "2026.11.28.9447706269968809261"
+    },
+    {
+      "id": "resolution-540p-extreme-performance",
+      "revision": "2026.11.28.9447706269968809261"
+    },
+    {
+      "id": "resolution-patch-720p",
+      "revision": "2026.11.28.9447706269968809261"
+    }
+  ],
+  "result": {
+    "summary": "The Order: 1886: observed playable during this test session. Measured native FPS: 13.7. Recorded duration: 415s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-590bc974f3b3"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "performance": {
+    "nativeAverageFps": 13.69,
+    "testDurationSeconds": 415,
+    "framePacing": "stuttery",
+    "nativeOnePercentLowFps": 8.46,
+    "outputAverageFps": 27.36
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA00785/s_02e51fd9b0544cbfa66734df99b3a7bd/screenshots/01.webp",
+        "sha256": "eea1f8faa81e6913c21f01f95d68acfc8349a45ec0e4fc2bb0ec0dc873d6fa75",
+        "caption": "The Order: 1886 — capture 1 · 2026-12-01T14:53:32.681Z"
+      },
+      {
+        "path": "assets/CUSA00785/s_02e51fd9b0544cbfa66734df99b3a7bd/screenshots/02.webp",
+        "sha256": "6f64d2a82f7b1bcb88a2985a5037076a41e45b8da0d3bf05893a36c3beeb0e6a",
+        "caption": "The Order: 1886 — capture 2 · 2026-12-01T14:55:03.601Z"
+      },
+      {
+        "path": "assets/CUSA00785/s_02e51fd9b0544cbfa66734df99b3a7bd/screenshots/03.webp",
+        "sha256": "4b480f8c537d2dcc199cb83c9b3914ed0054f58cb26313ae6dad9f20576f0c9b",
+        "caption": "The Order: 1886 — capture 3 · 2026-12-01T14:57:08.821Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA00785/s_02e51fd9b0544cbfa66734df99b3a7bd/logs/01-application.log.gz",
+        "sha256": "66ba1ac0a9c2e3bb1530e1b01ecd519f6737f676ac9187260110abe1aacfcf2f",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA00785/s_02e51fd9b0544cbfa66734df99b3a7bd/logs/02-shadps4.log.gz",
+        "sha256": "d5db40f9f3c719518d4f8fadd1c31d5d1640cf138fe582183f5bd0add61848e5",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
