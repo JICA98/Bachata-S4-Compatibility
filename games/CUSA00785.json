@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 2,
+  "generatedForRelease": "v0.2.7",
+  "game": {
+    "cusaId": "CUSA00785",
+    "title": "The Order: 1886",
+    "region": "North America",
+    "publisher": "Unknown"
+  },
+  "general": {
+    "score": 75,
+    "status": "ingame",
+    "confidence": "low",
+    "reportCount": 1,
+    "testerCount": 1,
+    "deviceCount": 1,
+    "releaseTag": "v0.2.7",
+    "hasCurrentReports": true,
+    "performance": {
+      "min": 13.69,
+      "max": 13.69,
+      "average": 13.69,
+      "sampleCount": 1
+    }
+  },
+  "socs": {
+    "sm8650": {
+      "score": 75,
+      "status": "ingame",
+      "confidence": "low",
+      "reportCount": 1,
+      "testerCount": 1,
+      "deviceCount": 1,
+      "releaseTag": "v0.2.7",
+      "hasCurrentReports": true,
+      "performance": {
+        "min": 13.69,
+        "max": 13.69,
+        "average": 13.69,
+        "sampleCount": 1
+      },
+      "recommendedSetup": {
+        "label": "known-working",
+        "reportId": "s_02e51fd9b0544cbfa66734df99b3a7bd",
+        "supportingReports": 1,
+        "supportingTesters": 1,
+        "driver": {
+          "id": "turnip-1b594cbce6b01618",
+          "type": "turnip",
+          "name": "Turnip main 27.0-devel glibc (f2ccbe6)",
+          "version": "26.99.99",
+          "build": "1b594cbce6b01618"
+        },
+        "config": {
+          "requiredOverrides": {
+            "gpu.readbacks_mode": 0
+          },
+          "driverId": "turnip-1b594cbce6b01618",
+          "guestBackend": "FEX",
+          "frameGenerationMode": "LSFG_2X",
+          "fexPreset": "PERFORMANCE",
+          "adrenoTurboMode": true,
+          "bigCoreAffinity": false,
+          "maliGpuOptimizations": false
+        },
+        "patches": [
+          {
+            "id": "16-9-aspect-ratio-full-screen",
+            "revision": "2026.11.28.9447706269968809261"
+          },
+          {
+            "id": "60-fps-unlock",
+            "revision": "2026.11.28.9447706269968809261"
+          },
+          {
+            "id": "disable-cloth-simulation",
+            "revision": "2026.11.28.9447706269968809261"
+          },
+          {
+            "id": "resolution-360p-ultra-performance",
+            "revision": "2026.11.28.9447706269968809261"
+          },
+          {
+            "id": "resolution-540p-extreme-performance",
+            "revision": "2026.11.28.9447706269968809261"
+          },
+          {
+            "id": "resolution-patch-720p",
+            "revision": "2026.11.28.9447706269968809261"
+          }
+        ]
+      }
+    }
+  },
+  "families": {
+    "adreno7": [
+      "sm8650"
+    ]
+  },
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA00785/s_02e51fd9b0544cbfa66734df99b3a7bd/screenshots/03.webp",
+  "reports": [
+    {
+      "reportId": "s_02e51fd9b0544cbfa66734df99b3a7bd",
+      "schemaVersion": 2,
+      "testedAt": "2026-12-01T14:53:33.296916Z",
+      "status": "ingame",
+      "release": {
+        "tag": "v0.2.7",
+        "commit": "d61255db14c114885c2922880938081859c66415"
+      },
+      "gameVersion": "01.02",
+      "device": {
+        "manufacturer": "LENOVO",
+        "model": "TB321FU",
+        "socId": "sm8650",
+        "socName": "SM8650",
+        "gpu": "Unknown",
+        "androidVersion": "15",
+        "ramBucketGb": 16
+      },
+      "driver": {
+        "id": "turnip-1b594cbce6b01618",
+        "type": "turnip",
+        "name": "Turnip main 27.0-devel glibc (f2ccbe6)",
+        "version": "26.99.99",
+        "build": "1b594cbce6b01618"
+      },
+      "config": {
+        "requiredOverrides": {
+          "gpu.readbacks_mode": 0
+        },
+        "driverId": "turnip-1b594cbce6b01618",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "LSFG_2X",
+        "fexPreset": "PERFORMANCE",
+        "adrenoTurboMode": true,
+        "bigCoreAffinity": false,
+        "maliGpuOptimizations": false
+      },
+      "patches": [
+        {
+          "id": "16-9-aspect-ratio-full-screen",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "60-fps-unlock",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "disable-cloth-simulation",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "resolution-360p-ultra-performance",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "resolution-540p-extreme-performance",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "resolution-patch-720p",
+          "revision": "2026.11.28.9447706269968809261"
+        }
+      ],
+      "performance": {
+        "nativeAverageFps": 13.69,
+        "nativeOnePercentLowFps": 8.46,
+        "outputAverageFps": 27.36,
+        "testDurationSeconds": 415,
+        "framePacing": "stuttery"
+      },
+      "result": {
+        "summary": "The Order: 1886: observed playable during this test session. Measured native FPS: 13.7. Recorded duration: 415s.",
+        "notes": "",
+        "issues": []
+      },
+      "contributor": {
+        "publicId": "tester-590bc974f3b3",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.7"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA00785/s_02e51fd9b0544cbfa66734df99b3a7bd/screenshots/01.webp",
+          "caption": "The Order: 1886 — capture 1 · 2026-12-01T14:53:32.681Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA00785/s_02e51fd9b0544cbfa66734df99b3a7bd/screenshots/02.webp",
+          "caption": "The Order: 1886 — capture 2 · 2026-12-01T14:55:03.601Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA00785/s_02e51fd9b0544cbfa66734df99b3a7bd/screenshots/03.webp",
+          "caption": "The Order: 1886 — capture 3 · 2026-12-01T14:57:08.821Z"
+        }
+      ]
+    }
+  ]
+}

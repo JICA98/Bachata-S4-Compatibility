@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T03:24:48Z",
+  "generatedAt": "2026-12-01T15:20:47Z",
   "currentRelease": "v0.2.7",
-  "gameCount": 139,
+  "gameCount": 140,
   "games": [
     {
       "cusaId": "CUSA00003",
@@ -403,6 +403,31 @@
       "thumbnail": "https://bachatas4.games/evidence/assets/CUSA00556/s_1e4b349ce3e64b30bb6c388c1508c534/screenshots/03.webp",
       "latestStatus": "ingame",
       "latestTestedAt": "2026-10-13T21:12:55.836936Z"
+    },
+    {
+      "cusaId": "CUSA00785",
+      "title": "The Order: 1886",
+      "general": {
+        "score": 75,
+        "status": "ingame",
+        "confidence": "low",
+        "reportCount": 1,
+        "testerCount": 1,
+        "deviceCount": 1,
+        "releaseTag": "v0.2.7",
+        "hasCurrentReports": true,
+        "performance": {
+          "min": 13.69,
+          "max": 13.69,
+          "average": 13.69,
+          "sampleCount": 1
+        }
+      },
+      "reportCount": 1,
+      "socCount": 1,
+      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA00785/s_02e51fd9b0544cbfa66734df99b3a7bd/screenshots/03.webp",
+      "latestStatus": "ingame",
+      "latestTestedAt": "2026-12-01T14:53:33.296916Z"
     },
     {
       "cusaId": "CUSA00897",
