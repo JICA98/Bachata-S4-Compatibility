@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_085182c45f62454bb021f74ddceecb7d",
+  "cusaId": "CUSA03282",
+  "testedAt": "2026-11-30T18:30:22.524849Z",
+  "status": "ingame",
+  "game": {
+    "version": "01.00",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.5",
+    "commit": "433c7f30a66c205dff5c3261431e550957f5d447"
+  },
+  "device": {
+    "manufacturer": "samsung",
+    "model": "SM-S938B",
+    "socId": "sm8750",
+    "socName": "Snapdragon 8 Elite",
+    "gpu": "Adreno 830",
+    "androidVersion": "17",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "turnip-77f4435ceb1944c3",
+    "type": "turnip",
+    "name": "Turnip gen8 v5",
+    "version": "26.2.99",
+    "build": "77f4435ceb1944c3",
+    "source": "JICA98/bachata-s4-drivers gen8-v5"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 30,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 30
+    },
+    "driverId": "turnip-77f4435ceb1944c3",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "PERFORMANCE",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": true,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "Uncharted 3: Drake's Deception Remastered: observed ingame during this test session. Measured native FPS: 14.0. Recorded duration: 1117s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-5ee16063a4c5"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.5"
+  },
+  "performance": {
+    "nativeAverageFps": 13.96,
+    "testDurationSeconds": 1117,
+    "framePacing": "severe-stutter",
+    "nativeOnePercentLowFps": 6
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA03282/s_085182c45f62454bb021f74ddceecb7d/screenshots/01.webp",
+        "sha256": "36246f7c531008fdd61448d7b5efcc07ec43d4013bce3a1ed977d6d96b333635",
+        "caption": "Uncharted 3: Drake's Deception Remastered — capture 1 · 2026-11-30T18:30:21.985Z"
+      },
+      {
+        "path": "assets/CUSA03282/s_085182c45f62454bb021f74ddceecb7d/screenshots/02.webp",
+        "sha256": "24c53f543c0f7739213e5198278a07be1dcd9b2faaaa1f32cdff4cae71310809",
+        "caption": "Uncharted 3: Drake's Deception Remastered — capture 2 · 2026-11-30T18:31:25.289Z"
+      },
+      {
+        "path": "assets/CUSA03282/s_085182c45f62454bb021f74ddceecb7d/screenshots/03.webp",
+        "sha256": "e8a2b91cd233ead7ea94d2a7764712004cafbc3f36869a4236386a901b842f06",
+        "caption": "Uncharted 3: Drake's Deception Remastered — capture 3 · 2026-11-30T18:32:28.349Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA03282/s_085182c45f62454bb021f74ddceecb7d/logs/01-application.log.gz",
+        "sha256": "904e06cc1101521d19267526c479ba66a8c0ed90df6943fdfa60b8b04f1793e9",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA03282/s_085182c45f62454bb021f74ddceecb7d/logs/02-shadps4.log.gz",
+        "sha256": "8b7bd01ba22d167dffbb99de1bc75ba2fec568a9ed7a5ed9da6f6cdca1523b26",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
