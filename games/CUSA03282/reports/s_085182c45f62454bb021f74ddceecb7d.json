@@ -3,7 +3,7 @@
   "reportId": "s_085182c45f62454bb021f74ddceecb7d",
   "cusaId": "CUSA03282",
   "testedAt": "2026-11-30T18:30:22.524849Z",
-  "status": "playable",
+  "status": "ingame",
   "game": {
     "version": "01.00",
     "region": "Europe"
@@ -56,7 +56,7 @@
   },
   "patches": [],
   "result": {
-    "summary": "Uncharted 3: Drake's Deception Remastered: observed playable during this test session. Measured native FPS: 14.0. Recorded duration: 1117s.",
+    "summary": "Uncharted 3: Drake's Deception Remastered: observed ingame during this test session. Measured native FPS: 14.0. Recorded duration: 1117s.",
     "notes": "",
     "issues": []
   },
