@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 2,
+  "generatedForRelease": "v0.2.7",
+  "game": {
+    "cusaId": "CUSA02058",
+    "title": "GODZILLA",
+    "region": "Europe",
+    "publisher": "Unknown"
+  },
+  "general": {
+    "score": 45,
+    "status": "menus",
+    "confidence": "low",
+    "reportCount": 1,
+    "testerCount": 1,
+    "deviceCount": 1,
+    "releaseTag": "v0.2.7",
+    "hasCurrentReports": true,
+    "performance": {
+      "min": 53.49,
+      "max": 53.49,
+      "average": 53.49,
+      "sampleCount": 1
+    }
+  },
+  "socs": {
+    "sm7550": {
+      "score": 45,
+      "status": "menus",
+      "confidence": "low",
+      "reportCount": 1,
+      "testerCount": 1,
+      "deviceCount": 1,
+      "releaseTag": "v0.2.7",
+      "hasCurrentReports": true,
+      "performance": {
+        "min": 53.49,
+        "max": 53.49,
+        "average": 53.49,
+        "sampleCount": 1
+      },
+      "recommendedSetup": null
+    }
+  },
+  "families": {
+    "adreno7": [
+      "sm7550"
+    ]
+  },
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA02058/s_33c252af2cec43f8937d8aa6d7920a73/screenshots/02.webp",
+  "reports": [
+    {
+      "reportId": "s_33c252af2cec43f8937d8aa6d7920a73",
+      "schemaVersion": 2,
+      "testedAt": "2026-12-01T10:17:43.921765Z",
+      "status": "menus",
+      "release": {
+        "tag": "v0.2.7",
+        "commit": "d61255db14c114885c2922880938081859c66415"
+      },
+      "gameVersion": "01.00",
+      "device": {
+        "manufacturer": "vivo",
+        "model": "V2427",
+        "socId": "sm7550",
+        "socName": "SM7550",
+        "gpu": "Unknown",
+        "androidVersion": "16",
+        "ramBucketGb": 12
+      },
+      "driver": {
+        "id": "turnip-1b594cbce6b01618",
+        "type": "turnip",
+        "name": "Turnip main 27.0-devel glibc (f2ccbe6)",
+        "version": "26.99.99",
+        "build": "1b594cbce6b01618"
+      },
+      "config": {
+        "requiredOverrides": {
+          "gpu.readbacks_mode": 0
+        },
+        "driverId": "turnip-1b594cbce6b01618",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "OFF",
+        "fexPreset": "DEFAULT",
+        "adrenoTurboMode": false,
+        "bigCoreAffinity": false,
+        "maliGpuOptimizations": false
+      },
+      "patches": [],
+      "performance": {
+        "nativeAverageFps": 53.49,
+        "nativeOnePercentLowFps": 27.51,
+        "outputAverageFps": null,
+        "testDurationSeconds": 325,
+        "framePacing": "stuttery"
+      },
+      "result": {
+        "summary": "GODZILLA: observed menus during this test session. Measured native FPS:\n 53.4. Recorded duration: 249s.",
+        "notes": "",
+        "issues": []
+      },
+      "contributor": {
+        "publicId": "tester-9d4de021b92b",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.7"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA02058/s_33c252af2cec43f8937d8aa6d7920a73/screenshots/01.webp",
+          "caption": "GODZILLA — capture 1 · 2026-12-01T10:17:43.699Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA02058/s_33c252af2cec43f8937d8aa6d7920a73/screenshots/02.webp",
+          "caption": "GODZILLA — capture 2 · 2026-12-01T10:18:56.467Z"
+        }
+      ]
+    }
+  ]
+}
