@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_33c252af2cec43f8937d8aa6d7920a73",
+  "cusaId": "CUSA02058",
+  "testedAt": "2026-12-01T10:17:43.921765Z",
+  "status": "menus",
+  "game": {
+    "version": "01.00",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "vivo",
+    "model": "V2427",
+    "socId": "sm7550",
+    "socName": "SM7550",
+    "gpu": "Unknown",
+    "androidVersion": "16",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "turnip-1b594cbce6b01618",
+    "type": "turnip",
+    "name": "Turnip main 27.0-devel glibc (f2ccbe6)",
+    "version": "26.99.99",
+    "build": "1b594cbce6b01618",
+    "source": "local/mesa-main-27 main-27.0-f2ccbe6"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-1b594cbce6b01618",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "DEFAULT",
+    "adrenoTurboMode": false,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "GODZILLA: observed menus during this test session. Measured native FPS:\n 53.4. Recorded duration: 249s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-9d4de021b92b"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "performance": {
+    "nativeAverageFps": 53.49,
+    "testDurationSeconds": 325,
+    "framePacing": "stuttery",
+    "nativeOnePercentLowFps": 27.51
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA02058/s_33c252af2cec43f8937d8aa6d7920a73/screenshots/01.webp",
+        "sha256": "701e689fb5af5654c1f9ef7b9d13d9bbe0b4f77b62001eba03b9c9cb11691f1d",
+        "caption": "GODZILLA — capture 1 · 2026-12-01T10:17:43.699Z"
+      },
+      {
+        "path": "assets/CUSA02058/s_33c252af2cec43f8937d8aa6d7920a73/screenshots/02.webp",
+        "sha256": "1379e38e0cd900acad5534ac0d161e88c58b3d90304c8872457a35a6e457dcf9",
+        "caption": "GODZILLA — capture 2 · 2026-12-01T10:18:56.467Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA02058/s_33c252af2cec43f8937d8aa6d7920a73/logs/01-application.log.gz",
+        "sha256": "e83f6b3d7d0dc300aecc8e6f31ca9e1c347e6a69b6d4bec3f6bc8ce14fc04681",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA02058/s_33c252af2cec43f8937d8aa6d7920a73/logs/02-shadps4.log.gz",
+        "sha256": "b3f85c8dccea911c916af9781e781dcf0df9207a5f2c43a771230468ab5e14d1",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
