@@ -10,36 +10,62 @@
   "general": {
     "score": 75,
     "status": "ingame",
-    "confidence": "low",
-    "reportCount": 1,
-    "testerCount": 1,
-    "deviceCount": 1,
+    "confidence": "medium",
+    "reportCount": 2,
+    "testerCount": 2,
+    "deviceCount": 2,
     "releaseTag": "v0.2.5",
     "hasCurrentReports": false,
     "performance": {
-      "min": 17.94,
+      "min": 13.96,
       "max": 17.94,
-      "average": 17.94,
-      "sampleCount": 1
+      "average": 15.95,
+      "sampleCount": 2
     }
   },
   "socs": {
     "sm8750": {
-      "score": 0,
-      "status": "nothing",
+      "score": 75,
+      "status": "ingame",
       "confidence": "low",
       "reportCount": 1,
       "testerCount": 1,
       "deviceCount": 1,
-      "releaseTag": "v0.2.4",
+      "releaseTag": "v0.2.5",
       "hasCurrentReports": false,
       "performance": {
-        "min": 21.81,
-        "max": 21.81,
-        "average": 21.81,
+        "min": 13.96,
+        "max": 13.96,
+        "average": 13.96,
         "sampleCount": 1
       },
-      "recommendedSetup": null
+      "recommendedSetup": {
+        "label": "known-working",
+        "reportId": "s_085182c45f62454bb021f74ddceecb7d",
+        "supportingReports": 1,
+        "supportingTesters": 1,
+        "driver": {
+          "id": "turnip-77f4435ceb1944c3",
+          "type": "turnip",
+          "name": "Turnip gen8 v5",
+          "version": "26.2.99",
+          "build": "77f4435ceb1944c3"
+        },
+        "config": {
+          "requiredOverrides": {
+            "gpu.readbacks_mode": 0,
+            "gpu.vblank_frequency": 30
+          },
+          "driverId": "turnip-77f4435ceb1944c3",
+          "guestBackend": "FEX",
+          "frameGenerationMode": "OFF",
+          "fexPreset": "PERFORMANCE",
+          "adrenoTurboMode": true,
+          "bigCoreAffinity": true,
+          "maliGpuOptimizations": false
+        },
+        "patches": []
+      }
     },
     "sm8850": {
       "score": 75,
@@ -91,8 +117,83 @@
       "sm8850"
     ]
   },
-  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA03282/s_c8cab7c1e0b54e2e945727a6cfe69183/screenshots/03.webp",
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA03282/s_085182c45f62454bb021f74ddceecb7d/screenshots/03.webp",
   "reports": [
+    {
+      "reportId": "s_085182c45f62454bb021f74ddceecb7d",
+      "schemaVersion": 2,
+      "testedAt": "2026-11-30T18:30:22.524849Z",
+      "status": "ingame",
+      "release": {
+        "tag": "v0.2.5",
+        "commit": "433c7f30a66c205dff5c3261431e550957f5d447"
+      },
+      "gameVersion": "01.00",
+      "device": {
+        "manufacturer": "samsung",
+        "model": "SM-S938B",
+        "socId": "sm8750",
+        "socName": "Snapdragon 8 Elite",
+        "gpu": "Adreno 830",
+        "androidVersion": "17",
+        "ramBucketGb": 12
+      },
+      "driver": {
+        "id": "turnip-77f4435ceb1944c3",
+        "type": "turnip",
+        "name": "Turnip gen8 v5",
+        "version": "26.2.99",
+        "build": "77f4435ceb1944c3"
+      },
+      "config": {
+        "requiredOverrides": {
+          "gpu.readbacks_mode": 0,
+          "gpu.vblank_frequency": 30
+        },
+        "driverId": "turnip-77f4435ceb1944c3",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "OFF",
+        "fexPreset": "PERFORMANCE",
+        "adrenoTurboMode": true,
+        "bigCoreAffinity": true,
+        "maliGpuOptimizations": false
+      },
+      "patches": [],
+      "performance": {
+        "nativeAverageFps": 13.96,
+        "nativeOnePercentLowFps": 6,
+        "outputAverageFps": null,
+        "testDurationSeconds": 1117,
+        "framePacing": "severe-stutter"
+      },
+      "result": {
+        "summary": "Uncharted 3: Drake's Deception Remastered: observed ingame during this test session. Measured native FPS: 14.0. Recorded duration: 1117s.",
+        "notes": "",
+        "issues": []
+      },
+      "contributor": {
+        "publicId": "tester-5ee16063a4c5",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.5"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA03282/s_085182c45f62454bb021f74ddceecb7d/screenshots/01.webp",
+          "caption": "Uncharted 3: Drake's Deception Remastered — capture 1 · 2026-11-30T18:30:21.985Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA03282/s_085182c45f62454bb021f74ddceecb7d/screenshots/02.webp",
+          "caption": "Uncharted 3: Drake's Deception Remastered — capture 2 · 2026-11-30T18:31:25.289Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA03282/s_085182c45f62454bb021f74ddceecb7d/screenshots/03.webp",
+          "caption": "Uncharted 3: Drake's Deception Remastered — capture 3 · 2026-11-30T18:32:28.349Z"
+        }
+      ]
+    },
     {
       "reportId": "s_c8cab7c1e0b54e2e945727a6cfe69183",
       "schemaVersion": 2,
