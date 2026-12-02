@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_72325612d7f0473ebb1ea7f8d2d8501e",
+  "cusaId": "CUSA01623",
+  "testedAt": "2026-12-02T09:25:20.556915Z",
+  "status": "boots",
+  "game": {
+    "version": "01.00",
+    "region": "North America"
+  },
+  "release": {
+    "tag": "v0.2.6",
+    "commit": "99ceb85ebe0e43bda5e265c4cb0d236652a2a384"
+  },
+  "device": {
+    "manufacturer": "motorola",
+    "model": "moto g45 5G",
+    "socId": "sm6375",
+    "socName": "Snapdragon 695",
+    "gpu": "Adreno 619",
+    "androidVersion": "15",
+    "ramBucketGb": 8
+  },
+  "driver": {
+    "id": "turnip-ee5dda7a5c67966f",
+    "type": "turnip",
+    "name": "Turnip mojo-26.1 v2",
+    "version": "26.1.0",
+    "build": "ee5dda7a5c67966f",
+    "source": "JICA98/bachata-s4-drivers mojo-26.1-v2"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": true,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "general.big_core_affinity": true,
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-ee5dda7a5c67966f",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "CUSTOM",
+    "adrenoTurboMode": false,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "God of War III Remastered: observed boots during this test session. Measured native FPS: 13.3. Recorded duration: 59s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-f6bbdb4b6d1e"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.6"
+  },
+  "performance": {
+    "nativeAverageFps": 13.32,
+    "testDurationSeconds": 59,
+    "framePacing": "severe-stutter",
+    "nativeOnePercentLowFps": 5.2
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA01623/s_72325612d7f0473ebb1ea7f8d2d8501e/screenshots/01.webp",
+        "sha256": "d24e8a686a118970dd222a9dae6074212a202f6ad233e05ef1eaab4a01aa0e97",
+        "caption": "God of War III Remastered — capture 1 · 2026-12-02T09:25:20.101Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA01623/s_72325612d7f0473ebb1ea7f8d2d8501e/logs/01-application.log.gz",
+        "sha256": "7d65b0bc3e6b0551e4e09ed346b31086b5c6276b6bbc03d7d892f981cb458dcc",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA01623/s_72325612d7f0473ebb1ea7f8d2d8501e/logs/02-shadps4.log.gz",
+        "sha256": "3d286ee72ffad5131465dc2bfd5413623120e0488a7aa4bf69b04d4267c05c58",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
