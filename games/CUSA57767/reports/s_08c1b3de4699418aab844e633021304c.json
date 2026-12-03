@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_08c1b3de4699418aab844e633021304c",
+  "cusaId": "CUSA57767",
+  "testedAt": "2026-11-30T14:41:08.002609Z",
+  "status": "nothing",
+  "game": {
+    "version": "01.00",
+    "region": "North America"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "HONOR",
+    "model": "MTN-NX1",
+    "socId": "sm6650",
+    "socName": "SM6650",
+    "gpu": "Unknown",
+    "androidVersion": "16",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "turnip-ee5dda7a5c67966f",
+    "type": "turnip",
+    "name": "Turnip mojo-26.1 v2",
+    "version": "26.1.0",
+    "build": "ee5dda7a5c67966f",
+    "source": "JICA98/bachata-s4-drivers mojo-26.1-v2"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-ee5dda7a5c67966f",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "DEFAULT",
+    "adrenoTurboMode": false,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "CUSA57767: Incomplete game dump: sce_module/libc.prx is missing (the game requires it), or an add-on folder was launched as a game. Session ended at SESSION_STOPPING; exit code 133. No game frame was reached.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-a50548f486a8"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "evidence": {
+    "screenshots": [],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA57767/s_08c1b3de4699418aab844e633021304c/logs/01-application.log.gz",
+        "sha256": "f10f5ec2e623f2baca66858ddad5bcbb6a4aa960ab1f8f306b7558abfdfa6724",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA57767/s_08c1b3de4699418aab844e633021304c/logs/02-shadps4.log.gz",
+        "sha256": "9e9d442ea145200459cac2e601c2f2a85d62411c5d40135e7637d11ae9514285",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
