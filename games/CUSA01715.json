@@ -17,9 +17,9 @@
     "releaseTag": "v0.2.7",
     "hasCurrentReports": true,
     "performance": {
-      "min": 13.65,
+      "min": 20.55,
       "max": 23.84,
-      "average": 18.75,
+      "average": 22.2,
       "sampleCount": 2
     }
   },
@@ -494,22 +494,22 @@
       "releaseTag": "v0.2.7",
       "hasCurrentReports": true,
       "performance": {
-        "min": 13.65,
-        "max": 13.65,
-        "average": 13.65,
+        "min": 20.55,
+        "max": 20.55,
+        "average": 20.55,
         "sampleCount": 1
       },
       "recommendedSetup": {
         "label": "known-working",
-        "reportId": "s_d5b802c2da6f4fa0a5d8c004b93fca85",
+        "reportId": "s_892ec0ed19954f2a8c4f3512594f2c2d",
         "supportingReports": 1,
         "supportingTesters": 1,
         "driver": {
-          "id": "turnip-1b594cbce6b01618",
+          "id": "turnip-77f4435ceb1944c3",
           "type": "turnip",
-          "name": "Turnip main 27.0-devel glibc (f2ccbe6)",
-          "version": "26.99.99",
-          "build": "1b594cbce6b01618"
+          "name": "Turnip gen8 v5",
+          "version": "26.2.99",
+          "build": "77f4435ceb1944c3"
         },
         "config": {
           "requiredOverrides": {
@@ -517,10 +517,10 @@
             "gpu.internal_screen_width": 1100,
             "gpu.internal_screen_height": 600
           },
-          "driverId": "turnip-1b594cbce6b01618",
+          "driverId": "turnip-77f4435ceb1944c3",
           "guestBackend": "FEX",
           "frameGenerationMode": "OFF",
-          "fexPreset": "SAFE",
+          "fexPreset": "PERFORMANCE",
           "adrenoTurboMode": true,
           "bigCoreAffinity": true,
           "maliGpuOptimizations": false
@@ -552,6 +552,10 @@
           },
           {
             "id": "skip-any-video-with-x-button",
+            "revision": "2026.11.28.9447706269968809261"
+          },
+          {
+            "id": "unverified-120-fps-correct-delta-time",
             "revision": "2026.11.28.9447706269968809261"
           },
           {
@@ -1667,8 +1671,121 @@
       "sm8850p"
     ]
   },
-  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA01715/s_d5b802c2da6f4fa0a5d8c004b93fca85/screenshots/03.webp",
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA01715/s_892ec0ed19954f2a8c4f3512594f2c2d/screenshots/03.webp",
   "reports": [
+    {
+      "reportId": "s_892ec0ed19954f2a8c4f3512594f2c2d",
+      "schemaVersion": 2,
+      "testedAt": "2026-12-03T06:35:22.908240Z",
+      "status": "ingame",
+      "release": {
+        "tag": "v0.2.7",
+        "commit": "d61255db14c114885c2922880938081859c66415"
+      },
+      "gameVersion": "01.02",
+      "device": {
+        "manufacturer": "realme",
+        "model": "RMX3890",
+        "socId": "sm6225",
+        "socName": "Snapdragon 680",
+        "gpu": "Adreno 610",
+        "androidVersion": "15",
+        "ramBucketGb": 8
+      },
+      "driver": {
+        "id": "turnip-77f4435ceb1944c3",
+        "type": "turnip",
+        "name": "Turnip gen8 v5",
+        "version": "26.2.99",
+        "build": "77f4435ceb1944c3"
+      },
+      "config": {
+        "requiredOverrides": {
+          "gpu.readbacks_mode": 0,
+          "gpu.internal_screen_width": 1100,
+          "gpu.internal_screen_height": 600
+        },
+        "driverId": "turnip-77f4435ceb1944c3",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "OFF",
+        "fexPreset": "PERFORMANCE",
+        "adrenoTurboMode": true,
+        "bigCoreAffinity": true,
+        "maliGpuOptimizations": false
+      },
+      "patches": [
+        {
+          "id": "disable-bloom",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "disable-depth-of-field",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "disable-dynamic-shadows",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "disable-motion-blur",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "disable-soft-particles",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "disable-ssao",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "skip-any-video-with-x-button",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "unverified-120-fps-correct-delta-time",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "unverified-resolution-patch-854x480",
+          "revision": "2026.11.28.9447706269968809261"
+        }
+      ],
+      "performance": {
+        "nativeAverageFps": 20.55,
+        "nativeOnePercentLowFps": 1.13,
+        "outputAverageFps": null,
+        "testDurationSeconds": 454,
+        "framePacing": "severe-stutter"
+      },
+      "result": {
+        "summary": "God of War III Remastered: observed ingame during this test session. Measured native FPS: 20.6. Recorded duration: 454s.",
+        "notes": "",
+        "issues": []
+      },
+      "contributor": {
+        "publicId": "tester-76dcb2f7a4e4",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.7"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA01715/s_892ec0ed19954f2a8c4f3512594f2c2d/screenshots/01.webp",
+          "caption": "God of War III Remastered — capture 1 · 2026-12-03T06:35:21.995Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA01715/s_892ec0ed19954f2a8c4f3512594f2c2d/screenshots/02.webp",
+          "caption": "God of War III Remastered — capture 2 · 2026-12-03T06:38:25.335Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA01715/s_892ec0ed19954f2a8c4f3512594f2c2d/screenshots/03.webp",
+          "caption": "God of War III Remastered — capture 3 · 2026-12-03T06:40:50.599Z"
+        }
+      ]
+    },
     {
       "reportId": "s_d5b802c2da6f4fa0a5d8c004b93fca85",
       "schemaVersion": 2,
