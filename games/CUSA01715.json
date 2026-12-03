@@ -10,17 +10,17 @@
   "general": {
     "score": 75,
     "status": "ingame",
-    "confidence": "low",
-    "reportCount": 1,
-    "testerCount": 1,
-    "deviceCount": 1,
+    "confidence": "medium",
+    "reportCount": 2,
+    "testerCount": 2,
+    "deviceCount": 2,
     "releaseTag": "v0.2.7",
     "hasCurrentReports": true,
     "performance": {
-      "min": 23.84,
+      "min": 13.65,
       "max": 23.84,
-      "average": 23.84,
-      "sampleCount": 1
+      "average": 18.75,
+      "sampleCount": 2
     }
   },
   "socs": {
@@ -483,6 +483,83 @@
         "sampleCount": 0
       },
       "recommendedSetup": null
+    },
+    "sm6225": {
+      "score": 75,
+      "status": "ingame",
+      "confidence": "low",
+      "reportCount": 1,
+      "testerCount": 1,
+      "deviceCount": 1,
+      "releaseTag": "v0.2.7",
+      "hasCurrentReports": true,
+      "performance": {
+        "min": 13.65,
+        "max": 13.65,
+        "average": 13.65,
+        "sampleCount": 1
+      },
+      "recommendedSetup": {
+        "label": "known-working",
+        "reportId": "s_d5b802c2da6f4fa0a5d8c004b93fca85",
+        "supportingReports": 1,
+        "supportingTesters": 1,
+        "driver": {
+          "id": "turnip-1b594cbce6b01618",
+          "type": "turnip",
+          "name": "Turnip main 27.0-devel glibc (f2ccbe6)",
+          "version": "26.99.99",
+          "build": "1b594cbce6b01618"
+        },
+        "config": {
+          "requiredOverrides": {
+            "gpu.readbacks_mode": 0,
+            "gpu.internal_screen_width": 1100,
+            "gpu.internal_screen_height": 600
+          },
+          "driverId": "turnip-1b594cbce6b01618",
+          "guestBackend": "FEX",
+          "frameGenerationMode": "OFF",
+          "fexPreset": "SAFE",
+          "adrenoTurboMode": true,
+          "bigCoreAffinity": true,
+          "maliGpuOptimizations": false
+        },
+        "patches": [
+          {
+            "id": "disable-bloom",
+            "revision": "2026.11.28.9447706269968809261"
+          },
+          {
+            "id": "disable-depth-of-field",
+            "revision": "2026.11.28.9447706269968809261"
+          },
+          {
+            "id": "disable-dynamic-shadows",
+            "revision": "2026.11.28.9447706269968809261"
+          },
+          {
+            "id": "disable-motion-blur",
+            "revision": "2026.11.28.9447706269968809261"
+          },
+          {
+            "id": "disable-soft-particles",
+            "revision": "2026.11.28.9447706269968809261"
+          },
+          {
+            "id": "disable-ssao",
+            "revision": "2026.11.28.9447706269968809261"
+          },
+          {
+            "id": "skip-any-video-with-x-button",
+            "revision": "2026.11.28.9447706269968809261"
+          },
+          {
+            "id": "unverified-resolution-patch-854x480",
+            "revision": "2026.11.28.9447706269968809261"
+          }
+        ]
+      }
     },
     "sm6375": {
       "score": 60,
@@ -1565,6 +1642,7 @@
     ],
     "adreno6": [
       "sm4635",
+      "sm6225",
       "sm6375",
       "sm7150",
       "sm7325",
@@ -1589,8 +1667,117 @@
       "sm8850p"
     ]
   },
-  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA01715/s_add2bd7e57984e1c9dcac149e13f6978/screenshots/03.webp",
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA01715/s_d5b802c2da6f4fa0a5d8c004b93fca85/screenshots/03.webp",
   "reports": [
+    {
+      "reportId": "s_d5b802c2da6f4fa0a5d8c004b93fca85",
+      "schemaVersion": 2,
+      "testedAt": "2026-12-03T06:04:56.478337Z",
+      "status": "ingame",
+      "release": {
+        "tag": "v0.2.7",
+        "commit": "d61255db14c114885c2922880938081859c66415"
+      },
+      "gameVersion": "01.02",
+      "device": {
+        "manufacturer": "realme",
+        "model": "RMX3890",
+        "socId": "sm6225",
+        "socName": "Snapdragon 680",
+        "gpu": "Adreno 610",
+        "androidVersion": "15",
+        "ramBucketGb": 8
+      },
+      "driver": {
+        "id": "turnip-1b594cbce6b01618",
+        "type": "turnip",
+        "name": "Turnip main 27.0-devel glibc (f2ccbe6)",
+        "version": "26.99.99",
+        "build": "1b594cbce6b01618"
+      },
+      "config": {
+        "requiredOverrides": {
+          "gpu.readbacks_mode": 0,
+          "gpu.internal_screen_width": 1100,
+          "gpu.internal_screen_height": 600
+        },
+        "driverId": "turnip-1b594cbce6b01618",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "OFF",
+        "fexPreset": "SAFE",
+        "adrenoTurboMode": true,
+        "bigCoreAffinity": true,
+        "maliGpuOptimizations": false
+      },
+      "patches": [
+        {
+          "id": "disable-bloom",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "disable-depth-of-field",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "disable-dynamic-shadows",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "disable-motion-blur",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "disable-soft-particles",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "disable-ssao",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "skip-any-video-with-x-button",
+          "revision": "2026.11.28.9447706269968809261"
+        },
+        {
+          "id": "unverified-resolution-patch-854x480",
+          "revision": "2026.11.28.9447706269968809261"
+        }
+      ],
+      "performance": {
+        "nativeAverageFps": 13.65,
+        "nativeOnePercentLowFps": 3.93,
+        "outputAverageFps": null,
+        "testDurationSeconds": 531,
+        "framePacing": "severe-stutter"
+      },
+      "result": {
+        "summary": "God of War III Remastered: observed ingame during this test session. Measured native FPS: 13.7. Recorded duration: 531s.",
+        "notes": "",
+        "issues": []
+      },
+      "contributor": {
+        "publicId": "tester-76dcb2f7a4e4",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.7"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA01715/s_d5b802c2da6f4fa0a5d8c004b93fca85/screenshots/01.webp",
+          "caption": "God of War III Remastered — capture 1 · 2026-12-03T06:04:55.427Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA01715/s_d5b802c2da6f4fa0a5d8c004b93fca85/screenshots/02.webp",
+          "caption": "God of War III Remastered — capture 2 · 2026-12-03T06:06:13.063Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA01715/s_d5b802c2da6f4fa0a5d8c004b93fca85/screenshots/03.webp",
+          "caption": "God of War III Remastered — capture 3 · 2026-12-03T06:09:31.287Z"
+        }
+      ]
+    },
     {
       "reportId": "s_add2bd7e57984e1c9dcac149e13f6978",
       "schemaVersion": 2,
