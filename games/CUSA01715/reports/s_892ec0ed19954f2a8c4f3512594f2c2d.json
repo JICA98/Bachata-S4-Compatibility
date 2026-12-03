@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_892ec0ed19954f2a8c4f3512594f2c2d",
+  "cusaId": "CUSA01715",
+  "testedAt": "2026-12-03T06:35:22.908240Z",
+  "status": "ingame",
+  "game": {
+    "version": "01.02",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "realme",
+    "model": "RMX3890",
+    "socId": "sm6225",
+    "socName": "Snapdragon 680",
+    "gpu": "Adreno 610",
+    "androidVersion": "15",
+    "ramBucketGb": 8
+  },
+  "driver": {
+    "id": "turnip-77f4435ceb1944c3",
+    "type": "turnip",
+    "name": "Turnip gen8 v5",
+    "version": "26.2.99",
+    "build": "77f4435ceb1944c3",
+    "source": "JICA98/bachata-s4-drivers gen8-v5"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1100,
+      "gpu.internal_screen_height": 600,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0,
+      "gpu.internal_screen_width": 1100,
+      "gpu.internal_screen_height": 600
+    },
+    "driverId": "turnip-77f4435ceb1944c3",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "PERFORMANCE",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": true,
+    "maliGpuOptimizations": false
+  },
+  "patches": [
+    {
+      "id": "disable-bloom",
+      "revision": "2026.11.28.9447706269968809261"
+    },
+    {
+      "id": "disable-depth-of-field",
+      "revision": "2026.11.28.9447706269968809261"
+    },
+    {
+      "id": "disable-dynamic-shadows",
+      "revision": "2026.11.28.9447706269968809261"
+    },
+    {
+      "id": "disable-motion-blur",
+      "revision": "2026.11.28.9447706269968809261"
+    },
+    {
+      "id": "disable-soft-particles",
+      "revision": "2026.11.28.9447706269968809261"
+    },
+    {
+      "id": "disable-ssao",
+      "revision": "2026.11.28.9447706269968809261"
+    },
+    {
+      "id": "skip-any-video-with-x-button",
+      "revision": "2026.11.28.9447706269968809261"
+    },
+    {
+      "id": "unverified-120-fps-correct-delta-time",
+      "revision": "2026.11.28.9447706269968809261"
+    },
+    {
+      "id": "unverified-resolution-patch-854x480",
+      "revision": "2026.11.28.9447706269968809261"
+    }
+  ],
+  "result": {
+    "summary": "God of War III Remastered: observed ingame during this test session. Measured native FPS: 20.6. Recorded duration: 454s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-76dcb2f7a4e4"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "performance": {
+    "nativeAverageFps": 20.55,
+    "testDurationSeconds": 454,
+    "framePacing": "severe-stutter",
+    "nativeOnePercentLowFps": 1.13
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA01715/s_892ec0ed19954f2a8c4f3512594f2c2d/screenshots/01.webp",
+        "sha256": "b1024175a2a021ee16b29f749aebb24b2ad24adffff66583b59f9d25b77658fe",
+        "caption": "God of War III Remastered — capture 1 · 2026-12-03T06:35:21.995Z"
+      },
+      {
+        "path": "assets/CUSA01715/s_892ec0ed19954f2a8c4f3512594f2c2d/screenshots/02.webp",
+        "sha256": "00d83d80fa316cc07d962a6d7bb71dca82ea08ce7409d549b24d478beaab8a83",
+        "caption": "God of War III Remastered — capture 2 · 2026-12-03T06:38:25.335Z"
+      },
+      {
+        "path": "assets/CUSA01715/s_892ec0ed19954f2a8c4f3512594f2c2d/screenshots/03.webp",
+        "sha256": "ec96b0cece9189ae59a489723e22a7e4b812e8b95b8354dd0b7f5529b99a4aee",
+        "caption": "God of War III Remastered — capture 3 · 2026-12-03T06:40:50.599Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA01715/s_892ec0ed19954f2a8c4f3512594f2c2d/logs/01-application.log.gz",
+        "sha256": "8e2e8208706eb09c00d50a0433a82e8666f2aaf88244ad838c58fbedccebd196",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA01715/s_892ec0ed19954f2a8c4f3512594f2c2d/logs/02-shadps4.log.gz",
+        "sha256": "d588837d930fe9e5fde902c90cd41d2913e5b109a6878e4771dd1ad95a4ca00b",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
