@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 2,
+  "generatedForRelease": "v0.2.7",
+  "game": {
+    "cusaId": "CUSA11905",
+    "title": "The Legend of Heroes: Trails of Cold Steel",
+    "region": "Asia",
+    "publisher": "Unknown"
+  },
+  "general": {
+    "score": 75,
+    "status": "ingame",
+    "confidence": "low",
+    "reportCount": 1,
+    "testerCount": 1,
+    "deviceCount": 1,
+    "releaseTag": "v0.2.7",
+    "hasCurrentReports": true,
+    "performance": {
+      "min": 58.07,
+      "max": 58.07,
+      "average": 58.07,
+      "sampleCount": 1
+    }
+  },
+  "socs": {
+    "sm8750": {
+      "score": 75,
+      "status": "ingame",
+      "confidence": "low",
+      "reportCount": 1,
+      "testerCount": 1,
+      "deviceCount": 1,
+      "releaseTag": "v0.2.7",
+      "hasCurrentReports": true,
+      "performance": {
+        "min": 58.07,
+        "max": 58.07,
+        "average": 58.07,
+        "sampleCount": 1
+      },
+      "recommendedSetup": {
+        "label": "known-working",
+        "reportId": "s_c212a1f741ed45558e157d5b0a4ad1e4",
+        "supportingReports": 1,
+        "supportingTesters": 1,
+        "driver": {
+          "id": "turnip-1b594cbce6b01618",
+          "type": "turnip",
+          "name": "Turnip main 27.0-devel glibc (f2ccbe6)",
+          "version": "26.99.99",
+          "build": "1b594cbce6b01618"
+        },
+        "config": {
+          "requiredOverrides": {
+            "gpu.readbacks_mode": 0
+          },
+          "driverId": "turnip-1b594cbce6b01618",
+          "guestBackend": "FEX",
+          "frameGenerationMode": "OFF",
+          "fexPreset": "DEFAULT",
+          "adrenoTurboMode": false,
+          "bigCoreAffinity": false,
+          "maliGpuOptimizations": false
+        },
+        "patches": []
+      }
+    }
+  },
+  "families": {
+    "adreno8": [
+      "sm8750"
+    ]
+  },
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA11905/s_c212a1f741ed45558e157d5b0a4ad1e4/screenshots/03.webp",
+  "reports": [
+    {
+      "reportId": "s_c212a1f741ed45558e157d5b0a4ad1e4",
+      "schemaVersion": 2,
+      "testedAt": "2026-12-03T23:58:09.013442Z",
+      "status": "ingame",
+      "release": {
+        "tag": "v0.2.7",
+        "commit": "d61255db14c114885c2922880938081859c66415"
+      },
+      "gameVersion": "01.00",
+      "device": {
+        "manufacturer": "OnePlus",
+        "model": "PKR110",
+        "socId": "sm8750",
+        "socName": "SM8750",
+        "gpu": "Unknown",
+        "androidVersion": "16",
+        "ramBucketGb": 16
+      },
+      "driver": {
+        "id": "turnip-1b594cbce6b01618",
+        "type": "turnip",
+        "name": "Turnip main 27.0-devel glibc (f2ccbe6)",
+        "version": "26.99.99",
+        "build": "1b594cbce6b01618"
+      },
+      "config": {
+        "requiredOverrides": {
+          "gpu.readbacks_mode": 0
+        },
+        "driverId": "turnip-1b594cbce6b01618",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "OFF",
+        "fexPreset": "DEFAULT",
+        "adrenoTurboMode": false,
+        "bigCoreAffinity": false,
+        "maliGpuOptimizations": false
+      },
+      "patches": [],
+      "performance": {
+        "nativeAverageFps": 58.07,
+        "nativeOnePercentLowFps": 20.01,
+        "outputAverageFps": null,
+        "testDurationSeconds": 286,
+        "framePacing": "severe-stutter"
+      },
+      "result": {
+        "summary": "The Legend of Heroes: Trails of Cold Steel: observed ingame during this test session. Measured native FPS: 58.1. Recorded duration: 286s.",
+        "notes": "",
+        "issues": []
+      },
+      "contributor": {
+        "publicId": "tester-b9cf6eea7b52",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.7"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA11905/s_c212a1f741ed45558e157d5b0a4ad1e4/screenshots/01.webp",
+          "caption": "The Legend of Heroes: Trails of Cold Steel — capture 1 · 2026-12-03T23:58:08.877Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA11905/s_c212a1f741ed45558e157d5b0a4ad1e4/screenshots/02.webp",
+          "caption": "The Legend of Heroes: Trails of Cold Steel — capture 2 · 2026-12-03T23:59:19.445Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA11905/s_c212a1f741ed45558e157d5b0a4ad1e4/screenshots/03.webp",
+          "caption": "The Legend of Heroes: Trails of Cold Steel — capture 3 · 2026-12-04T00:01:17.869Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T09:18:47Z",
+  "generatedAt": "2026-12-04T03:28:00Z",
   "currentRelease": "v0.2.7",
-  "gameCount": 141,
+  "gameCount": 142,
   "games": [
     {
       "cusaId": "CUSA00003",
@@ -2228,6 +2228,31 @@
       "thumbnail": "https://bachatas4.games/evidence/assets/CUSA11550/s_21ffed48dfd14a1e99e66ac1b42ddecb/screenshots/03.webp",
       "latestStatus": "ingame",
       "latestTestedAt": "2026-10-28T21:42:23.523789Z"
+    },
+    {
+      "cusaId": "CUSA11905",
+      "title": "The Legend of Heroes: Trails of Cold Steel",
+      "general": {
+        "score": 75,
+        "status": "ingame",
+        "confidence": "low",
+        "reportCount": 1,
+        "testerCount": 1,
+        "deviceCount": 1,
+        "releaseTag": "v0.2.7",
+        "hasCurrentReports": true,
+        "performance": {
+          "min": 58.07,
+          "max": 58.07,
+          "average": 58.07,
+          "sampleCount": 1
+        }
+      },
+      "reportCount": 1,
+      "socCount": 1,
+      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA11905/s_c212a1f741ed45558e157d5b0a4ad1e4/screenshots/03.webp",
+      "latestStatus": "ingame",
+      "latestTestedAt": "2026-12-03T23:58:09.013442Z"
     },
     {
       "cusaId": "CUSA11909",
