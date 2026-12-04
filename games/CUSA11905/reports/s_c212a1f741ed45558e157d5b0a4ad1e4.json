@@ -3,7 +3,7 @@
   "reportId": "s_c212a1f741ed45558e157d5b0a4ad1e4",
   "cusaId": "CUSA11905",
   "testedAt": "2026-12-03T23:58:09.013442Z",
-  "status": "playable",
+  "status": "ingame",
   "game": {
     "version": "01.00",
     "region": "Asia"
@@ -55,7 +55,7 @@
   },
   "patches": [],
   "result": {
-    "summary": "英雄傳說 閃之軌跡I：改 -Thors Military Academy 1204-: observed playable during this test session. Measured native FPS: 58.1. Recorded duration: 286s.",
+    "summary": "The Legend of Heroes: Trails of Cold Steel: observed ingame during this test session. Measured native FPS: 58.1. Recorded duration: 286s.",
     "notes": "",
     "issues": []
   },
@@ -77,17 +77,17 @@
       {
         "path": "assets/CUSA11905/s_c212a1f741ed45558e157d5b0a4ad1e4/screenshots/01.webp",
         "sha256": "02b255ee6e8566548829fa3e93458d28dc1dad69abcfa54718c3c6a94183fa56",
-        "caption": "英雄傳說 閃之軌跡I：改 -Thors Military Academy 1204- — capture 1 · 2026-12-03T23:58:08.877Z"
+        "caption": "The Legend of Heroes: Trails of Cold Steel — capture 1 · 2026-12-03T23:58:08.877Z"
       },
       {
         "path": "assets/CUSA11905/s_c212a1f741ed45558e157d5b0a4ad1e4/screenshots/02.webp",
         "sha256": "f9e421667e9ba8406de9a3963169116cb8d32c8c6b93fd0d14ce165eda74272f",
-        "caption": "英雄傳說 閃之軌跡I：改 -Thors Military Academy 1204- — capture 2 · 2026-12-03T23:59:19.445Z"
+        "caption": "The Legend of Heroes: Trails of Cold Steel — capture 2 · 2026-12-03T23:59:19.445Z"
       },
       {
         "path": "assets/CUSA11905/s_c212a1f741ed45558e157d5b0a4ad1e4/screenshots/03.webp",
         "sha256": "fdeece4de40448e58e94dd5323bed833e299dd5e692741c3126a1dbf1e0ff4fb",
-        "caption": "英雄傳說 閃之軌跡I：改 -Thors Military Academy 1204- — capture 3 · 2026-12-04T00:01:17.869Z"
+        "caption": "The Legend of Heroes: Trails of Cold Steel — capture 3 · 2026-12-04T00:01:17.869Z"
       }
     ],
     "diagnostics": [
