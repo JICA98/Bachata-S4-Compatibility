@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_5ab277f029294eb8b92c7d8269f7fbf1",
+  "cusaId": "CUSA01073",
+  "testedAt": "2026-12-05T01:39:59.697535Z",
+  "status": "ingame",
+  "game": {
+    "version": "01.00",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.5",
+    "commit": "433c7f30a66c205dff5c3261431e550957f5d447"
+  },
+  "device": {
+    "manufacturer": "HONOR",
+    "model": "BVL-AN16",
+    "socId": "sm8650",
+    "socName": "Snapdragon 8 Gen 3",
+    "gpu": "Adreno 750",
+    "androidVersion": "17",
+    "ramBucketGb": 16
+  },
+  "driver": {
+    "id": "turnip-9d1305c60694b973",
+    "type": "turnip",
+    "name": "Turnip gen8 v3",
+    "version": "26.2.99",
+    "build": "9d1305c60694b973"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-9d1305c60694b973",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "PERFORMANCE",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": true,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "Ratchet & Clank: observed ingame during this test session. Measured native FPS: 12.7. Recorded duration: 248s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-a10020146334"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.5"
+  },
+  "performance": {
+    "nativeAverageFps": 12.67,
+    "testDurationSeconds": 248,
+    "framePacing": "severe-stutter",
+    "nativeOnePercentLowFps": 5.09
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA01073/s_5ab277f029294eb8b92c7d8269f7fbf1/screenshots/01.webp",
+        "sha256": "8bed16d37649e4d9a5683715aad3adf7cc91b87a0fd86dade25aeb40ae17a739",
+        "caption": "Ratchet & Clank — capture 1 · 2026-12-05T01:39:56.404Z"
+      },
+      {
+        "path": "assets/CUSA01073/s_5ab277f029294eb8b92c7d8269f7fbf1/screenshots/02.webp",
+        "sha256": "3f87a003b4ad4ce891aaf665fabf697bfc688f4625170edd3e0136023ed961fb",
+        "caption": "Ratchet & Clank — capture 2 · 2026-12-05T01:41:18.504Z"
+      },
+      {
+        "path": "assets/CUSA01073/s_5ab277f029294eb8b92c7d8269f7fbf1/screenshots/03.webp",
+        "sha256": "6855b8f36d33cb9ce7366f2efe00a64cf08a6de861adcd78e2ed172fa725b88c",
+        "caption": "Ratchet & Clank — capture 3 · 2026-12-05T01:42:24.064Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA01073/s_5ab277f029294eb8b92c7d8269f7fbf1/logs/01-application.log.gz",
+        "sha256": "717ebb3b88ad0cb8a3a76b0d8d533ef4bebf22dc1de17e52cd7a714cd2515b73",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA01073/s_5ab277f029294eb8b92c7d8269f7fbf1/logs/02-shadps4.log.gz",
+        "sha256": "4b9de44571685d327c7ef578440970ca479482919602a910a6b89e034c6b7630",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
