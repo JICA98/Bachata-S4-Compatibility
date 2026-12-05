@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T03:22:48Z",
+  "generatedAt": "2026-12-05T09:26:30Z",
   "currentRelease": "v0.2.7",
   "gameCount": 142,
   "games": [
@@ -883,26 +883,26 @@
       "cusaId": "CUSA02046",
       "title": "GODZILLA",
       "general": {
-        "score": 75,
-        "status": "ingame",
+        "score": 45,
+        "status": "menus",
         "confidence": "low",
         "reportCount": 1,
         "testerCount": 1,
         "deviceCount": 1,
-        "releaseTag": "v0.2.4",
-        "hasCurrentReports": false,
+        "releaseTag": "v0.2.7",
+        "hasCurrentReports": true,
         "performance": {
-          "min": 57.22,
-          "max": 57.22,
-          "average": 57.22,
+          "min": 59.66,
+          "max": 59.66,
+          "average": 59.66,
           "sampleCount": 1
         }
       },
-      "reportCount": 1,
-      "socCount": 1,
-      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA02046/s_3ea81530cff94a009eb5b83d20d96940/screenshots/03.webp",
-      "latestStatus": "ingame",
-      "latestTestedAt": "2026-10-02T04:04:38.290473Z"
+      "reportCount": 2,
+      "socCount": 2,
+      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA02046/s_20a4776895d449b698f2a1e453ea99eb/screenshots/01.webp",
+      "latestStatus": "menus",
+      "latestTestedAt": "2026-12-05T04:35:49.247807Z"
     },
     {
       "cusaId": "CUSA02058",

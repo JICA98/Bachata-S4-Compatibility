@@ -8,22 +8,39 @@
     "publisher": "Unknown"
   },
   "general": {
-    "score": 75,
-    "status": "ingame",
+    "score": 45,
+    "status": "menus",
     "confidence": "low",
     "reportCount": 1,
     "testerCount": 1,
     "deviceCount": 1,
-    "releaseTag": "v0.2.4",
-    "hasCurrentReports": false,
+    "releaseTag": "v0.2.7",
+    "hasCurrentReports": true,
     "performance": {
-      "min": 57.22,
-      "max": 57.22,
-      "average": 57.22,
+      "min": 59.66,
+      "max": 59.66,
+      "average": 59.66,
       "sampleCount": 1
     }
   },
   "socs": {
+    "sm7475": {
+      "score": 45,
+      "status": "menus",
+      "confidence": "low",
+      "reportCount": 1,
+      "testerCount": 1,
+      "deviceCount": 1,
+      "releaseTag": "v0.2.7",
+      "hasCurrentReports": true,
+      "performance": {
+        "min": 59.66,
+        "max": 59.66,
+        "average": 59.66,
+        "sampleCount": 1
+      },
+      "recommendedSetup": null
+    },
     "sm8850": {
       "score": 75,
       "status": "ingame",
@@ -68,12 +85,81 @@
     }
   },
   "families": {
+    "adreno7": [
+      "sm7475"
+    ],
     "adreno8": [
       "sm8850"
     ]
   },
-  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA02046/s_3ea81530cff94a009eb5b83d20d96940/screenshots/03.webp",
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA02046/s_20a4776895d449b698f2a1e453ea99eb/screenshots/01.webp",
   "reports": [
+    {
+      "reportId": "s_20a4776895d449b698f2a1e453ea99eb",
+      "schemaVersion": 2,
+      "testedAt": "2026-12-05T04:35:49.247807Z",
+      "status": "menus",
+      "release": {
+        "tag": "v0.2.7",
+        "commit": "d61255db14c114885c2922880938081859c66415"
+      },
+      "gameVersion": "01.00",
+      "device": {
+        "manufacturer": "Xiaomi",
+        "model": "23049PCD8G",
+        "socId": "sm7475",
+        "socName": "Snapdragon 7+ Gen 2",
+        "gpu": "Adreno 725",
+        "androidVersion": "15",
+        "ramBucketGb": 12
+      },
+      "driver": {
+        "id": "turnip-ee5dda7a5c67966f",
+        "type": "turnip",
+        "name": "Turnip mojo-26.1 v2",
+        "version": "26.1.0",
+        "build": "ee5dda7a5c67966f"
+      },
+      "config": {
+        "requiredOverrides": {
+          "gpu.readbacks_mode": 0
+        },
+        "driverId": "turnip-ee5dda7a5c67966f",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "OFF",
+        "fexPreset": "DEFAULT",
+        "adrenoTurboMode": false,
+        "bigCoreAffinity": false,
+        "maliGpuOptimizations": false
+      },
+      "patches": [],
+      "performance": {
+        "nativeAverageFps": 59.66,
+        "nativeOnePercentLowFps": 38.08,
+        "outputAverageFps": null,
+        "testDurationSeconds": 170,
+        "framePacing": "smooth"
+      },
+      "result": {
+        "summary": "GODZILLA: observed menus during this test session. Measured native FPS: 59.0. Recorded duration: 70s. The game doesn't start! soft lock on tutorial.",
+        "notes": "",
+        "issues": []
+      },
+      "contributor": {
+        "publicId": "tester-bfe37462de1c",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.7"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA02046/s_20a4776895d449b698f2a1e453ea99eb/screenshots/01.webp",
+          "caption": "GODZILLA — capture 1 · 2026-12-05T04:35:49.034Z"
+        }
+      ]
+    },
     {
       "reportId": "s_3ea81530cff94a009eb5b83d20d96940",
       "schemaVersion": 2,
