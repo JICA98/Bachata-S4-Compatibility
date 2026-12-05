@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T03:28:00Z",
+  "generatedAt": "2026-12-05T03:22:48Z",
   "currentRelease": "v0.2.7",
   "gameCount": 142,
   "games": [
@@ -558,26 +558,26 @@
       "cusaId": "CUSA01073",
       "title": "Ratchet & Clank™: The Bouncer Weapon",
       "general": {
-        "score": 100,
-        "status": "playable",
+        "score": 75,
+        "status": "ingame",
         "confidence": "low",
         "reportCount": 1,
         "testerCount": 1,
         "deviceCount": 1,
-        "releaseTag": "v0.2.4",
+        "releaseTag": "v0.2.5",
         "hasCurrentReports": false,
         "performance": {
-          "min": 18.46,
-          "max": 18.46,
-          "average": 18.46,
+          "min": 12.67,
+          "max": 12.67,
+          "average": 12.67,
           "sampleCount": 1
         }
       },
-      "reportCount": 1,
-      "socCount": 1,
-      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA01073/s_49afea01fe6a4cbc920ed4a273e01c43/screenshots/03.webp",
-      "latestStatus": "playable",
-      "latestTestedAt": "2026-10-01T12:00:41.372101Z"
+      "reportCount": 2,
+      "socCount": 2,
+      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA01073/s_5ab277f029294eb8b92c7d8269f7fbf1/screenshots/03.webp",
+      "latestStatus": "ingame",
+      "latestTestedAt": "2026-12-05T01:39:59.697535Z"
     },
     {
       "cusaId": "CUSA01113",

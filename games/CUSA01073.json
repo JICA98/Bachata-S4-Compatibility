@@ -8,22 +8,64 @@
     "publisher": "Unknown"
   },
   "general": {
-    "score": 100,
-    "status": "playable",
+    "score": 75,
+    "status": "ingame",
     "confidence": "low",
     "reportCount": 1,
     "testerCount": 1,
     "deviceCount": 1,
-    "releaseTag": "v0.2.4",
+    "releaseTag": "v0.2.5",
     "hasCurrentReports": false,
     "performance": {
-      "min": 18.46,
-      "max": 18.46,
-      "average": 18.46,
+      "min": 12.67,
+      "max": 12.67,
+      "average": 12.67,
       "sampleCount": 1
     }
   },
   "socs": {
+    "sm8650": {
+      "score": 75,
+      "status": "ingame",
+      "confidence": "low",
+      "reportCount": 1,
+      "testerCount": 1,
+      "deviceCount": 1,
+      "releaseTag": "v0.2.5",
+      "hasCurrentReports": false,
+      "performance": {
+        "min": 12.67,
+        "max": 12.67,
+        "average": 12.67,
+        "sampleCount": 1
+      },
+      "recommendedSetup": {
+        "label": "known-working",
+        "reportId": "s_5ab277f029294eb8b92c7d8269f7fbf1",
+        "supportingReports": 1,
+        "supportingTesters": 1,
+        "driver": {
+          "id": "turnip-9d1305c60694b973",
+          "type": "turnip",
+          "name": "Turnip gen8 v3",
+          "version": "26.2.99",
+          "build": "9d1305c60694b973"
+        },
+        "config": {
+          "requiredOverrides": {
+            "gpu.readbacks_mode": 0
+          },
+          "driverId": "turnip-9d1305c60694b973",
+          "guestBackend": "FEX",
+          "frameGenerationMode": "OFF",
+          "fexPreset": "PERFORMANCE",
+          "adrenoTurboMode": true,
+          "bigCoreAffinity": true,
+          "maliGpuOptimizations": false
+        },
+        "patches": []
+      }
+    },
     "sm8750": {
       "score": 100,
       "status": "playable",
@@ -69,12 +111,89 @@
     }
   },
   "families": {
+    "adreno7": [
+      "sm8650"
+    ],
     "adreno8": [
       "sm8750"
     ]
   },
-  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA01073/s_49afea01fe6a4cbc920ed4a273e01c43/screenshots/03.webp",
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA01073/s_5ab277f029294eb8b92c7d8269f7fbf1/screenshots/03.webp",
   "reports": [
+    {
+      "reportId": "s_5ab277f029294eb8b92c7d8269f7fbf1",
+      "schemaVersion": 2,
+      "testedAt": "2026-12-05T01:39:59.697535Z",
+      "status": "ingame",
+      "release": {
+        "tag": "v0.2.5",
+        "commit": "433c7f30a66c205dff5c3261431e550957f5d447"
+      },
+      "gameVersion": "01.00",
+      "device": {
+        "manufacturer": "HONOR",
+        "model": "BVL-AN16",
+        "socId": "sm8650",
+        "socName": "Snapdragon 8 Gen 3",
+        "gpu": "Adreno 750",
+        "androidVersion": "17",
+        "ramBucketGb": 16
+      },
+      "driver": {
+        "id": "turnip-9d1305c60694b973",
+        "type": "turnip",
+        "name": "Turnip gen8 v3",
+        "version": "26.2.99",
+        "build": "9d1305c60694b973"
+      },
+      "config": {
+        "requiredOverrides": {
+          "gpu.readbacks_mode": 0
+        },
+        "driverId": "turnip-9d1305c60694b973",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "OFF",
+        "fexPreset": "PERFORMANCE",
+        "adrenoTurboMode": true,
+        "bigCoreAffinity": true,
+        "maliGpuOptimizations": false
+      },
+      "patches": [],
+      "performance": {
+        "nativeAverageFps": 12.67,
+        "nativeOnePercentLowFps": 5.09,
+        "outputAverageFps": null,
+        "testDurationSeconds": 248,
+        "framePacing": "severe-stutter"
+      },
+      "result": {
+        "summary": "Ratchet & Clank: observed ingame during this test session. Measured native FPS: 12.7. Recorded duration: 248s.",
+        "notes": "",
+        "issues": []
+      },
+      "contributor": {
+        "publicId": "tester-a10020146334",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.5"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA01073/s_5ab277f029294eb8b92c7d8269f7fbf1/screenshots/01.webp",
+          "caption": "Ratchet & Clank — capture 1 · 2026-12-05T01:39:56.404Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA01073/s_5ab277f029294eb8b92c7d8269f7fbf1/screenshots/02.webp",
+          "caption": "Ratchet & Clank — capture 2 · 2026-12-05T01:41:18.504Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA01073/s_5ab277f029294eb8b92c7d8269f7fbf1/screenshots/03.webp",
+          "caption": "Ratchet & Clank — capture 3 · 2026-12-05T01:42:24.064Z"
+        }
+      ]
+    },
     {
       "reportId": "s_49afea01fe6a4cbc920ed4a273e01c43",
       "schemaVersion": 2,
