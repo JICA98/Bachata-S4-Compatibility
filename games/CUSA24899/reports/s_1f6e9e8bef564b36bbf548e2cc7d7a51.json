@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_1f6e9e8bef564b36bbf548e2cc7d7a51",
+  "cusaId": "CUSA24899",
+  "testedAt": "2026-12-05T06:03:36.798720Z",
+  "status": "boots",
+  "game": {
+    "version": "01.00",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "nubia",
+    "model": "NX809J",
+    "socId": "sm8850",
+    "socName": "Snapdragon 8 Elite Gen 5",
+    "gpu": "Adreno 840",
+    "androidVersion": "16",
+    "ramBucketGb": 24
+  },
+  "driver": {
+    "id": "turnip-77f4435ceb1944c3",
+    "type": "turnip",
+    "name": "Turnip gen8 v5",
+    "version": "26.2.99",
+    "build": "77f4435ceb1944c3",
+    "source": "JICA98/bachata-s4-drivers gen8-v5"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": true,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "general.big_core_affinity": true,
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-77f4435ceb1944c3",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "ZEROFG_QUALITY_2X",
+    "fexPreset": "PERFORMANCE",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": true,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "Stray: observed boots during this test session. Measured native FPS: 18.1. Recorded duration: 354s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-66bbda83f53c"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "performance": {
+    "nativeAverageFps": 18.14,
+    "testDurationSeconds": 354,
+    "framePacing": "severe-stutter",
+    "nativeOnePercentLowFps": 8.68,
+    "outputAverageFps": 36.25
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA24899/s_1f6e9e8bef564b36bbf548e2cc7d7a51/screenshots/01.webp",
+        "sha256": "c68a0f4426c306fc091d42360b8746aa96cd433eb6c2403cf37ee8db94f21a83",
+        "caption": "Stray — capture 1 · 2026-12-05T06:03:34.012Z"
+      },
+      {
+        "path": "assets/CUSA24899/s_1f6e9e8bef564b36bbf548e2cc7d7a51/screenshots/02.webp",
+        "sha256": "baa97935dd27560be00f6ee97e779ae20df0acce4836531e6c58f332e2a7ba17",
+        "caption": "Stray — capture 2 · 2026-12-05T06:05:34.020Z"
+      },
+      {
+        "path": "assets/CUSA24899/s_1f6e9e8bef564b36bbf548e2cc7d7a51/screenshots/03.webp",
+        "sha256": "019a3a513c9dfef7bbd286ca1e591089a69964178392b0f72169e08568aa29a3",
+        "caption": "Stray — capture 3 · 2026-12-05T06:06:54.140Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA24899/s_1f6e9e8bef564b36bbf548e2cc7d7a51/logs/01-application.log.gz",
+        "sha256": "f0161a4c0e46f2a30ce8ab58ff26a158e6c229a4f366d485701aa3a013903bdb",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA24899/s_1f6e9e8bef564b36bbf548e2cc7d7a51/logs/02-shadps4.log.gz",
+        "sha256": "8e809a57994de01749a3b142fcfc230ea28e21fc557ef3a006bd83ca014a804d",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
