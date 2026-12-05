@@ -3,7 +3,7 @@
   "reportId": "s_5ab277f029294eb8b92c7d8269f7fbf1",
   "cusaId": "CUSA01073",
   "testedAt": "2026-12-05T01:39:59.697535Z",
-  "status": "nothing",
+  "status": "ingame",
   "game": {
     "version": "01.00",
     "region": "Europe"
@@ -54,7 +54,7 @@
   },
   "patches": [],
   "result": {
-    "summary": "Ratchet & Clank™: The Bouncer Weapon: observed nothing during this test session. Measured native FPS: 12.7. Recorded duration: 248s.",
+    "summary": "Ratchet & Clank: observed ingame during this test session. Measured native FPS: 12.7. Recorded duration: 248s.",
     "notes": "",
     "issues": []
   },
@@ -76,17 +76,17 @@
       {
         "path": "assets/CUSA01073/s_5ab277f029294eb8b92c7d8269f7fbf1/screenshots/01.webp",
         "sha256": "8bed16d37649e4d9a5683715aad3adf7cc91b87a0fd86dade25aeb40ae17a739",
-        "caption": "Ratchet & Clank™: The Bouncer Weapon — capture 1 · 2026-12-05T01:39:56.404Z"
+        "caption": "Ratchet & Clank — capture 1 · 2026-12-05T01:39:56.404Z"
       },
       {
         "path": "assets/CUSA01073/s_5ab277f029294eb8b92c7d8269f7fbf1/screenshots/02.webp",
         "sha256": "3f87a003b4ad4ce891aaf665fabf697bfc688f4625170edd3e0136023ed961fb",
-        "caption": "Ratchet & Clank™: The Bouncer Weapon — capture 2 · 2026-12-05T01:41:18.504Z"
+        "caption": "Ratchet & Clank — capture 2 · 2026-12-05T01:41:18.504Z"
       },
       {
         "path": "assets/CUSA01073/s_5ab277f029294eb8b92c7d8269f7fbf1/screenshots/03.webp",
         "sha256": "6855b8f36d33cb9ce7366f2efe00a64cf08a6de861adcd78e2ed172fa725b88c",
-        "caption": "Ratchet & Clank™: The Bouncer Weapon — capture 3 · 2026-12-05T01:42:24.064Z"
+        "caption": "Ratchet & Clank — capture 3 · 2026-12-05T01:42:24.064Z"
       }
     ],
     "diagnostics": [
