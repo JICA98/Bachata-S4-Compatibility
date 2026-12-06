@@ -14,12 +14,12 @@
     "reportCount": 1,
     "testerCount": 1,
     "deviceCount": 1,
-    "releaseTag": "v0.2.5",
-    "hasCurrentReports": false,
+    "releaseTag": "v0.2.7",
+    "hasCurrentReports": true,
     "performance": {
-      "min": 23.75,
-      "max": 23.75,
-      "average": 23.75,
+      "min": 28.91,
+      "max": 28.91,
+      "average": 28.91,
       "sampleCount": 1
     }
   },
@@ -207,104 +207,39 @@
       "reportCount": 1,
       "testerCount": 1,
       "deviceCount": 1,
-      "releaseTag": "v0.2.4",
-      "hasCurrentReports": false,
+      "releaseTag": "v0.2.7",
+      "hasCurrentReports": true,
       "performance": {
-        "min": 32.85,
-        "max": 32.85,
-        "average": 32.85,
+        "min": 28.91,
+        "max": 28.91,
+        "average": 28.91,
         "sampleCount": 1
       },
       "recommendedSetup": {
         "label": "known-working",
-        "reportId": "s_42158fcfcd884e50a8a5863c07cb0b9a",
+        "reportId": "s_d09f4da38db8417a8a039d2b0cda1563",
         "supportingReports": 1,
         "supportingTesters": 1,
         "driver": {
           "id": "turnip-ee5dda7a5c67966f",
           "type": "turnip",
           "name": "Turnip mojo-26.1 v2",
-          "version": "mojo-26.1-v2",
-          "build": "26.1.0"
+          "version": "26.1.0",
+          "build": "ee5dda7a5c67966f"
         },
         "config": {
           "requiredOverrides": {
-            "general.big_core_affinity": true,
-            "gpu.dump_shaders": true,
-            "gpu.readbacks_mode": 0,
-            "gpu.internal_screen_width": 640,
-            "gpu.internal_screen_height": 360
+            "gpu.readbacks_mode": 0
           },
           "driverId": "turnip-ee5dda7a5c67966f",
           "guestBackend": "FEX",
           "frameGenerationMode": "OFF",
-          "fexPreset": "PERFORMANCE",
-          "adrenoTurboMode": true,
-          "bigCoreAffinity": true,
+          "fexPreset": "DEFAULT",
+          "adrenoTurboMode": false,
+          "bigCoreAffinity": false,
           "maliGpuOptimizations": false
         },
-        "patches": [
-          {
-            "id": "bloodborne-lod-lowest",
-            "revision": "2026.10.01.13399220021802570842"
-          },
-          {
-            "id": "bloodborne-lower-corpse-physics",
-            "revision": "2026.10.01.13399220021802570842"
-          },
-          {
-            "id": "bloodborne-no-aa",
-            "revision": "2026.10.01.13399220021802570842"
-          },
-          {
-            "id": "bloodborne-no-chromatic-aberration",
-            "revision": "2026.10.01.13399220021802570842"
-          },
-          {
-            "id": "bloodborne-no-dof",
-            "revision": "2026.10.01.13399220021802570842"
-          },
-          {
-            "id": "bloodborne-no-dynamic-shadows",
-            "revision": "2026.10.01.13399220021802570842"
-          },
-          {
-            "id": "bloodborne-no-motion-blur",
-            "revision": "2026.10.01.13399220021802570842"
-          },
-          {
-            "id": "bloodborne-no-ssao",
-            "revision": "2026.10.01.13399220021802570842"
-          },
-          {
-            "id": "bloodborne-performance",
-            "revision": "2026.10.01.13399220021802570842"
-          },
-          {
-            "id": "bloodborne-resolution-640x360",
-            "revision": "2026.10.01.13399220021802570842"
-          },
-          {
-            "id": "bloodborne-skip-intro",
-            "revision": "2026.10.01.13399220021802570842"
-          },
-          {
-            "id": "disable-facegen",
-            "revision": "2026.10.01.13399220021802570842"
-          },
-          {
-            "id": "lower-specific-renders-perf-increase",
-            "revision": "2026.10.01.13399220021802570842"
-          },
-          {
-            "id": "rgba8f-color-space-perf-increase",
-            "revision": "2026.10.01.13399220021802570842"
-          },
-          {
-            "id": "uncap-fps",
-            "revision": "2026.10.01.13399220021802570842"
-          }
-        ]
+        "patches": []
       }
     }
   },
@@ -317,8 +252,82 @@
       "sm8850"
     ]
   },
-  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA03173/s_3d2eb719b3d941ce8ba3604269c94365/screenshots/03.webp",
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA03173/s_d09f4da38db8417a8a039d2b0cda1563/screenshots/03.webp",
   "reports": [
+    {
+      "reportId": "s_d09f4da38db8417a8a039d2b0cda1563",
+      "schemaVersion": 2,
+      "testedAt": "2026-12-06T01:50:52.070190Z",
+      "status": "ingame",
+      "release": {
+        "tag": "v0.2.7",
+        "commit": "d61255db14c114885c2922880938081859c66415"
+      },
+      "gameVersion": "01.09",
+      "device": {
+        "manufacturer": "Xiaomi",
+        "model": "25102PCBEG",
+        "socId": "sm8850",
+        "socName": "Snapdragon 8 Elite Gen 5",
+        "gpu": "Adreno 840",
+        "androidVersion": "17",
+        "ramBucketGb": 16
+      },
+      "driver": {
+        "id": "turnip-ee5dda7a5c67966f",
+        "type": "turnip",
+        "name": "Turnip mojo-26.1 v2",
+        "version": "26.1.0",
+        "build": "ee5dda7a5c67966f"
+      },
+      "config": {
+        "requiredOverrides": {
+          "gpu.readbacks_mode": 0
+        },
+        "driverId": "turnip-ee5dda7a5c67966f",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "OFF",
+        "fexPreset": "DEFAULT",
+        "adrenoTurboMode": false,
+        "bigCoreAffinity": false,
+        "maliGpuOptimizations": false
+      },
+      "patches": [],
+      "performance": {
+        "nativeAverageFps": 28.91,
+        "nativeOnePercentLowFps": 12.38,
+        "outputAverageFps": null,
+        "testDurationSeconds": 242,
+        "framePacing": "severe-stutter"
+      },
+      "result": {
+        "summary": "Bloodborne: observed ingame during this test session. Measured native FPS: 28.9. Recorded duration: 242s.",
+        "notes": "",
+        "issues": []
+      },
+      "contributor": {
+        "publicId": "tester-6ad3dd570394",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.7"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA03173/s_d09f4da38db8417a8a039d2b0cda1563/screenshots/01.webp",
+          "caption": "Bloodborne — capture 1 · 2026-12-06T01:50:51.874Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA03173/s_d09f4da38db8417a8a039d2b0cda1563/screenshots/02.webp",
+          "caption": "Bloodborne — capture 2 · 2026-12-06T01:52:07.110Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA03173/s_d09f4da38db8417a8a039d2b0cda1563/screenshots/03.webp",
+          "caption": "Bloodborne — capture 3 · 2026-12-06T01:53:28.914Z"
+        }
+      ]
+    },
     {
       "reportId": "s_3d2eb719b3d941ce8ba3604269c94365",
       "schemaVersion": 2,
