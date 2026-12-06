@@ -3,7 +3,7 @@
   "reportId": "s_d09f4da38db8417a8a039d2b0cda1563",
   "cusaId": "CUSA03173",
   "testedAt": "2026-12-06T01:50:52.070190Z",
-  "status": "playable",
+  "status": "ingame",
   "game": {
     "version": "01.09",
     "region": "Europe"
@@ -55,7 +55,7 @@
   },
   "patches": [],
   "result": {
-    "summary": "Bloodborne: observed playable during this test session. Measured native FPS: 28.9. Recorded duration: 242s.",
+    "summary": "Bloodborne: observed ingame during this test session. Measured native FPS: 28.9. Recorded duration: 242s.",
     "notes": "",
     "issues": []
   },
