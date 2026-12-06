@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_8d632acac24341aaa76432732592aa10",
+  "cusaId": "CUSA20539",
+  "testedAt": "2026-12-06T19:35:30.076211Z",
+  "status": "boots",
+  "game": {
+    "version": "01.00",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "motorola",
+    "model": "motorola edge 60 stylus",
+    "socId": "sm7435",
+    "socName": "SM7435",
+    "gpu": "Unknown",
+    "androidVersion": "16",
+    "ramBucketGb": 8
+  },
+  "driver": {
+    "id": "turnip-1b594cbce6b01618",
+    "type": "turnip",
+    "name": "Turnip main 27.0-devel glibc (f2ccbe6)",
+    "version": "26.99.99",
+    "build": "1b594cbce6b01618",
+    "source": "local/mesa-main-27 main-27.0-f2ccbe6"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-1b594cbce6b01618",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "DEFAULT",
+    "adrenoTurboMode": false,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "Song Of Horror: observed boots during this test session. Measured native FPS: 10.4. Recorded duration: 494s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-dfb520a43e76"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "performance": {
+    "nativeAverageFps": 10.38,
+    "testDurationSeconds": 494,
+    "framePacing": "stuttery",
+    "nativeOnePercentLowFps": 2.67
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA20539/s_8d632acac24341aaa76432732592aa10/screenshots/01.webp",
+        "sha256": "5295162db097a005af998bd075ef0e80dd209612660a8a02fe36926f9224f0e8",
+        "caption": "Song Of Horror — capture 1 · 2026-12-06T19:35:26.419Z"
+      },
+      {
+        "path": "assets/CUSA20539/s_8d632acac24341aaa76432732592aa10/screenshots/02.webp",
+        "sha256": "ee221342e43e0af61c66c1682f48330e880b2ce27ea1682d56e61d87ff648e61",
+        "caption": "Song Of Horror — capture 2 · 2026-12-06T19:36:38.055Z"
+      },
+      {
+        "path": "assets/CUSA20539/s_8d632acac24341aaa76432732592aa10/screenshots/03.webp",
+        "sha256": "7dca71925bc03b964e384042d0d71e1e4a136b0d09eb4528530aaea3ee6bdc8c",
+        "caption": "Song Of Horror — capture 3 · 2026-12-06T19:37:41.143Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA20539/s_8d632acac24341aaa76432732592aa10/logs/01-application.log.gz",
+        "sha256": "4d1ecc02a34b2dd8465e6e84b966337fce160bec1d56239435999a0d8c0be827",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA20539/s_8d632acac24341aaa76432732592aa10/logs/02-shadps4.log.gz",
+        "sha256": "bb454681917fd1613a5b59aab517b515e58cae1e2ea2bc6a1ce0648200170f40",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
