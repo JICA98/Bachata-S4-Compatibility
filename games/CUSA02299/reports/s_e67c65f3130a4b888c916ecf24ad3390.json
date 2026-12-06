@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_e67c65f3130a4b888c916ecf24ad3390",
+  "cusaId": "CUSA02299",
+  "testedAt": "2026-11-29T06:07:08.733428Z",
+  "status": "boots",
+  "game": {
+    "version": "01.19",
+    "region": "North America"
+  },
+  "release": {
+    "tag": "v0.2.6",
+    "commit": "99ceb85ebe0e43bda5e265c4cb0d236652a2a384"
+  },
+  "device": {
+    "manufacturer": "samsung",
+    "model": "SM-S918B",
+    "socId": "sm8550",
+    "socName": "SM8550",
+    "gpu": "Unknown",
+    "androidVersion": "17",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "turnip-a7b1209e9cd4e87a",
+    "type": "turnip",
+    "name": "Turnip Gen8 V36",
+    "version": "26.2.99",
+    "build": "a7b1209e9cd4e87a",
+    "source": "StevenMXZ/Adreno-Tools-Drivers v36"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-a7b1209e9cd4e87a",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "PERFORMANCE",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "Marvel's Spider-Man: observed boots during this test session.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-e543b54b6025"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.6"
+  },
+  "evidence": {
+    "screenshots": [],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA02299/s_e67c65f3130a4b888c916ecf24ad3390/logs/01-application.log.gz",
+        "sha256": "4b84464547d7d25f9a93f1d33658dc4e1391038e71fb803f37ffcb2fcf6f90d5",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA02299/s_e67c65f3130a4b888c916ecf24ad3390/logs/02-shadps4.log.gz",
+        "sha256": "a74e2a0ce02825b1e12f53d7533714ee633d08a6371e445994534768a12a5dc6",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
