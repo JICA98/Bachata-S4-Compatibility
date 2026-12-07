@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_fce8cb6ef49643a1a0bb78052dda51f5",
+  "cusaId": "CUSA28000",
+  "testedAt": "2026-12-07T01:21:51.547520Z",
+  "status": "ingame",
+  "game": {
+    "version": "01.00",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "Xiaomi",
+    "model": "22101320G",
+    "socId": "sm7325",
+    "socName": "SM7325",
+    "gpu": "Unknown",
+    "androidVersion": "14",
+    "ramBucketGb": 8
+  },
+  "driver": {
+    "id": "turnip-ee5dda7a5c67966f",
+    "type": "turnip",
+    "name": "Turnip mojo-26.1 v2",
+    "version": "26.1.0",
+    "build": "ee5dda7a5c67966f",
+    "source": "JICA98/bachata-s4-drivers mojo-26.1-v2"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-ee5dda7a5c67966f",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "DEFAULT",
+    "adrenoTurboMode": false,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "CUSA28000: session ended at SESSION_STOPPING; exit code 0. A frame was rendered; further progress is unverified.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-09f2f2847219"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "performance": {
+    "nativeAverageFps": 54.78,
+    "testDurationSeconds": 298,
+    "framePacing": "severe-stutter",
+    "nativeOnePercentLowFps": 5.09
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA28000/s_fce8cb6ef49643a1a0bb78052dda51f5/screenshots/01.webp",
+        "sha256": "71d10952cd7ee89a62c7de50530a404dc9388078ec0c8933a4e62af6da90c197",
+        "caption": "Doki Doki Literature Club Plus — capture 1 · 2026-12-07T01:21:50.783Z"
+      },
+      {
+        "path": "assets/CUSA28000/s_fce8cb6ef49643a1a0bb78052dda51f5/screenshots/02.webp",
+        "sha256": "a705e7c1cc0e50d6a1147de2cb2165a5257a0d396f7a45930e9a628ef66e5373",
+        "caption": "Doki Doki Literature Club Plus — capture 2 · 2026-12-07T01:22:52.775Z"
+      },
+      {
+        "path": "assets/CUSA28000/s_fce8cb6ef49643a1a0bb78052dda51f5/screenshots/03.webp",
+        "sha256": "567779427aa53fdd90e3f8647608a8a01c764ef75f1007c94fff1cc55da895c0",
+        "caption": "Doki Doki Literature Club Plus — capture 3 · 2026-12-07T01:25:10.027Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA28000/s_fce8cb6ef49643a1a0bb78052dda51f5/logs/01-application.log.gz",
+        "sha256": "60a237e7059986799dce93d38518ce4f7526eb84aeda1ef3b0cc99a47b4d9969",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA28000/s_fce8cb6ef49643a1a0bb78052dda51f5/logs/02-shadps4.log.gz",
+        "sha256": "5d79fc5853b267cc7c9db387b9ee4ed3232b37f55debf2f57e6cc0576880df1c",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
