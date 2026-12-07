@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T03:21:04Z",
+  "generatedAt": "2026-12-07T03:21:59Z",
   "currentRelease": "v0.2.7",
-  "gameCount": 142,
+  "gameCount": 143,
   "games": [
     {
       "cusaId": "CUSA00003",
@@ -3053,6 +3053,31 @@
       "thumbnail": "https://bachatas4.games/evidence/assets/CUSA26967/s_eabac7ed0894484d900aa4cdd23e8709/screenshots/01.webp",
       "latestStatus": "nothing",
       "latestTestedAt": "2026-10-03T08:40:24.351402Z"
+    },
+    {
+      "cusaId": "CUSA28000",
+      "title": "Doki Doki Literature Club Plus",
+      "general": {
+        "score": 75,
+        "status": "ingame",
+        "confidence": "low",
+        "reportCount": 1,
+        "testerCount": 1,
+        "deviceCount": 1,
+        "releaseTag": "v0.2.7",
+        "hasCurrentReports": true,
+        "performance": {
+          "min": 54.78,
+          "max": 54.78,
+          "average": 54.78,
+          "sampleCount": 1
+        }
+      },
+      "reportCount": 1,
+      "socCount": 1,
+      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA28000/s_fce8cb6ef49643a1a0bb78052dda51f5/screenshots/03.webp",
+      "latestStatus": "ingame",
+      "latestTestedAt": "2026-12-07T01:21:51.547520Z"
     },
     {
       "cusaId": "CUSA28972",

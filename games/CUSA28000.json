@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 2,
+  "generatedForRelease": "v0.2.7",
+  "game": {
+    "cusaId": "CUSA28000",
+    "title": "Doki Doki Literature Club Plus",
+    "region": "Europe",
+    "publisher": "Unknown"
+  },
+  "general": {
+    "score": 75,
+    "status": "ingame",
+    "confidence": "low",
+    "reportCount": 1,
+    "testerCount": 1,
+    "deviceCount": 1,
+    "releaseTag": "v0.2.7",
+    "hasCurrentReports": true,
+    "performance": {
+      "min": 54.78,
+      "max": 54.78,
+      "average": 54.78,
+      "sampleCount": 1
+    }
+  },
+  "socs": {
+    "sm7325": {
+      "score": 75,
+      "status": "ingame",
+      "confidence": "low",
+      "reportCount": 1,
+      "testerCount": 1,
+      "deviceCount": 1,
+      "releaseTag": "v0.2.7",
+      "hasCurrentReports": true,
+      "performance": {
+        "min": 54.78,
+        "max": 54.78,
+        "average": 54.78,
+        "sampleCount": 1
+      },
+      "recommendedSetup": {
+        "label": "known-working",
+        "reportId": "s_fce8cb6ef49643a1a0bb78052dda51f5",
+        "supportingReports": 1,
+        "supportingTesters": 1,
+        "driver": {
+          "id": "turnip-ee5dda7a5c67966f",
+          "type": "turnip",
+          "name": "Turnip mojo-26.1 v2",
+          "version": "26.1.0",
+          "build": "ee5dda7a5c67966f"
+        },
+        "config": {
+          "requiredOverrides": {
+            "gpu.readbacks_mode": 0
+          },
+          "driverId": "turnip-ee5dda7a5c67966f",
+          "guestBackend": "FEX",
+          "frameGenerationMode": "OFF",
+          "fexPreset": "DEFAULT",
+          "adrenoTurboMode": false,
+          "bigCoreAffinity": false,
+          "maliGpuOptimizations": false
+        },
+        "patches": []
+      }
+    }
+  },
+  "families": {
+    "adreno6": [
+      "sm7325"
+    ]
+  },
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA28000/s_fce8cb6ef49643a1a0bb78052dda51f5/screenshots/03.webp",
+  "reports": [
+    {
+      "reportId": "s_fce8cb6ef49643a1a0bb78052dda51f5",
+      "schemaVersion": 2,
+      "testedAt": "2026-12-07T01:21:51.547520Z",
+      "status": "ingame",
+      "release": {
+        "tag": "v0.2.7",
+        "commit": "d61255db14c114885c2922880938081859c66415"
+      },
+      "gameVersion": "01.00",
+      "device": {
+        "manufacturer": "Xiaomi",
+        "model": "22101320G",
+        "socId": "sm7325",
+        "socName": "SM7325",
+        "gpu": "Unknown",
+        "androidVersion": "14",
+        "ramBucketGb": 8
+      },
+      "driver": {
+        "id": "turnip-ee5dda7a5c67966f",
+        "type": "turnip",
+        "name": "Turnip mojo-26.1 v2",
+        "version": "26.1.0",
+        "build": "ee5dda7a5c67966f"
+      },
+      "config": {
+        "requiredOverrides": {
+          "gpu.readbacks_mode": 0
+        },
+        "driverId": "turnip-ee5dda7a5c67966f",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "OFF",
+        "fexPreset": "DEFAULT",
+        "adrenoTurboMode": false,
+        "bigCoreAffinity": false,
+        "maliGpuOptimizations": false
+      },
+      "patches": [],
+      "performance": {
+        "nativeAverageFps": 54.78,
+        "nativeOnePercentLowFps": 5.09,
+        "outputAverageFps": null,
+        "testDurationSeconds": 298,
+        "framePacing": "severe-stutter"
+      },
+      "result": {
+        "summary": "CUSA28000: session ended at SESSION_STOPPING; exit code 0. A frame was rendered; further progress is unverified.",
+        "notes": "",
+        "issues": []
+      },
+      "contributor": {
+        "publicId": "tester-09f2f2847219",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.7"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA28000/s_fce8cb6ef49643a1a0bb78052dda51f5/screenshots/01.webp",
+          "caption": "Doki Doki Literature Club Plus — capture 1 · 2026-12-07T01:21:50.783Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA28000/s_fce8cb6ef49643a1a0bb78052dda51f5/screenshots/02.webp",
+          "caption": "Doki Doki Literature Club Plus — capture 2 · 2026-12-07T01:22:52.775Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA28000/s_fce8cb6ef49643a1a0bb78052dda51f5/screenshots/03.webp",
+          "caption": "Doki Doki Literature Club Plus — capture 3 · 2026-12-07T01:25:10.027Z"
+        }
+      ]
+    }
+  ]
+}
