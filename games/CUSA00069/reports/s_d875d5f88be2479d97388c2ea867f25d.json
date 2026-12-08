@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_d875d5f88be2479d97388c2ea867f25d",
+  "cusaId": "CUSA00069",
+  "testedAt": "2026-12-08T19:28:58.687751Z",
+  "status": "playable",
+  "game": {
+    "version": "01.00",
+    "region": "North America"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "vivo",
+    "model": "V2341",
+    "socId": "sm6450",
+    "socName": "Snapdragon 6 Gen 1",
+    "gpu": "Adreno 710",
+    "androidVersion": "16",
+    "ramBucketGb": 8
+  },
+  "driver": {
+    "id": "turnip-1b594cbce6b01618",
+    "type": "turnip",
+    "name": "Turnip main 27.0-devel glibc (f2ccbe6)",
+    "version": "26.99.99",
+    "build": "1b594cbce6b01618",
+    "source": "local/mesa-main-27 main-27.0-f2ccbe6"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": true,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 800,
+      "gpu.internal_screen_height": 600,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "general.big_core_affinity": true,
+      "gpu.readbacks_mode": 0,
+      "gpu.internal_screen_width": 800,
+      "gpu.internal_screen_height": 600
+    },
+    "driverId": "turnip-1b594cbce6b01618",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "PERFORMANCE",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": true,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "Rayman® Legends: observed playable during this test session. Measured native FPS: 46.2. Recorded duration: 495s.",
+    "notes": "Low-ish FPS because midrange Chipset",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-2bc99d94cf22"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "performance": {
+    "nativeAverageFps": 46.22,
+    "testDurationSeconds": 495,
+    "framePacing": "stuttery",
+    "nativeOnePercentLowFps": 23.42
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA00069/s_d875d5f88be2479d97388c2ea867f25d/screenshots/01.webp",
+        "sha256": "de0b9b4906daea91b58638ff842d17850ea4021e84ad6dfe6463272467515149",
+        "caption": "Rayman® Legends — capture 1 · 2026-12-08T19:28:57.278Z"
+      },
+      {
+        "path": "assets/CUSA00069/s_d875d5f88be2479d97388c2ea867f25d/screenshots/02.webp",
+        "sha256": "9c02c4257649e86799161e092eb7c3490741bca3ab151b8fba7196a2e43ed9b3",
+        "caption": "Rayman® Legends — capture 2 · 2026-12-08T19:30:58.358Z"
+      },
+      {
+        "path": "assets/CUSA00069/s_d875d5f88be2479d97388c2ea867f25d/screenshots/03.webp",
+        "sha256": "c50182831e805388fd06fd87888632518cb487b3242cc27b6b26dff60fc106b6",
+        "caption": "Rayman® Legends — capture 3 · 2026-12-08T19:34:37.082Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA00069/s_d875d5f88be2479d97388c2ea867f25d/logs/01-application.log.gz",
+        "sha256": "382e8de2d79323db808c02db677ff59e911632e30ae5d3f4b8ea76dc7d82ce77",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA00069/s_d875d5f88be2479d97388c2ea867f25d/logs/02-shadps4.log.gz",
+        "sha256": "08a25a81d15a32ae212b691687c86feef48ffc24489293ff2d12bbbc40e041e6",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
