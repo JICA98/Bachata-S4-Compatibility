@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_42fb1a81db6d4eac8f89721ce99ab554",
+  "cusaId": "CUSA00265",
+  "testedAt": "2026-12-08T18:16:03.567593Z",
+  "status": "playable",
+  "game": {
+    "version": "01.00",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "Xiaomi",
+    "model": "24018RPACG",
+    "socId": "sm8550",
+    "socName": "Snapdragon 8 Gen 2",
+    "gpu": "Adreno 740",
+    "androidVersion": "16",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "turnip-ee5dda7a5c67966f",
+    "type": "turnip",
+    "name": "Turnip mojo-26.1 v2",
+    "version": "26.1.0",
+    "build": "ee5dda7a5c67966f",
+    "source": "JICA98/bachata-s4-drivers mojo-26.1-v2"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-ee5dda7a5c67966f",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "DEFAULT",
+    "adrenoTurboMode": false,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "CUSA00265: session ended at SESSION_STOPPING; exit code 133. A frame was rendered; further progress is unverified.",
+    "notes": "it runs 20 30 fps on snapdragon gen 2 wow this is so beautiful this game playable but everyone needs to remember this is a beta ps4 emulator so we can't just say oh this cpu can't run old minecraft so this is an interesting experience",
+    "issues": [
+      "a-bit-laggy"
+    ]
+  },
+  "contributor": {
+    "publicId": "tester-227f71ce1084"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "performance": {
+    "nativeAverageFps": 38.25,
+    "testDurationSeconds": 357,
+    "framePacing": "severe-stutter",
+    "nativeOnePercentLowFps": 7.14
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA00265/s_42fb1a81db6d4eac8f89721ce99ab554/screenshots/01.webp",
+        "sha256": "f5f123ccf065a915a2b166d5eab077dff31b7f3e5161f558e14ea376d4166eee",
+        "caption": "Minecraft: PlayStation®4 Edition — capture 1 · 2026-12-08T18:16:02.979Z"
+      },
+      {
+        "path": "assets/CUSA00265/s_42fb1a81db6d4eac8f89721ce99ab554/screenshots/02.webp",
+        "sha256": "dd921652c47bdd9938e88e246f8d92125acdfc73811e5db030e8c63a3a5b8edb",
+        "caption": "Minecraft: PlayStation®4 Edition — capture 2 · 2026-12-08T18:19:07.499Z"
+      },
+      {
+        "path": "assets/CUSA00265/s_42fb1a81db6d4eac8f89721ce99ab554/screenshots/03.webp",
+        "sha256": "08e3b070c6de6fb270221893635ccf24d8dc1f3c3637f86a04be894cf1069d9f",
+        "caption": "Minecraft: PlayStation®4 Edition — capture 3 · 2026-12-08T18:20:09.207Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA00265/s_42fb1a81db6d4eac8f89721ce99ab554/logs/01-application.log.gz",
+        "sha256": "09865da12df35c21ae9dd96a5b015de6f5d6548dd8f0c562d24ca5f3150abdfc",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA00265/s_42fb1a81db6d4eac8f89721ce99ab554/logs/02-shadps4.log.gz",
+        "sha256": "2658a078e74dce3e7ee6b2e1bc2effdda00ed96f8e7fe1147b2b0bd36aa6bff2",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
