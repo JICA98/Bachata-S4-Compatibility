@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T03:19:13Z",
+  "generatedAt": "2026-12-10T03:19:28Z",
   "currentRelease": "v0.2.7",
-  "gameCount": 143,
+  "gameCount": 144,
   "games": [
     {
       "cusaId": "CUSA00003",
@@ -3578,6 +3578,31 @@
       "thumbnail": null,
       "latestStatus": "nothing",
       "latestTestedAt": "2026-10-04T02:31:25.496480Z"
+    },
+    {
+      "cusaId": "CUSA58027",
+      "title": "超新時空ゲイム ネプテューヌ∞",
+      "general": {
+        "score": 75,
+        "status": "ingame",
+        "confidence": "low",
+        "reportCount": 1,
+        "testerCount": 1,
+        "deviceCount": 1,
+        "releaseTag": "v0.2.7",
+        "hasCurrentReports": true,
+        "performance": {
+          "min": 30.52,
+          "max": 30.52,
+          "average": 30.52,
+          "sampleCount": 1
+        }
+      },
+      "reportCount": 1,
+      "socCount": 1,
+      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA58027/s_b9b0e47b08d84828ac4b93db9407957a/screenshots/03.webp",
+      "latestStatus": "ingame",
+      "latestTestedAt": "2026-12-09T08:01:23.974040Z"
     }
   ]
 }
