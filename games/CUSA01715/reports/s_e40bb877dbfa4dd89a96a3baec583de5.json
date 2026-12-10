@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_e40bb877dbfa4dd89a96a3baec583de5",
+  "cusaId": "CUSA01715",
+  "testedAt": "2026-12-10T07:46:12.007188Z",
+  "status": "boots",
+  "game": {
+    "version": "01.00",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "vivo",
+    "model": "V2401",
+    "socId": "sm6375",
+    "socName": "Snapdragon 695",
+    "gpu": "Adreno 619",
+    "androidVersion": "16",
+    "ramBucketGb": 8
+  },
+  "driver": {
+    "id": "turnip-1b594cbce6b01618",
+    "type": "turnip",
+    "name": "Turnip main 27.0-devel glibc (f2ccbe6)",
+    "version": "26.99.99",
+    "build": "1b594cbce6b01618",
+    "source": "local/mesa-main-27 main-27.0-f2ccbe6"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": true,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0,
+      "gpu.present_rb_swap": true
+    },
+    "driverId": "turnip-1b594cbce6b01618",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "ZEROFG_2X",
+    "fexPreset": "DEFAULT",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": true,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "God of War III Remastered: observed boots during this test session. Measured native FPS: 29.5. Recorded duration: 94s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-f41cfe691764"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "performance": {
+    "nativeAverageFps": 29.48,
+    "testDurationSeconds": 94,
+    "framePacing": "smooth",
+    "nativeOnePercentLowFps": 23.43,
+    "outputAverageFps": 58.89
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA01715/s_e40bb877dbfa4dd89a96a3baec583de5/screenshots/01.webp",
+        "sha256": "2e3186894c46dc6abd74f663291ed1b17b4fa99ef4c229f5d3ec0d99fe2d9632",
+        "caption": "God of War III Remastered — capture 1 · 2026-12-10T07:46:11.563Z"
+      },
+      {
+        "path": "assets/CUSA01715/s_e40bb877dbfa4dd89a96a3baec583de5/screenshots/02.webp",
+        "sha256": "2e3186894c46dc6abd74f663291ed1b17b4fa99ef4c229f5d3ec0d99fe2d9632",
+        "caption": "God of War III Remastered — capture 2 · 2026-12-10T07:47:16.491Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA01715/s_e40bb877dbfa4dd89a96a3baec583de5/logs/01-application.log.gz",
+        "sha256": "31f56046ff883e79fdc468f6382aeb6ee528fb578914e326d4d6b0cb3a1f3c28",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA01715/s_e40bb877dbfa4dd89a96a3baec583de5/logs/02-shadps4.log.gz",
+        "sha256": "b35b3d36498db2e3411973e92e013203b9feb0774629d1a06fef171c1e1f18f0",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
