@@ -8,22 +8,67 @@
     "publisher": "Unknown"
   },
   "general": {
-    "score": 25,
-    "status": "boots",
+    "score": 100,
+    "status": "playable",
     "confidence": "low",
     "reportCount": 1,
     "testerCount": 1,
     "deviceCount": 1,
-    "releaseTag": "v0.2.4",
-    "hasCurrentReports": false,
+    "releaseTag": "v0.2.7",
+    "hasCurrentReports": true,
     "performance": {
-      "min": null,
-      "max": null,
-      "average": null,
-      "sampleCount": 0
+      "min": 46.22,
+      "max": 46.22,
+      "average": 46.22,
+      "sampleCount": 1
     }
   },
   "socs": {
+    "sm6450": {
+      "score": 100,
+      "status": "playable",
+      "confidence": "low",
+      "reportCount": 1,
+      "testerCount": 1,
+      "deviceCount": 1,
+      "releaseTag": "v0.2.7",
+      "hasCurrentReports": true,
+      "performance": {
+        "min": 46.22,
+        "max": 46.22,
+        "average": 46.22,
+        "sampleCount": 1
+      },
+      "recommendedSetup": {
+        "label": "known-working",
+        "reportId": "s_d875d5f88be2479d97388c2ea867f25d",
+        "supportingReports": 1,
+        "supportingTesters": 1,
+        "driver": {
+          "id": "turnip-1b594cbce6b01618",
+          "type": "turnip",
+          "name": "Turnip main 27.0-devel glibc (f2ccbe6)",
+          "version": "26.99.99",
+          "build": "1b594cbce6b01618"
+        },
+        "config": {
+          "requiredOverrides": {
+            "general.big_core_affinity": true,
+            "gpu.readbacks_mode": 0,
+            "gpu.internal_screen_width": 800,
+            "gpu.internal_screen_height": 600
+          },
+          "driverId": "turnip-1b594cbce6b01618",
+          "guestBackend": "FEX",
+          "frameGenerationMode": "OFF",
+          "fexPreset": "PERFORMANCE",
+          "adrenoTurboMode": true,
+          "bigCoreAffinity": true,
+          "maliGpuOptimizations": false
+        },
+        "patches": []
+      }
+    },
     "sm8850": {
       "score": 25,
       "status": "boots",
@@ -43,12 +88,92 @@
     }
   },
   "families": {
+    "adreno7": [
+      "sm6450"
+    ],
     "adreno8": [
       "sm8850"
     ]
   },
-  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA00069/s_ce541a775d7241feb4159327bdd8079f/screenshots/01.webp",
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA00069/s_d875d5f88be2479d97388c2ea867f25d/screenshots/03.webp",
   "reports": [
+    {
+      "reportId": "s_d875d5f88be2479d97388c2ea867f25d",
+      "schemaVersion": 2,
+      "testedAt": "2026-12-08T19:28:58.687751Z",
+      "status": "playable",
+      "release": {
+        "tag": "v0.2.7",
+        "commit": "d61255db14c114885c2922880938081859c66415"
+      },
+      "gameVersion": "01.00",
+      "device": {
+        "manufacturer": "vivo",
+        "model": "V2341",
+        "socId": "sm6450",
+        "socName": "Snapdragon 6 Gen 1",
+        "gpu": "Adreno 710",
+        "androidVersion": "16",
+        "ramBucketGb": 8
+      },
+      "driver": {
+        "id": "turnip-1b594cbce6b01618",
+        "type": "turnip",
+        "name": "Turnip main 27.0-devel glibc (f2ccbe6)",
+        "version": "26.99.99",
+        "build": "1b594cbce6b01618"
+      },
+      "config": {
+        "requiredOverrides": {
+          "general.big_core_affinity": true,
+          "gpu.readbacks_mode": 0,
+          "gpu.internal_screen_width": 800,
+          "gpu.internal_screen_height": 600
+        },
+        "driverId": "turnip-1b594cbce6b01618",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "OFF",
+        "fexPreset": "PERFORMANCE",
+        "adrenoTurboMode": true,
+        "bigCoreAffinity": true,
+        "maliGpuOptimizations": false
+      },
+      "patches": [],
+      "performance": {
+        "nativeAverageFps": 46.22,
+        "nativeOnePercentLowFps": 23.42,
+        "outputAverageFps": null,
+        "testDurationSeconds": 495,
+        "framePacing": "stuttery"
+      },
+      "result": {
+        "summary": "Rayman® Legends: observed playable during this test session. Measured native FPS: 46.2. Recorded duration: 495s.",
+        "notes": "Low-ish FPS because midrange Chipset",
+        "issues": []
+      },
+      "contributor": {
+        "publicId": "tester-2bc99d94cf22",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.7"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA00069/s_d875d5f88be2479d97388c2ea867f25d/screenshots/01.webp",
+          "caption": "Rayman® Legends — capture 1 · 2026-12-08T19:28:57.278Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA00069/s_d875d5f88be2479d97388c2ea867f25d/screenshots/02.webp",
+          "caption": "Rayman® Legends — capture 2 · 2026-12-08T19:30:58.358Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA00069/s_d875d5f88be2479d97388c2ea867f25d/screenshots/03.webp",
+          "caption": "Rayman® Legends — capture 3 · 2026-12-08T19:34:37.082Z"
+        }
+      ]
+    },
     {
       "reportId": "s_ce541a775d7241feb4159327bdd8079f",
       "schemaVersion": 2,

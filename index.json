@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T03:19:01Z",
+  "generatedAt": "2026-12-10T03:19:13Z",
   "currentRelease": "v0.2.7",
   "gameCount": 143,
   "games": [
@@ -83,26 +83,26 @@
       "cusaId": "CUSA00069",
       "title": "Rayman® Legends",
       "general": {
-        "score": 25,
-        "status": "boots",
+        "score": 100,
+        "status": "playable",
         "confidence": "low",
         "reportCount": 1,
         "testerCount": 1,
         "deviceCount": 1,
-        "releaseTag": "v0.2.4",
-        "hasCurrentReports": false,
+        "releaseTag": "v0.2.7",
+        "hasCurrentReports": true,
         "performance": {
-          "min": null,
-          "max": null,
-          "average": null,
-          "sampleCount": 0
+          "min": 46.22,
+          "max": 46.22,
+          "average": 46.22,
+          "sampleCount": 1
         }
       },
-      "reportCount": 1,
-      "socCount": 1,
-      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA00069/s_ce541a775d7241feb4159327bdd8079f/screenshots/01.webp",
-      "latestStatus": "boots",
-      "latestTestedAt": "2026-10-03T17:23:50.843304Z"
+      "reportCount": 2,
+      "socCount": 2,
+      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA00069/s_d875d5f88be2479d97388c2ea867f25d/screenshots/03.webp",
+      "latestStatus": "playable",
+      "latestTestedAt": "2026-12-08T19:28:58.687751Z"
     },
     {
       "cusaId": "CUSA00076",
