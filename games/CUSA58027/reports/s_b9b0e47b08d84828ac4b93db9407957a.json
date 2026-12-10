@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_b9b0e47b08d84828ac4b93db9407957a",
+  "cusaId": "CUSA58027",
+  "testedAt": "2026-12-09T08:01:23.974040Z",
+  "status": "ingame",
+  "game": {
+    "version": "01.03",
+    "region": "Japan"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "Xiaomi",
+    "model": "24069PC21G",
+    "socId": "sm8635",
+    "socName": "SM8635",
+    "gpu": "Unknown",
+    "androidVersion": "16",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "turnip-ee5dda7a5c67966f",
+    "type": "turnip",
+    "name": "Turnip mojo-26.1 v2",
+    "version": "26.1.0",
+    "build": "ee5dda7a5c67966f",
+    "source": "JICA98/bachata-s4-drivers mojo-26.1-v2"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": true,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "general.big_core_affinity": true,
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-ee5dda7a5c67966f",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "DEFAULT",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "超新時空ゲイム ネプテューヌ∞: observed ingame during this test session. Measured native FPS: 30.5. Recorded duration: 531s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-c4d42d59bed5"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "performance": {
+    "nativeAverageFps": 30.52,
+    "testDurationSeconds": 531,
+    "framePacing": "severe-stutter",
+    "nativeOnePercentLowFps": 5.05
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA58027/s_b9b0e47b08d84828ac4b93db9407957a/screenshots/01.webp",
+        "sha256": "f21f8e2441900c74c67226b4dcf25dc98c0379231966f783cd26e6cf1b67c6ad",
+        "caption": "超新時空ゲイム ネプテューヌ∞ — capture 1 · 2026-12-09T08:01:21.483Z"
+      },
+      {
+        "path": "assets/CUSA58027/s_b9b0e47b08d84828ac4b93db9407957a/screenshots/02.webp",
+        "sha256": "11d8bef3c382f938fb879365da2abbf73254462bb0bd5df6585cfcb04f5f2dae",
+        "caption": "超新時空ゲイム ネプテューヌ∞ — capture 2 · 2026-12-09T08:04:35.951Z"
+      },
+      {
+        "path": "assets/CUSA58027/s_b9b0e47b08d84828ac4b93db9407957a/screenshots/03.webp",
+        "sha256": "29b55463ad05df5b0f2cd347bfd3e81f4e2b00a140c161b910a2713bb5fa11ad",
+        "caption": "超新時空ゲイム ネプテューヌ∞ — capture 3 · 2026-12-09T08:07:51.907Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA58027/s_b9b0e47b08d84828ac4b93db9407957a/logs/01-application.log.gz",
+        "sha256": "6fb9c5ff706e15ee8d6da3db87d16bbbafd01619c053c8119d3e30cd42645202",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA58027/s_b9b0e47b08d84828ac4b93db9407957a/logs/02-shadps4.log.gz",
+        "sha256": "ae994d6ab79ccc9bca32943868f9327a4c74f0cdb45cedca1ce6093a72ea9168",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
