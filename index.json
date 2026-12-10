@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T03:21:59Z",
+  "generatedAt": "2026-12-10T03:19:01Z",
   "currentRelease": "v0.2.7",
   "gameCount": 143,
   "games": [
@@ -258,26 +258,26 @@
       "cusaId": "CUSA00265",
       "title": "Minecraft: PlayStation®4 Edition",
       "general": {
-        "score": 75,
-        "status": "ingame",
-        "confidence": "medium",
-        "reportCount": 2,
-        "testerCount": 2,
-        "deviceCount": 2,
-        "releaseTag": "v0.2.4",
-        "hasCurrentReports": false,
+        "score": 100,
+        "status": "playable",
+        "confidence": "low",
+        "reportCount": 1,
+        "testerCount": 1,
+        "deviceCount": 1,
+        "releaseTag": "v0.2.7",
+        "hasCurrentReports": true,
         "performance": {
-          "min": 27.44,
-          "max": 36.32,
-          "average": 31.88,
-          "sampleCount": 2
+          "min": 38.25,
+          "max": 38.25,
+          "average": 38.25,
+          "sampleCount": 1
         }
       },
-      "reportCount": 3,
-      "socCount": 2,
-      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA00265/s_ba3a631c4f3244cfbb83b611719f804a/screenshots/03.webp",
-      "latestStatus": "ingame",
-      "latestTestedAt": "2026-10-11T09:11:02.947307Z"
+      "reportCount": 4,
+      "socCount": 3,
+      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA00265/s_42fb1a81db6d4eac8f89721ce99ab554/screenshots/03.webp",
+      "latestStatus": "playable",
+      "latestTestedAt": "2026-12-08T18:16:03.567593Z"
     },
     {
       "cusaId": "CUSA00341",
