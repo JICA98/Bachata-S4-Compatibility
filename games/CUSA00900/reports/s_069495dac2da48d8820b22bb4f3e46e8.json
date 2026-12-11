@@ -3,7 +3,7 @@
   "reportId": "s_069495dac2da48d8820b22bb4f3e46e8",
   "cusaId": "CUSA00900",
   "testedAt": "2026-12-11T10:49:33.002240Z",
-  "status": "playable",
+  "status": "compat(CUSA00900): set status playable -> ingame (screenshots show early gameplay)",
   "game": {
     "version": "01.09",
     "region": "North America"
