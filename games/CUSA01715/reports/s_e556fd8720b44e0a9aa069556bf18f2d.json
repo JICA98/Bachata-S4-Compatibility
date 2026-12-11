@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_e556fd8720b44e0a9aa069556bf18f2d",
+  "cusaId": "CUSA01715",
+  "testedAt": "2026-12-11T11:19:22.631985Z",
+  "status": "nothing",
+  "game": {
+    "version": "01.00",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.4",
+    "commit": "cca3d2dd730509f50b85676ed4f1164280cd1484"
+  },
+  "device": {
+    "manufacturer": "TECNO",
+    "model": "TECNO LJ9",
+    "socId": "mt6897",
+    "socName": "Dimensity 8300",
+    "gpu": "Mali-G615 MC6",
+    "androidVersion": "16",
+    "ramBucketGb": 8
+  },
+  "driver": {
+    "id": "turnip-a98028794db67e2a",
+    "type": "turnip",
+    "name": "PanVK G615",
+    "version": "PanVK-G615-1.0.8-FC-adrenotools.zip",
+    "build": "a98028794db67e2a"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": true,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 960,
+      "gpu.internal_screen_height": 540,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "general.big_core_affinity": true,
+      "gpu.readbacks_mode": 0,
+      "gpu.internal_screen_width": 960,
+      "gpu.internal_screen_height": 540
+    },
+    "driverId": "turnip-a98028794db67e2a",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "PERFORMANCE",
+    "adrenoTurboMode": false,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "CUSA01715: session ended at SESSION_STOPPING; exit code 135. A frame was rendered; further progress is unverified.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-b312dfac0065"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.4"
+  },
+  "evidence": {
+    "screenshots": [],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA01715/s_e556fd8720b44e0a9aa069556bf18f2d/logs/01-application.log.gz",
+        "sha256": "837722f4a26237a382fcc0bef487e30b7a9d44a91f695508f7b31659fa49aee5",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA01715/s_e556fd8720b44e0a9aa069556bf18f2d/logs/02-shadps4.log.gz",
+        "sha256": "4ec0950cff2d08b6b66a6c12beacfd3c9abee131173de0e00e7361f52bc4b5b4",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
