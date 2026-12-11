@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_0615cf99cd114dab9018344015225201",
+  "cusaId": "CUSA00900",
+  "testedAt": "2026-12-11T22:53:38.941347Z",
+  "status": "boots",
+  "game": {
+    "version": "01.00",
+    "region": "North America"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "nubia",
+    "model": "NX799J",
+    "socId": "sm8750",
+    "socName": "Snapdragon 8 Elite",
+    "gpu": "Adreno 830",
+    "androidVersion": "16",
+    "ramBucketGb": 16
+  },
+  "driver": {
+    "id": "turnip-77f4435ceb1944c3",
+    "type": "turnip",
+    "name": "Turnip gen8 v5",
+    "version": "26.2.99",
+    "build": "77f4435ceb1944c3",
+    "source": "JICA98/bachata-s4-drivers gen8-v5"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-77f4435ceb1944c3",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "DEFAULT",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "CUSA00900: session ended at SESSION_STOPPING; exit code 133. A frame was rendered; further progress is unverified.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-132b18fb1ddd"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "performance": {
+    "nativeAverageFps": 29.75,
+    "testDurationSeconds": 109,
+    "framePacing": "smooth",
+    "nativeOnePercentLowFps": 25.42
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA00900/s_0615cf99cd114dab9018344015225201/screenshots/01.webp",
+        "sha256": "44f3cd76e04ab053d025175c1abc57b63daf8e71a2dc9081cfb0ba037ab02bbc",
+        "caption": "Bloodborne — capture 1 · 2026-12-11T22:53:38.737Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA00900/s_0615cf99cd114dab9018344015225201/logs/01-application.log.gz",
+        "sha256": "4bdb15fc5ed2ed0040144d4c6a0fbd96b5f0b247a08a0cb2b487646bc5e07730",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA00900/s_0615cf99cd114dab9018344015225201/logs/02-shadps4.log.gz",
+        "sha256": "148294a64002cf2268680f7f6c5d85c6dcc37fd44eb2cc54169e4dd5dbce48cb",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
