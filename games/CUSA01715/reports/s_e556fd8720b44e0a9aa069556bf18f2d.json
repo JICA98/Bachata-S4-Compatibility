@@ -3,7 +3,7 @@
   "reportId": "s_e556fd8720b44e0a9aa069556bf18f2d",
   "cusaId": "CUSA01715",
   "testedAt": "2026-12-11T11:19:22.631985Z",
-  "status": "boots",
+  "status": "compat(CUSA01715): set status boots -> nothing (zero screenshots)",
   "game": {
     "version": "01.00",
     "region": "Europe"
