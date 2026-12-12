@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_2691b52ce77647d0a5db1673c74a42ad",
+  "cusaId": "CUSA57767",
+  "testedAt": "2026-12-12T09:10:57.561034Z",
+  "status": "playable",
+  "game": {
+    "version": "01.00",
+    "region": "North America"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "samsung",
+    "model": "SM-S916B",
+    "socId": "sm8550",
+    "socName": "SM8550",
+    "gpu": "Unknown",
+    "androidVersion": "17",
+    "ramBucketGb": 6
+  },
+  "driver": {
+    "id": "turnip-ee5dda7a5c67966f",
+    "type": "turnip",
+    "name": "Turnip mojo-26.1 v2",
+    "version": "26.1.0",
+    "build": "ee5dda7a5c67966f",
+    "source": "JICA98/bachata-s4-drivers mojo-26.1-v2"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-ee5dda7a5c67966f",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "DEFAULT",
+    "adrenoTurboMode": false,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "God of War Sons of Sparta: observed playable during this test session. Measured native FPS: 44.1. Recorded duration: 245s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-30d59e736023"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "performance": {
+    "nativeAverageFps": 44.12,
+    "testDurationSeconds": 245,
+    "framePacing": "severe-stutter",
+    "nativeOnePercentLowFps": 1.01
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA57767/s_2691b52ce77647d0a5db1673c74a42ad/screenshots/01.webp",
+        "sha256": "4a4a67a137ef6eb1d4e30589424b1623e7f294698829ee0e6796aa4ab945957a",
+        "caption": "God of War Sons of Sparta — capture 1 · 2026-12-12T09:10:55.074Z"
+      },
+      {
+        "path": "assets/CUSA57767/s_2691b52ce77647d0a5db1673c74a42ad/screenshots/02.webp",
+        "sha256": "8bdfb2342a9a88fa2cd2949e32f641aab4686a5c8ff3604c2e1eda42b6ef4bbb",
+        "caption": "God of War Sons of Sparta — capture 2 · 2026-12-12T09:11:57.254Z"
+      },
+      {
+        "path": "assets/CUSA57767/s_2691b52ce77647d0a5db1673c74a42ad/screenshots/03.webp",
+        "sha256": "d7705d501c8c9cfedff486d0f909422d5bf0daa6c255be778a2b9d78271e9bf7",
+        "caption": "God of War Sons of Sparta — capture 3 · 2026-12-12T09:13:05.558Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA57767/s_2691b52ce77647d0a5db1673c74a42ad/logs/01-application.log.gz",
+        "sha256": "68e7c9b50c12f90ef35cc122a719d757047152552d06c2f4927ae89cde2c2f4c",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA57767/s_2691b52ce77647d0a5db1673c74a42ad/logs/02-shadps4.log.gz",
+        "sha256": "451dd8c93d446fa45f27e0581cb5b8dd758dd0c37b2c8870dc635c7613bd17d2",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
