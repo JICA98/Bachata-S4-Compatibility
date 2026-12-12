@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 2,
+  "generatedForRelease": "v0.2.7",
+  "game": {
+    "cusaId": "CUSA57767",
+    "title": "God of War Sons of Sparta",
+    "region": "North America",
+    "publisher": "Unknown"
+  },
+  "general": {
+    "score": 100,
+    "status": "playable",
+    "confidence": "low",
+    "reportCount": 1,
+    "testerCount": 1,
+    "deviceCount": 1,
+    "releaseTag": "v0.2.7",
+    "hasCurrentReports": true,
+    "performance": {
+      "min": 44.12,
+      "max": 44.12,
+      "average": 44.12,
+      "sampleCount": 1
+    }
+  },
+  "socs": {
+    "sm8550": {
+      "score": 100,
+      "status": "playable",
+      "confidence": "low",
+      "reportCount": 1,
+      "testerCount": 1,
+      "deviceCount": 1,
+      "releaseTag": "v0.2.7",
+      "hasCurrentReports": true,
+      "performance": {
+        "min": 44.12,
+        "max": 44.12,
+        "average": 44.12,
+        "sampleCount": 1
+      },
+      "recommendedSetup": {
+        "label": "known-working",
+        "reportId": "s_2691b52ce77647d0a5db1673c74a42ad",
+        "supportingReports": 1,
+        "supportingTesters": 1,
+        "driver": {
+          "id": "turnip-ee5dda7a5c67966f",
+          "type": "turnip",
+          "name": "Turnip mojo-26.1 v2",
+          "version": "26.1.0",
+          "build": "ee5dda7a5c67966f"
+        },
+        "config": {
+          "requiredOverrides": {
+            "gpu.readbacks_mode": 0
+          },
+          "driverId": "turnip-ee5dda7a5c67966f",
+          "guestBackend": "FEX",
+          "frameGenerationMode": "OFF",
+          "fexPreset": "DEFAULT",
+          "adrenoTurboMode": false,
+          "bigCoreAffinity": false,
+          "maliGpuOptimizations": false
+        },
+        "patches": []
+      }
+    }
+  },
+  "families": {
+    "adreno7": [
+      "sm8550"
+    ]
+  },
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA57767/s_2691b52ce77647d0a5db1673c74a42ad/screenshots/03.webp",
+  "reports": [
+    {
+      "reportId": "s_2691b52ce77647d0a5db1673c74a42ad",
+      "schemaVersion": 2,
+      "testedAt": "2026-12-12T09:10:57.561034Z",
+      "status": "playable",
+      "release": {
+        "tag": "v0.2.7",
+        "commit": "d61255db14c114885c2922880938081859c66415"
+      },
+      "gameVersion": "01.00",
+      "device": {
+        "manufacturer": "samsung",
+        "model": "SM-S916B",
+        "socId": "sm8550",
+        "socName": "SM8550",
+        "gpu": "Unknown",
+        "androidVersion": "17",
+        "ramBucketGb": 6
+      },
+      "driver": {
+        "id": "turnip-ee5dda7a5c67966f",
+        "type": "turnip",
+        "name": "Turnip mojo-26.1 v2",
+        "version": "26.1.0",
+        "build": "ee5dda7a5c67966f"
+      },
+      "config": {
+        "requiredOverrides": {
+          "gpu.readbacks_mode": 0
+        },
+        "driverId": "turnip-ee5dda7a5c67966f",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "OFF",
+        "fexPreset": "DEFAULT",
+        "adrenoTurboMode": false,
+        "bigCoreAffinity": false,
+        "maliGpuOptimizations": false
+      },
+      "patches": [],
+      "performance": {
+        "nativeAverageFps": 44.12,
+        "nativeOnePercentLowFps": 1.01,
+        "outputAverageFps": null,
+        "testDurationSeconds": 245,
+        "framePacing": "severe-stutter"
+      },
+      "result": {
+        "summary": "God of War Sons of Sparta: observed playable during this test session. Measured native FPS: 44.1. Recorded duration: 245s.",
+        "notes": "",
+        "issues": []
+      },
+      "contributor": {
+        "publicId": "tester-30d59e736023",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.7"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA57767/s_2691b52ce77647d0a5db1673c74a42ad/screenshots/01.webp",
+          "caption": "God of War Sons of Sparta — capture 1 · 2026-12-12T09:10:55.074Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA57767/s_2691b52ce77647d0a5db1673c74a42ad/screenshots/02.webp",
+          "caption": "God of War Sons of Sparta — capture 2 · 2026-12-12T09:11:57.254Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA57767/s_2691b52ce77647d0a5db1673c74a42ad/screenshots/03.webp",
+          "caption": "God of War Sons of Sparta — capture 3 · 2026-12-12T09:13:05.558Z"
+        }
+      ]
+    }
+  ]
+}

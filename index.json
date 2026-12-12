@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T15:31:31Z",
+  "generatedAt": "2026-12-12T09:22:23Z",
   "currentRelease": "v0.2.7",
-  "gameCount": 144,
+  "gameCount": 145,
   "games": [
     {
       "cusaId": "CUSA00003",
@@ -3578,6 +3578,31 @@
       "thumbnail": null,
       "latestStatus": "nothing",
       "latestTestedAt": "2026-10-04T02:31:25.496480Z"
+    },
+    {
+      "cusaId": "CUSA57767",
+      "title": "God of War Sons of Sparta",
+      "general": {
+        "score": 100,
+        "status": "playable",
+        "confidence": "low",
+        "reportCount": 1,
+        "testerCount": 1,
+        "deviceCount": 1,
+        "releaseTag": "v0.2.7",
+        "hasCurrentReports": true,
+        "performance": {
+          "min": 44.12,
+          "max": 44.12,
+          "average": 44.12,
+          "sampleCount": 1
+        }
+      },
+      "reportCount": 1,
+      "socCount": 1,
+      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA57767/s_2691b52ce77647d0a5db1673c74a42ad/screenshots/03.webp",
+      "latestStatus": "playable",
+      "latestTestedAt": "2026-12-12T09:10:57.561034Z"
     },
     {
       "cusaId": "CUSA58027",
