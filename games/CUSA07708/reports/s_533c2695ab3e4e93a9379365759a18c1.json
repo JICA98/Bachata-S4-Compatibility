@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_533c2695ab3e4e93a9379365759a18c1",
+  "cusaId": "CUSA07708",
+  "testedAt": "2026-12-12T01:58:20.027258Z",
+  "status": "nothing",
+  "game": {
+    "version": "01.00",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "motorola",
+    "model": "XT2611-1",
+    "socId": "sm8845",
+    "socName": "SM8845",
+    "gpu": "Unknown",
+    "androidVersion": "16",
+    "ramBucketGb": 16
+  },
+  "driver": {
+    "id": "turnip-572e415c11b636ea",
+    "type": "turnip",
+    "name": "Turnip Gen8 V39",
+    "version": "26.99.99",
+    "build": "572e415c11b636ea"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-572e415c11b636ea",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "PERFORMANCE",
+    "adrenoTurboMode": false,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "CUSA07708: session ended at SESSION_STOPPING; exit code -1. No game frame was reached.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-f98bd5bc26b9"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "evidence": {
+    "screenshots": [],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA07708/s_533c2695ab3e4e93a9379365759a18c1/logs/01-application.log.gz",
+        "sha256": "966aea21833708dc20112fd3adfb6b2e313f5c62ce41c904cbe1d79eb9452dc4",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA07708/s_533c2695ab3e4e93a9379365759a18c1/logs/02-shadps4.log.gz",
+        "sha256": "411388716a87291c990523a0be79ca9ab3a817fb6219199851a38dd546ed551c",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
