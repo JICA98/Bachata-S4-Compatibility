@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_2c2f3dc0080647e4bcfe75b8321627f4",
+  "cusaId": "CUSA01715",
+  "testedAt": "2026-12-13T20:09:31.303777Z",
+  "status": "nothing",
+  "game": {
+    "version": "01.00",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "OnePlus",
+    "model": "CPH2619",
+    "socId": "sm6375",
+    "socName": "Snapdragon 695",
+    "gpu": "Adreno 619",
+    "androidVersion": "16",
+    "ramBucketGb": 8
+  },
+  "driver": {
+    "id": "turnip-d88cc68b232c53a0",
+    "type": "turnip",
+    "name": "Mesa Turnip Driver v25.3.0-R11",
+    "version": "25.2.99",
+    "build": "d88cc68b232c53a0",
+    "source": "K11MCH1/AdrenoToolsDrivers v25.3.0-rc.11"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-d88cc68b232c53a0",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "DEFAULT",
+    "adrenoTurboMode": false,
+    "bigCoreAffinity": true,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "CUSA01715: session ended at SESSION_STOPPING; exit code -1. No game frame was reached.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-7bce5ae5b8c4"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "evidence": {
+    "screenshots": [],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA01715/s_2c2f3dc0080647e4bcfe75b8321627f4/logs/01-application.log.gz",
+        "sha256": "8a93635bb0daccbc58921fffbc9a5c8c341a5fda73fbeacb5df34fb9bb73324f",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA01715/s_2c2f3dc0080647e4bcfe75b8321627f4/logs/02-shadps4.log.gz",
+        "sha256": "5f9d67a279443b0a3f7bf590272af0b0db439f572c3bb96053d7709dffdcb1ab",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
