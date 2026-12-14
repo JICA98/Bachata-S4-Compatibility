@@ -1,15 +1,23 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T07:42:03Z",
+  "generatedAt": "2026-12-14T14:31:36Z",
   "repository": "JICA98/Bachata-S4",
   "releases": [
+    {
+      "tag": "v0.2.8",
+      "name": "Bachata S4 v0.2.8",
+      "url": "https://github.com/JICA98/Bachata-S4/releases/tag/v0.2.8",
+      "publishedAt": "2026-12-14T08:22:48Z",
+      "prerelease": false,
+      "latest": true
+    },
     {
       "tag": "v0.2.7",
       "name": "Bachata S4 v0.2.7",
       "url": "https://github.com/JICA98/Bachata-S4/releases/tag/v0.2.7",
       "publishedAt": "2026-11-29T02:48:22Z",
       "prerelease": false,
-      "latest": true
+      "latest": false
     },
     {
       "tag": "jit-v1.2.0-3",
