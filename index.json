@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T14:31:51Z",
+  "generatedAt": "2026-12-14T15:20:12Z",
   "currentRelease": "v0.2.8",
   "gameCount": 145,
   "games": [
@@ -2833,26 +2833,26 @@
       "cusaId": "CUSA19345",
       "title": "Sonic Colors: Ultimate",
       "general": {
-        "score": 0,
-        "status": "nothing",
+        "score": 75,
+        "status": "ingame",
         "confidence": "low",
         "reportCount": 1,
         "testerCount": 1,
         "deviceCount": 1,
-        "releaseTag": "v0.2.4",
-        "hasCurrentReports": false,
+        "releaseTag": "v0.2.8",
+        "hasCurrentReports": true,
         "performance": {
-          "min": null,
-          "max": null,
-          "average": null,
-          "sampleCount": 0
+          "min": 58.35,
+          "max": 58.35,
+          "average": 58.35,
+          "sampleCount": 1
         }
       },
-      "reportCount": 1,
-      "socCount": 1,
-      "thumbnail": null,
-      "latestStatus": "nothing",
-      "latestTestedAt": "2026-10-02T01:07:14.540623Z"
+      "reportCount": 2,
+      "socCount": 2,
+      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA19345/s_07be387894a240c29806ea685354766a/screenshots/03.webp",
+      "latestStatus": "ingame",
+      "latestTestedAt": "2026-12-14T11:49:19.166448Z"
     },
     {
       "cusaId": "CUSA20499",

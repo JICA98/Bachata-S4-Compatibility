@@ -8,19 +8,19 @@
     "publisher": "Unknown"
   },
   "general": {
-    "score": 0,
-    "status": "nothing",
+    "score": 75,
+    "status": "ingame",
     "confidence": "low",
     "reportCount": 1,
     "testerCount": 1,
     "deviceCount": 1,
-    "releaseTag": "v0.2.4",
-    "hasCurrentReports": false,
+    "releaseTag": "v0.2.8",
+    "hasCurrentReports": true,
     "performance": {
-      "min": null,
-      "max": null,
-      "average": null,
-      "sampleCount": 0
+      "min": 58.35,
+      "max": 58.35,
+      "average": 58.35,
+      "sampleCount": 1
     }
   },
   "socs": {
@@ -40,15 +40,134 @@
         "sampleCount": 0
       },
       "recommendedSetup": null
+    },
+    "sm8750": {
+      "score": 75,
+      "status": "ingame",
+      "confidence": "low",
+      "reportCount": 1,
+      "testerCount": 1,
+      "deviceCount": 1,
+      "releaseTag": "v0.2.8",
+      "hasCurrentReports": true,
+      "performance": {
+        "min": 58.35,
+        "max": 58.35,
+        "average": 58.35,
+        "sampleCount": 1
+      },
+      "recommendedSetup": {
+        "label": "known-working",
+        "reportId": "s_07be387894a240c29806ea685354766a",
+        "supportingReports": 1,
+        "supportingTesters": 1,
+        "driver": {
+          "id": "turnip-77f4435ceb1944c3",
+          "type": "turnip",
+          "name": "Turnip gen8 v5",
+          "version": "26.2.99",
+          "build": "77f4435ceb1944c3"
+        },
+        "config": {
+          "requiredOverrides": {
+            "gpu.readbacks_mode": 0
+          },
+          "driverId": "turnip-77f4435ceb1944c3",
+          "guestBackend": "FEX",
+          "frameGenerationMode": "OFF",
+          "fexPreset": "SAFE",
+          "adrenoTurboMode": true,
+          "bigCoreAffinity": true,
+          "maliGpuOptimizations": false
+        },
+        "patches": []
+      }
     }
   },
   "families": {
     "mali-g": [
       "mt6897"
+    ],
+    "adreno8": [
+      "sm8750"
     ]
   },
-  "thumbnail": null,
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA19345/s_07be387894a240c29806ea685354766a/screenshots/03.webp",
   "reports": [
+    {
+      "reportId": "s_07be387894a240c29806ea685354766a",
+      "schemaVersion": 2,
+      "testedAt": "2026-12-14T11:49:19.166448Z",
+      "status": "ingame",
+      "release": {
+        "tag": "v0.2.8",
+        "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+      },
+      "gameVersion": "01.00",
+      "device": {
+        "manufacturer": "OnePlus",
+        "model": "PLQ110",
+        "socId": "sm8750",
+        "socName": "Snapdragon 8 Elite",
+        "gpu": "Adreno 830",
+        "androidVersion": "17",
+        "ramBucketGb": 16
+      },
+      "driver": {
+        "id": "turnip-77f4435ceb1944c3",
+        "type": "turnip",
+        "name": "Turnip gen8 v5",
+        "version": "26.2.99",
+        "build": "77f4435ceb1944c3"
+      },
+      "config": {
+        "requiredOverrides": {
+          "gpu.readbacks_mode": 0
+        },
+        "driverId": "turnip-77f4435ceb1944c3",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "OFF",
+        "fexPreset": "SAFE",
+        "adrenoTurboMode": true,
+        "bigCoreAffinity": true,
+        "maliGpuOptimizations": false
+      },
+      "patches": [],
+      "performance": {
+        "nativeAverageFps": 58.35,
+        "nativeOnePercentLowFps": 32.21,
+        "outputAverageFps": null,
+        "testDurationSeconds": 311,
+        "framePacing": "minor-stutter"
+      },
+      "result": {
+        "summary": "Sonic Colors: Ultimate: observed ingame during this test session. Measured native FPS: 58.4. Recorded duration: 311s.",
+        "notes": "",
+        "issues": []
+      },
+      "contributor": {
+        "publicId": "tester-426f703c12c1",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.8"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA19345/s_07be387894a240c29806ea685354766a/screenshots/01.webp",
+          "caption": "Sonic Colors: Ultimate — capture 1 · 2026-12-14T11:49:18.914Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA19345/s_07be387894a240c29806ea685354766a/screenshots/02.webp",
+          "caption": "Sonic Colors: Ultimate — capture 2 · 2026-12-14T11:50:25.690Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA19345/s_07be387894a240c29806ea685354766a/screenshots/03.webp",
+          "caption": "Sonic Colors: Ultimate — capture 3 · 2026-12-14T11:51:53.574Z"
+        }
+      ]
+    },
     {
       "reportId": "s_beeeb1fc70454911a64f67de4970c948",
       "schemaVersion": 2,
