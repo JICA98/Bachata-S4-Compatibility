@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedForRelease": "v0.2.7",
+  "generatedForRelease": "v0.2.8",
   "game": {
     "cusaId": "CUSA11905",
     "title": "The Legend of Heroes: Trails of Cold Steel",
@@ -15,7 +15,7 @@
     "testerCount": 1,
     "deviceCount": 1,
     "releaseTag": "v0.2.7",
-    "hasCurrentReports": true,
+    "hasCurrentReports": false,
     "performance": {
       "min": 58.07,
       "max": 58.07,
@@ -32,7 +32,7 @@
       "testerCount": 1,
       "deviceCount": 1,
       "releaseTag": "v0.2.7",
-      "hasCurrentReports": true,
+      "hasCurrentReports": false,
       "performance": {
         "min": 58.07,
         "max": 58.07,

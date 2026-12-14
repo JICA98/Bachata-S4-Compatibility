@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedForRelease": "v0.2.7",
+  "generatedForRelease": "v0.2.8",
   "game": {
     "cusaId": "CUSA02046",
     "title": "GODZILLA",
@@ -15,7 +15,7 @@
     "testerCount": 1,
     "deviceCount": 1,
     "releaseTag": "v0.2.7",
-    "hasCurrentReports": true,
+    "hasCurrentReports": false,
     "performance": {
       "min": 59.66,
       "max": 59.66,
@@ -32,7 +32,7 @@
       "testerCount": 1,
       "deviceCount": 1,
       "releaseTag": "v0.2.7",
-      "hasCurrentReports": true,
+      "hasCurrentReports": false,
       "performance": {
         "min": 59.66,
         "max": 59.66,

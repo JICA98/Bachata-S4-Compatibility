@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedForRelease": "v0.2.7",
+  "generatedForRelease": "v0.2.8",
   "game": {
     "cusaId": "CUSA03173",
     "title": "Bloodborne",
@@ -15,7 +15,7 @@
     "testerCount": 1,
     "deviceCount": 1,
     "releaseTag": "v0.2.7",
-    "hasCurrentReports": true,
+    "hasCurrentReports": false,
     "performance": {
       "min": 28.91,
       "max": 28.91,
@@ -208,7 +208,7 @@
       "testerCount": 1,
       "deviceCount": 1,
       "releaseTag": "v0.2.7",
-      "hasCurrentReports": true,
+      "hasCurrentReports": false,
       "performance": {
         "min": 28.91,
         "max": 28.91,

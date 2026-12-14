@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedForRelease": "v0.2.7",
+  "generatedForRelease": "v0.2.8",
   "game": {
     "cusaId": "CUSA57767",
     "title": "God of War Sons of Sparta",
@@ -15,7 +15,7 @@
     "testerCount": 1,
     "deviceCount": 1,
     "releaseTag": "v0.2.7",
-    "hasCurrentReports": true,
+    "hasCurrentReports": false,
     "performance": {
       "min": 44.12,
       "max": 44.12,
@@ -32,7 +32,7 @@
       "testerCount": 1,
       "deviceCount": 1,
       "releaseTag": "v0.2.7",
-      "hasCurrentReports": true,
+      "hasCurrentReports": false,
       "performance": {
         "min": 44.12,
         "max": 44.12,

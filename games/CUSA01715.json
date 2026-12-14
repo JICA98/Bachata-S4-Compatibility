@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedForRelease": "v0.2.7",
+  "generatedForRelease": "v0.2.8",
   "game": {
     "cusaId": "CUSA01715",
     "title": "God of War III Remastered",
@@ -15,7 +15,7 @@
     "testerCount": 2,
     "deviceCount": 2,
     "releaseTag": "v0.2.7",
-    "hasCurrentReports": true,
+    "hasCurrentReports": false,
     "performance": {
       "min": 20.55,
       "max": 23.84,
@@ -492,7 +492,7 @@
       "testerCount": 1,
       "deviceCount": 1,
       "releaseTag": "v0.2.7",
-      "hasCurrentReports": true,
+      "hasCurrentReports": false,
       "performance": {
         "min": 20.55,
         "max": 20.55,
@@ -1402,7 +1402,7 @@
       "testerCount": 1,
       "deviceCount": 1,
       "releaseTag": "v0.2.7",
-      "hasCurrentReports": true,
+      "hasCurrentReports": false,
       "performance": {
         "min": 23.84,
         "max": 23.84,

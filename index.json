@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T09:22:23Z",
-  "currentRelease": "v0.2.7",
+  "generatedAt": "2026-12-14T14:31:51Z",
+  "currentRelease": "v0.2.8",
   "gameCount": 145,
   "games": [
     {
@@ -90,7 +90,7 @@
         "testerCount": 1,
         "deviceCount": 1,
         "releaseTag": "v0.2.7",
-        "hasCurrentReports": true,
+        "hasCurrentReports": false,
         "performance": {
           "min": 46.22,
           "max": 46.22,
@@ -265,7 +265,7 @@
         "testerCount": 1,
         "deviceCount": 1,
         "releaseTag": "v0.2.7",
-        "hasCurrentReports": true,
+        "hasCurrentReports": false,
         "performance": {
           "min": 38.25,
           "max": 38.25,
@@ -415,7 +415,7 @@
         "testerCount": 1,
         "deviceCount": 1,
         "releaseTag": "v0.2.7",
-        "hasCurrentReports": true,
+        "hasCurrentReports": false,
         "performance": {
           "min": 13.69,
           "max": 13.69,
@@ -465,7 +465,7 @@
         "testerCount": 1,
         "deviceCount": 1,
         "releaseTag": "v0.2.7",
-        "hasCurrentReports": true,
+        "hasCurrentReports": false,
         "performance": {
           "min": 29.79,
           "max": 29.79,
@@ -715,7 +715,7 @@
         "testerCount": 2,
         "deviceCount": 2,
         "releaseTag": "v0.2.7",
-        "hasCurrentReports": true,
+        "hasCurrentReports": false,
         "performance": {
           "min": 20.55,
           "max": 23.84,
@@ -890,7 +890,7 @@
         "testerCount": 1,
         "deviceCount": 1,
         "releaseTag": "v0.2.7",
-        "hasCurrentReports": true,
+        "hasCurrentReports": false,
         "performance": {
           "min": 59.66,
           "max": 59.66,
@@ -915,7 +915,7 @@
         "testerCount": 1,
         "deviceCount": 1,
         "releaseTag": "v0.2.7",
-        "hasCurrentReports": true,
+        "hasCurrentReports": false,
         "performance": {
           "min": 53.49,
           "max": 53.49,
@@ -1090,7 +1090,7 @@
         "testerCount": 1,
         "deviceCount": 1,
         "releaseTag": "v0.2.7",
-        "hasCurrentReports": true,
+        "hasCurrentReports": false,
         "performance": {
           "min": 28.91,
           "max": 28.91,
@@ -2240,7 +2240,7 @@
         "testerCount": 1,
         "deviceCount": 1,
         "releaseTag": "v0.2.7",
-        "hasCurrentReports": true,
+        "hasCurrentReports": false,
         "performance": {
           "min": 58.07,
           "max": 58.07,
@@ -3065,7 +3065,7 @@
         "testerCount": 1,
         "deviceCount": 1,
         "releaseTag": "v0.2.7",
-        "hasCurrentReports": true,
+        "hasCurrentReports": false,
         "performance": {
           "min": 54.78,
           "max": 54.78,
@@ -3590,7 +3590,7 @@
         "testerCount": 1,
         "deviceCount": 1,
         "releaseTag": "v0.2.7",
-        "hasCurrentReports": true,
+        "hasCurrentReports": false,
         "performance": {
           "min": 44.12,
           "max": 44.12,
@@ -3615,7 +3615,7 @@
         "testerCount": 1,
         "deviceCount": 1,
         "releaseTag": "v0.2.7",
-        "hasCurrentReports": true,
+        "hasCurrentReports": false,
         "performance": {
           "min": 30.52,
           "max": 30.52,
