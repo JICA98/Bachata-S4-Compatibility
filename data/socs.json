@@ -435,6 +435,16 @@
         "Helio P22T",
         "MT8768T"
       ]
+    },
+    "sm4450": {
+      "name": "Snapdragon 4 Gen 2",
+      "vendor": "Qualcomm",
+      "gpu": "Adreno 613",
+      "family": "adreno6",
+      "aliases": [
+        "SM4450",
+        "Snapdragon 4 Gen 2"
+      ]
     }
   }
 }
