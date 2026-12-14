@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_cc3326ad21554e718cc4dccce0f54124",
+  "cusaId": "CUSA01715",
+  "testedAt": "2026-12-14T13:56:29.497941Z",
+  "status": "boots",
+  "game": {
+    "version": "01.02",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.8",
+    "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+  },
+  "device": {
+    "manufacturer": "Xiaomi",
+    "model": "24108PCE2I",
+    "socId": "sm4450",
+    "socName": "SM4450",
+    "gpu": "Unknown",
+    "androidVersion": "16",
+    "ramBucketGb": 8
+  },
+  "driver": {
+    "id": "turnip-1b594cbce6b01618",
+    "type": "turnip",
+    "name": "Turnip main 27.0-devel glibc (f2ccbe6)",
+    "version": "26.99.99",
+    "build": "1b594cbce6b01618",
+    "source": "local/mesa-main-27 main-27.0-f2ccbe6"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": true,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.copy_gpu_buffers": true,
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-1b594cbce6b01618",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "PERFORMANCE",
+    "adrenoTurboMode": false,
+    "bigCoreAffinity": true,
+    "maliGpuOptimizations": false
+  },
+  "patches": [
+    {
+      "id": "240-fps-correct-delta-time",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "disable-bloom",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "disable-depth-of-field",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "disable-dynamic-shadows",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "disable-motion-blur",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "disable-soft-particles",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "resolution-patch-960x540",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "skip-any-video-with-x-button",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "skip-intro",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "startup-black-screen-fix",
+      "revision": "2026.12.14.8111765906929230805"
+    }
+  ],
+  "result": {
+    "summary": "CUSA01715: session ended at SESSION_STOPPING; exit code 139. A frame was rendered; further progress is unverified.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-1b66c28b160e"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.8"
+  },
+  "performance": {
+    "nativeAverageFps": 22.47,
+    "testDurationSeconds": 56,
+    "framePacing": "minor-stutter",
+    "nativeOnePercentLowFps": 20.03
+  },
+  "evidence": {
+    "screenshots": [],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA01715/s_cc3326ad21554e718cc4dccce0f54124/logs/01-application.log.gz",
+        "sha256": "cc0662ae1d40c922ef33995795a834e67cd94d002d8464348e8ebeec82cff789",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA01715/s_cc3326ad21554e718cc4dccce0f54124/logs/02-shadps4.log.gz",
+        "sha256": "95ed9ec40518ce294b6e656e189e3b0a736c1560adcdcdd17dc8bcb4d9923b4f",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
