@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_07be387894a240c29806ea685354766a",
+  "cusaId": "CUSA19345",
+  "testedAt": "2026-12-14T11:49:19.166448Z",
+  "status": "ingame",
+  "game": {
+    "version": "01.00",
+    "region": "North America"
+  },
+  "release": {
+    "tag": "v0.2.8",
+    "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+  },
+  "device": {
+    "manufacturer": "OnePlus",
+    "model": "PLQ110",
+    "socId": "sm8750",
+    "socName": "Snapdragon 8 Elite",
+    "gpu": "Adreno 830",
+    "androidVersion": "17",
+    "ramBucketGb": 16
+  },
+  "driver": {
+    "id": "turnip-77f4435ceb1944c3",
+    "type": "turnip",
+    "name": "Turnip gen8 v5",
+    "version": "26.2.99",
+    "build": "77f4435ceb1944c3",
+    "source": "JICA98/bachata-s4-drivers gen8-v5"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-77f4435ceb1944c3",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "SAFE",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": true,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "Sonic Colors: Ultimate: observed ingame during this test session. Measured native FPS: 58.4. Recorded duration: 311s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-426f703c12c1"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.8"
+  },
+  "performance": {
+    "nativeAverageFps": 58.35,
+    "testDurationSeconds": 311,
+    "framePacing": "minor-stutter",
+    "nativeOnePercentLowFps": 32.21
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA19345/s_07be387894a240c29806ea685354766a/screenshots/01.webp",
+        "sha256": "54818e5dfadaa66f8aaad00f8e28bc7166d969276daf52c2df6260b61f0e1bd9",
+        "caption": "Sonic Colors: Ultimate — capture 1 · 2026-12-14T11:49:18.914Z"
+      },
+      {
+        "path": "assets/CUSA19345/s_07be387894a240c29806ea685354766a/screenshots/02.webp",
+        "sha256": "b90dc6f2e76ce02d84c75522a66103699b648a6b1ec663e644b645b3e21a7a8d",
+        "caption": "Sonic Colors: Ultimate — capture 2 · 2026-12-14T11:50:25.690Z"
+      },
+      {
+        "path": "assets/CUSA19345/s_07be387894a240c29806ea685354766a/screenshots/03.webp",
+        "sha256": "e1434affc32ca14a26902250cbd000e23abc7f5d31c0c213ddc7c2c8201eae8a",
+        "caption": "Sonic Colors: Ultimate — capture 3 · 2026-12-14T11:51:53.574Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA19345/s_07be387894a240c29806ea685354766a/logs/01-application.log.gz",
+        "sha256": "640f01b49088cc33a2b51557cf02810bb7c7e08c6d0bc5c99bb8f31bd07ba385",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA19345/s_07be387894a240c29806ea685354766a/logs/02-shadps4.log.gz",
+        "sha256": "69c8c47bac75dd7808c7173b01f52f16ec8ba143cd0cd83d293a31410273df60",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
