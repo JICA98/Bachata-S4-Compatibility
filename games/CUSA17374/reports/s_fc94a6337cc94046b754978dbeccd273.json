@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_fc94a6337cc94046b754978dbeccd273",
+  "cusaId": "CUSA17374",
+  "testedAt": "2026-12-14T17:17:12.700087Z",
+  "status": "ingame",
+  "game": {
+    "version": "01.01",
+    "region": "Japan"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "samsung",
+    "model": "SM-F946B",
+    "socId": "sm8550",
+    "socName": "Snapdragon 8 Gen 2",
+    "gpu": "Adreno 740",
+    "androidVersion": "17",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "turnip-77f4435ceb1944c3",
+    "type": "turnip",
+    "name": "Turnip gen8 v5",
+    "version": "26.2.99",
+    "build": "77f4435ceb1944c3",
+    "source": "JICA98/bachata-s4-drivers gen8-v5"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": true,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "general.big_core_affinity": true,
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-77f4435ceb1944c3",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "PERFORMANCE",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": true,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "KAMENRIDER memory of heroez: observed ingame during this test session. Measured native FPS: 21.6. Recorded duration: 692s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-aaee9614c664"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "performance": {
+    "nativeAverageFps": 21.63,
+    "testDurationSeconds": 692,
+    "framePacing": "stuttery",
+    "nativeOnePercentLowFps": 13.91
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA17374/s_fc94a6337cc94046b754978dbeccd273/screenshots/01.webp",
+        "sha256": "6fa71190f6ebf8d7df92351b7f5aaad18347d0ed90fe0aab697996e9749e4fc7",
+        "caption": "KAMENRIDER memory of heroez — capture 1 · 2026-12-14T17:17:12.183Z"
+      },
+      {
+        "path": "assets/CUSA17374/s_fc94a6337cc94046b754978dbeccd273/screenshots/02.webp",
+        "sha256": "e2c4caaecdfd51721aac3e41c8cc36a0e270e1c436e94eb8ecf5abd8c8d7aecc",
+        "caption": "KAMENRIDER memory of heroez — capture 2 · 2026-12-14T17:21:46.695Z"
+      },
+      {
+        "path": "assets/CUSA17374/s_fc94a6337cc94046b754978dbeccd273/screenshots/03.webp",
+        "sha256": "02d609f0c922d1fcca2ffdab2665b210e9ef615eb4566c838b7009afff76389f",
+        "caption": "KAMENRIDER memory of heroez — capture 3 · 2026-12-14T17:23:32.319Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA17374/s_fc94a6337cc94046b754978dbeccd273/logs/01-application.log.gz",
+        "sha256": "19ef53f1f6b0bf2d0fa071ea940ff3afc32fe87e320fc86af672d919a9a00f23",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA17374/s_fc94a6337cc94046b754978dbeccd273/logs/02-shadps4.log.gz",
+        "sha256": "7bc5e3722de97c90fff5d13a3039242c15d0b4cece7b152a624a4af95030a6a9",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
