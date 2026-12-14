@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_56aac9fab6314784aed27ba0e8684206",
+  "cusaId": "CUSA01623",
+  "testedAt": "2026-12-14T20:54:30.281421Z",
+  "status": "boots",
+  "game": {
+    "version": "01.02",
+    "region": "North America"
+  },
+  "release": {
+    "tag": "v0.2.8",
+    "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+  },
+  "device": {
+    "manufacturer": "INFINIX",
+    "model": "Infinix X6528B",
+    "socId": "t606",
+    "socName": "Unisoc T606",
+    "gpu": "Mali-G57 MP1",
+    "androidVersion": "13",
+    "ramBucketGb": 8
+  },
+  "driver": {
+    "id": "turnip-ee5dda7a5c67966f",
+    "type": "turnip",
+    "name": "Turnip mojo-26.1 v2",
+    "version": "mojo-26.1-v2",
+    "build": "ee5dda7a5c67966f",
+    "source": "JICA98/bachata-s4-drivers mojo-26.1-v2"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-ee5dda7a5c67966f",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "DEFAULT",
+    "adrenoTurboMode": false,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": true
+  },
+  "patches": [
+    {
+      "id": "240-fps-correct-delta-time",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "disable-bloom",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "disable-depth-of-field",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "disable-dynamic-shadows",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "disable-motion-blur",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "disable-soft-particles",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "disable-ssao",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "half-size-buffer-table-for-1280x720-640x360",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "half-size-buffer-table-for-1600x900-800x450",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "half-size-buffer-table-for-960x540-480x270",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "resolution-patch-1280x720",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "resolution-patch-1600x900",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "resolution-patch-1920x1080",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "resolution-patch-960x540",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "skip-any-video-with-x-button",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "skip-intro",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "startup-black-screen-fix",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "unverified-120-fps-correct-delta-time",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "unverified-resolution-patch-2560x1440",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "unverified-resolution-patch-3840x2160",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "unverified-resolution-patch-854x480",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "video-arena-2-25-gib",
+      "revision": "2026.12.14.8111765906929230805"
+    }
+  ],
+  "result": {
+    "summary": "CUSA01623: The selected custom Vulkan driver (turnip-ee5dda7a5c67966f) reported no physical devices; it does not support this GPU. Session ended at SESSION_STOPPING; exit code 133. No game frame was reached.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-a6fb9a0a35ac"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.8"
+  },
+  "evidence": {
+    "screenshots": [],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA01623/s_56aac9fab6314784aed27ba0e8684206/logs/01-application.log.gz",
+        "sha256": "e1140539ed79820f4ec26ea6cd6a418b76033261be4d0ef37a28b62fa2be24d1",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA01623/s_56aac9fab6314784aed27ba0e8684206/logs/02-shadps4.log.gz",
+        "sha256": "966c26867e5701d52c44af5502edfc3e986d4b4b745dd9ad2319e46826b98255",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
