@@ -3,7 +3,7 @@
   "reportId": "s_07be387894a240c29806ea685354766a",
   "cusaId": "CUSA19345",
   "testedAt": "2026-12-14T11:49:19.166448Z",
-  "status": "playable",
+  "status": "ingame",
   "game": {
     "version": "01.00",
     "region": "North America"
@@ -55,7 +55,7 @@
   },
   "patches": [],
   "result": {
-    "summary": "Sonic Colors: Ultimate: observed playable during this test session. Measured native FPS: 58.4. Recorded duration: 311s.",
+    "summary": "Sonic Colors: Ultimate: observed ingame during this test session. Measured native FPS: 58.4. Recorded duration: 311s.",
     "notes": "",
     "issues": []
   },
