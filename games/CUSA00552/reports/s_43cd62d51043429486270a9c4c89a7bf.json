@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_43cd62d51043429486270a9c4c89a7bf",
+  "cusaId": "CUSA00552",
+  "testedAt": "2026-12-15T00:40:53.238079Z",
+  "status": "ingame",
+  "game": {
+    "version": "01.00",
+    "region": "North America"
+  },
+  "release": {
+    "tag": "v0.2.8",
+    "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+  },
+  "device": {
+    "manufacturer": "vivo",
+    "model": "I2405",
+    "socId": "sm8735",
+    "socName": "Snapdragon 8s Gen 4",
+    "gpu": "Adreno 825",
+    "androidVersion": "17",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "turnip-aa9a0bef9138a30a",
+    "type": "turnip",
+    "name": "Turnip Gen8 patched V41",
+    "version": "26.99.99",
+    "build": "aa9a0bef9138a30a"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 960,
+      "gpu.internal_screen_height": 540,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0,
+      "gpu.internal_screen_width": 960,
+      "gpu.internal_screen_height": 540
+    },
+    "driverId": "turnip-aa9a0bef9138a30a",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "LSFG_2X",
+    "fexPreset": "DEFAULT",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [
+    {
+      "id": "disable-bloom",
+      "preset": "regression-tested",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "disable-motion-blur",
+      "preset": "regression-tested",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "guard-missing-component-transform-source",
+      "preset": "regression-tested",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "guard-static-ray-hit-with-invalid-submesh",
+      "preset": "regression-tested",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "idle-job-workers-wait-1-ms",
+      "preset": "regression-tested",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "macos-memory-workaround-0100",
+      "preset": "regression-tested",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "remove-2-second-frame-time-assert-0100",
+      "preset": "regression-tested",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "unverified-disable-depth-of-field",
+      "preset": "regression-tested",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "unverified-disable-motion-blur",
+      "preset": "regression-tested",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "unverified-disable-ssao",
+      "preset": "regression-tested",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "unverified-disable-subsurface-pass",
+      "preset": "regression-tested",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "unverified-disable-sunlight-shadows",
+      "preset": "regression-tested",
+      "revision": "2026.12.14.8111765906929230805"
+    }
+  ],
+  "result": {
+    "summary": "The Last of Us Remastered: observed ingame during this test session. Measured native FPS: 26.0. Recorded duration: 192s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-09480baa640f"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.8"
+  },
+  "performance": {
+    "nativeAverageFps": 25.96,
+    "testDurationSeconds": 192,
+    "framePacing": "severe-stutter",
+    "nativeOnePercentLowFps": 1.95,
+    "outputAverageFps": 51.48
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA00552/s_43cd62d51043429486270a9c4c89a7bf/screenshots/01.webp",
+        "sha256": "2e3186894c46dc6abd74f663291ed1b17b4fa99ef4c229f5d3ec0d99fe2d9632",
+        "caption": "The Last of Us Remastered — capture 1 · 2026-12-15T00:40:52.962Z"
+      },
+      {
+        "path": "assets/CUSA00552/s_43cd62d51043429486270a9c4c89a7bf/screenshots/02.webp",
+        "sha256": "db606379303912a8ac4b3873814b0795cdde459e4ddc5cbd0eb8a41ef1197a97",
+        "caption": "The Last of Us Remastered — capture 2 · 2026-12-15T00:42:48.438Z"
+      },
+      {
+        "path": "assets/CUSA00552/s_43cd62d51043429486270a9c4c89a7bf/screenshots/03.webp",
+        "sha256": "abd92d4c79e2ed86f2ef8e145f72b104c9fc882da99dcb915e3061e6f7ad49f8",
+        "caption": "The Last of Us Remastered — capture 3 · 2026-12-15T00:43:53.966Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA00552/s_43cd62d51043429486270a9c4c89a7bf/logs/01-application.log.gz",
+        "sha256": "2f4b76cf67baa6112be339bd78f24d85f9ab4ec63c6b63a857bbed6bb823d4ac",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA00552/s_43cd62d51043429486270a9c4c89a7bf/logs/02-shadps4.log.gz",
+        "sha256": "c085fd52621344ca0b8bdde882494e5431370f2bf9e8733713979fc0de295bef",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
