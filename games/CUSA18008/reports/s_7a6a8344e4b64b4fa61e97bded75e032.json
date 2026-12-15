@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_7a6a8344e4b64b4fa61e97bded75e032",
+  "cusaId": "CUSA18008",
+  "testedAt": "2026-12-15T04:55:44.623218Z",
+  "status": "boots",
+  "game": {
+    "version": "01.13",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.8",
+    "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+  },
+  "device": {
+    "manufacturer": "vivo",
+    "model": "I2405",
+    "socId": "sm8735",
+    "socName": "Snapdragon 8s Gen 4",
+    "gpu": "Adreno 825",
+    "androidVersion": "17",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "turnip-aa9a0bef9138a30a",
+    "type": "turnip",
+    "name": "Turnip Gen8 patched V41",
+    "version": "26.99.99",
+    "build": "aa9a0bef9138a30a"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-aa9a0bef9138a30a",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "LSFG_2X",
+    "fexPreset": "DEFAULT",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [
+    {
+      "id": "ambient-occlusion-off",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "resolution-540p",
+      "revision": "2026.12.14.8111765906929230805"
+    },
+    {
+      "id": "shadow-maps-512",
+      "revision": "2026.12.14.8111765906929230805"
+    }
+  ],
+  "result": {
+    "summary": "Resident Evil Village: observed boots during this test session. Measured native FPS: 20.8. Recorded duration: 207s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-09480baa640f"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.8"
+  },
+  "performance": {
+    "nativeAverageFps": 20.77,
+    "testDurationSeconds": 207,
+    "framePacing": "severe-stutter",
+    "nativeOnePercentLowFps": 2.2,
+    "outputAverageFps": 41.34
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA18008/s_7a6a8344e4b64b4fa61e97bded75e032/screenshots/01.webp",
+        "sha256": "f23fff4534c8b746e2492d39dfe27adbcbf87c0c904b5216d13e96a09aa5cfa3",
+        "caption": "Resident Evil Village — capture 1 · 2026-12-15T04:55:43.949Z"
+      },
+      {
+        "path": "assets/CUSA18008/s_7a6a8344e4b64b4fa61e97bded75e032/screenshots/02.webp",
+        "sha256": "4b2e1eef1e2e08467a196a2e643a8a7111c45a9915d408f3056c245d6d188339",
+        "caption": "Resident Evil Village — capture 2 · 2026-12-15T04:56:45.301Z"
+      },
+      {
+        "path": "assets/CUSA18008/s_7a6a8344e4b64b4fa61e97bded75e032/screenshots/03.webp",
+        "sha256": "53c1908ee58c58d1ed7bcc43dc979394c03ded313aef68f716c64d656fc95bb4",
+        "caption": "Resident Evil Village — capture 3 · 2026-12-15T04:57:47.281Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA18008/s_7a6a8344e4b64b4fa61e97bded75e032/logs/01-application.log.gz",
+        "sha256": "bdf4c4a7a5e1f6257d88840917af1239518320ca8dd4a25e1f757f8ff8a4c2ec",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA18008/s_7a6a8344e4b64b4fa61e97bded75e032/logs/02-shadps4.log.gz",
+        "sha256": "43aadc8e0f7f065c8aef1ebe7bd08f1612f6a6e2a52fb10a4e4f140331109cba",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
