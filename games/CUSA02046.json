@@ -14,12 +14,12 @@
     "reportCount": 1,
     "testerCount": 1,
     "deviceCount": 1,
-    "releaseTag": "v0.2.7",
-    "hasCurrentReports": false,
+    "releaseTag": "v0.2.8",
+    "hasCurrentReports": true,
     "performance": {
-      "min": 59.66,
-      "max": 59.66,
-      "average": 59.66,
+      "min": 59.12,
+      "max": 59.12,
+      "average": 59.12,
       "sampleCount": 1
     }
   },
@@ -31,12 +31,12 @@
       "reportCount": 1,
       "testerCount": 1,
       "deviceCount": 1,
-      "releaseTag": "v0.2.7",
-      "hasCurrentReports": false,
+      "releaseTag": "v0.2.8",
+      "hasCurrentReports": true,
       "performance": {
-        "min": 59.66,
-        "max": 59.66,
-        "average": 59.66,
+        "min": 59.12,
+        "max": 59.12,
+        "average": 59.12,
         "sampleCount": 1
       },
       "recommendedSetup": null
@@ -92,8 +92,78 @@
       "sm8850"
     ]
   },
-  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA02046/s_20a4776895d449b698f2a1e453ea99eb/screenshots/01.webp",
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA02046/s_5010cbf8a50a439faa54266ba61a794b/screenshots/02.webp",
   "reports": [
+    {
+      "reportId": "s_5010cbf8a50a439faa54266ba61a794b",
+      "schemaVersion": 2,
+      "testedAt": "2026-12-14T15:55:39.211935Z",
+      "status": "menus",
+      "release": {
+        "tag": "v0.2.8",
+        "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+      },
+      "gameVersion": "01.00",
+      "device": {
+        "manufacturer": "Xiaomi",
+        "model": "23049PCD8G",
+        "socId": "sm7475",
+        "socName": "Snapdragon 7+ Gen 2",
+        "gpu": "Adreno 725",
+        "androidVersion": "15",
+        "ramBucketGb": 12
+      },
+      "driver": {
+        "id": "turnip-ee5dda7a5c67966f",
+        "type": "turnip",
+        "name": "Turnip mojo-26.1 v2",
+        "version": "26.1.0",
+        "build": "ee5dda7a5c67966f"
+      },
+      "config": {
+        "requiredOverrides": {
+          "gpu.readbacks_mode": 0
+        },
+        "driverId": "turnip-ee5dda7a5c67966f",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "OFF",
+        "fexPreset": "DEFAULT",
+        "adrenoTurboMode": false,
+        "bigCoreAffinity": false,
+        "maliGpuOptimizations": false
+      },
+      "patches": [],
+      "performance": {
+        "nativeAverageFps": 59.12,
+        "nativeOnePercentLowFps": 34.15,
+        "outputAverageFps": null,
+        "testDurationSeconds": 85,
+        "framePacing": "minor-stutter"
+      },
+      "result": {
+        "summary": "CUSA02046: The game starts normally and goes through the menu, but when entering the gameplay, the tutorial doesn't start because the person's voice doesn't repeat. soft lock on tutorial, unplayable.",
+        "notes": "",
+        "issues": []
+      },
+      "contributor": {
+        "publicId": "tester-f74c157efa22",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.8"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA02046/s_5010cbf8a50a439faa54266ba61a794b/screenshots/01.webp",
+          "caption": "GODZILLA — capture 1 · 2026-12-14T15:55:38.527Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA02046/s_5010cbf8a50a439faa54266ba61a794b/screenshots/02.webp",
+          "caption": "GODZILLA — capture 2 · 2026-12-14T15:56:40.491Z"
+        }
+      ]
+    },
     {
       "reportId": "s_20a4776895d449b698f2a1e453ea99eb",
       "schemaVersion": 2,
