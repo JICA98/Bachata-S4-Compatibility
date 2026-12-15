@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T03:21:28Z",
+  "generatedAt": "2026-12-15T03:21:39Z",
   "currentRelease": "v0.2.8",
   "gameCount": 145,
   "games": [
@@ -367,17 +367,17 @@
         "releaseTag": "v0.2.8",
         "hasCurrentReports": true,
         "performance": {
-          "min": 18.53,
-          "max": 18.53,
-          "average": 18.53,
+          "min": 29.75,
+          "max": 29.75,
+          "average": 29.75,
           "sampleCount": 1
         }
       },
-      "reportCount": 4,
+      "reportCount": 5,
       "socCount": 3,
-      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA00552/s_ce4d2c391a52493b8fa9af85bfc22ad8/screenshots/03.webp",
+      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA00552/s_e58d0cc8d119487b96856561e07e45a2/screenshots/03.webp",
       "latestStatus": "ingame",
-      "latestTestedAt": "2026-12-14T23:18:58.831645Z"
+      "latestTestedAt": "2026-12-15T00:16:58.755277Z"
     },
     {
       "cusaId": "CUSA00556",
