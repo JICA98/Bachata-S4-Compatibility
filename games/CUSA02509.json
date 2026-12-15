@@ -8,18 +8,18 @@
     "publisher": "Unknown"
   },
   "general": {
-    "score": 25,
-    "status": "boots",
+    "score": 75,
+    "status": "ingame",
     "confidence": "low",
     "reportCount": 1,
     "testerCount": 1,
     "deviceCount": 1,
-    "releaseTag": "v0.2.4",
+    "releaseTag": "v0.2.7",
     "hasCurrentReports": false,
     "performance": {
-      "min": 12.06,
-      "max": 12.06,
-      "average": 12.06,
+      "min": 58.86,
+      "max": 58.86,
+      "average": 58.86,
       "sampleCount": 1
     }
   },
@@ -40,15 +40,134 @@
         "sampleCount": 1
       },
       "recommendedSetup": null
+    },
+    "sm8850": {
+      "score": 75,
+      "status": "ingame",
+      "confidence": "low",
+      "reportCount": 1,
+      "testerCount": 1,
+      "deviceCount": 1,
+      "releaseTag": "v0.2.7",
+      "hasCurrentReports": false,
+      "performance": {
+        "min": 58.86,
+        "max": 58.86,
+        "average": 58.86,
+        "sampleCount": 1
+      },
+      "recommendedSetup": {
+        "label": "known-working",
+        "reportId": "s_ab9faac01c6348de84072025236a0ee4",
+        "supportingReports": 1,
+        "supportingTesters": 1,
+        "driver": {
+          "id": "turnip-77f4435ceb1944c3",
+          "type": "turnip",
+          "name": "Turnip gen8 v5",
+          "version": "26.2.99",
+          "build": "77f4435ceb1944c3"
+        },
+        "config": {
+          "requiredOverrides": {
+            "gpu.readbacks_mode": 0
+          },
+          "driverId": "turnip-77f4435ceb1944c3",
+          "guestBackend": "FEX",
+          "frameGenerationMode": "OFF",
+          "fexPreset": "PERFORMANCE",
+          "adrenoTurboMode": false,
+          "bigCoreAffinity": false,
+          "maliGpuOptimizations": false
+        },
+        "patches": []
+      }
     }
   },
   "families": {
     "adreno7": [
       "sm6450"
+    ],
+    "adreno8": [
+      "sm8850"
     ]
   },
-  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA02509/s_9a7469ee0f4740c982743484cba1e468/screenshots/03.webp",
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA02509/s_ab9faac01c6348de84072025236a0ee4/screenshots/03.webp",
   "reports": [
+    {
+      "reportId": "s_ab9faac01c6348de84072025236a0ee4",
+      "schemaVersion": 2,
+      "testedAt": "2026-12-15T14:50:21.085745Z",
+      "status": "ingame",
+      "release": {
+        "tag": "v0.2.7",
+        "commit": "d61255db14c114885c2922880938081859c66415"
+      },
+      "gameVersion": "01.02",
+      "device": {
+        "manufacturer": "samsung",
+        "model": "SM-S942U",
+        "socId": "sm8850",
+        "socName": "Snapdragon 8 Elite Gen 5",
+        "gpu": "Adreno 840",
+        "androidVersion": "17",
+        "ramBucketGb": 12
+      },
+      "driver": {
+        "id": "turnip-77f4435ceb1944c3",
+        "type": "turnip",
+        "name": "Turnip gen8 v5",
+        "version": "26.2.99",
+        "build": "77f4435ceb1944c3"
+      },
+      "config": {
+        "requiredOverrides": {
+          "gpu.readbacks_mode": 0
+        },
+        "driverId": "turnip-77f4435ceb1944c3",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "OFF",
+        "fexPreset": "PERFORMANCE",
+        "adrenoTurboMode": false,
+        "bigCoreAffinity": false,
+        "maliGpuOptimizations": false
+      },
+      "patches": [],
+      "performance": {
+        "nativeAverageFps": 58.86,
+        "nativeOnePercentLowFps": 32.54,
+        "outputAverageFps": null,
+        "testDurationSeconds": 380,
+        "framePacing": "minor-stutter"
+      },
+      "result": {
+        "summary": "Saint Seiya: Soldiers' Soul: observed ingame during this test session. Measured native FPS: 58.9. Recorded duration: 380s.",
+        "notes": "",
+        "issues": []
+      },
+      "contributor": {
+        "publicId": "tester-37c5ba26830e",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.7"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA02509/s_ab9faac01c6348de84072025236a0ee4/screenshots/01.webp",
+          "caption": "Saint Seiya: Soldiers' Soul — capture 1 · 2026-12-15T14:50:20.861Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA02509/s_ab9faac01c6348de84072025236a0ee4/screenshots/02.webp",
+          "caption": "Saint Seiya: Soldiers' Soul — capture 2 · 2026-12-15T14:51:25.917Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA02509/s_ab9faac01c6348de84072025236a0ee4/screenshots/03.webp",
+          "caption": "Saint Seiya: Soldiers' Soul — capture 3 · 2026-12-15T14:52:59.225Z"
+        }
+      ]
+    },
     {
       "reportId": "s_9a7469ee0f4740c982743484cba1e468",
       "schemaVersion": 2,
