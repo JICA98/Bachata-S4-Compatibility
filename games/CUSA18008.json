@@ -8,22 +8,77 @@
     "publisher": "Unknown"
   },
   "general": {
-    "score": 25,
-    "status": "boots",
+    "score": 75,
+    "status": "ingame",
     "confidence": "low",
     "reportCount": 1,
     "testerCount": 1,
     "deviceCount": 1,
-    "releaseTag": "v0.2.4",
-    "hasCurrentReports": false,
+    "releaseTag": "v0.2.8",
+    "hasCurrentReports": true,
     "performance": {
-      "min": 58.63,
-      "max": 58.63,
-      "average": 58.63,
+      "min": 20.77,
+      "max": 20.77,
+      "average": 20.77,
       "sampleCount": 1
     }
   },
   "socs": {
+    "sm8735": {
+      "score": 75,
+      "status": "ingame",
+      "confidence": "low",
+      "reportCount": 1,
+      "testerCount": 1,
+      "deviceCount": 1,
+      "releaseTag": "v0.2.8",
+      "hasCurrentReports": true,
+      "performance": {
+        "min": 20.77,
+        "max": 20.77,
+        "average": 20.77,
+        "sampleCount": 1
+      },
+      "recommendedSetup": {
+        "label": "known-working",
+        "reportId": "s_7a6a8344e4b64b4fa61e97bded75e032",
+        "supportingReports": 1,
+        "supportingTesters": 1,
+        "driver": {
+          "id": "turnip-aa9a0bef9138a30a",
+          "type": "turnip",
+          "name": "Turnip Gen8 patched V41",
+          "version": "26.99.99",
+          "build": "aa9a0bef9138a30a"
+        },
+        "config": {
+          "requiredOverrides": {
+            "gpu.readbacks_mode": 0
+          },
+          "driverId": "turnip-aa9a0bef9138a30a",
+          "guestBackend": "FEX",
+          "frameGenerationMode": "LSFG_2X",
+          "fexPreset": "DEFAULT",
+          "adrenoTurboMode": true,
+          "bigCoreAffinity": false,
+          "maliGpuOptimizations": false
+        },
+        "patches": [
+          {
+            "id": "ambient-occlusion-off",
+            "revision": "2026.12.14.8111765906929230805"
+          },
+          {
+            "id": "resolution-540p",
+            "revision": "2026.12.14.8111765906929230805"
+          },
+          {
+            "id": "shadow-maps-512",
+            "revision": "2026.12.14.8111765906929230805"
+          }
+        ]
+      }
+    },
     "sm8750": {
       "score": 25,
       "status": "boots",
@@ -44,11 +99,99 @@
   },
   "families": {
     "adreno8": [
+      "sm8735",
       "sm8750"
     ]
   },
-  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA18008/s_3bafecefc6644c56b4fb3e7e3b9b6143/screenshots/01.webp",
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA18008/s_7a6a8344e4b64b4fa61e97bded75e032/screenshots/03.webp",
   "reports": [
+    {
+      "reportId": "s_7a6a8344e4b64b4fa61e97bded75e032",
+      "schemaVersion": 2,
+      "testedAt": "2026-12-15T04:55:44.623218Z",
+      "status": "ingame",
+      "release": {
+        "tag": "v0.2.8",
+        "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+      },
+      "gameVersion": "01.13",
+      "device": {
+        "manufacturer": "vivo",
+        "model": "I2405",
+        "socId": "sm8735",
+        "socName": "Snapdragon 8s Gen 4",
+        "gpu": "Adreno 825",
+        "androidVersion": "17",
+        "ramBucketGb": 12
+      },
+      "driver": {
+        "id": "turnip-aa9a0bef9138a30a",
+        "type": "turnip",
+        "name": "Turnip Gen8 patched V41",
+        "version": "26.99.99",
+        "build": "aa9a0bef9138a30a"
+      },
+      "config": {
+        "requiredOverrides": {
+          "gpu.readbacks_mode": 0
+        },
+        "driverId": "turnip-aa9a0bef9138a30a",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "LSFG_2X",
+        "fexPreset": "DEFAULT",
+        "adrenoTurboMode": true,
+        "bigCoreAffinity": false,
+        "maliGpuOptimizations": false
+      },
+      "patches": [
+        {
+          "id": "ambient-occlusion-off",
+          "revision": "2026.12.14.8111765906929230805"
+        },
+        {
+          "id": "resolution-540p",
+          "revision": "2026.12.14.8111765906929230805"
+        },
+        {
+          "id": "shadow-maps-512",
+          "revision": "2026.12.14.8111765906929230805"
+        }
+      ],
+      "performance": {
+        "nativeAverageFps": 20.77,
+        "nativeOnePercentLowFps": 2.2,
+        "outputAverageFps": 41.34,
+        "testDurationSeconds": 207,
+        "framePacing": "severe-stutter"
+      },
+      "result": {
+        "summary": "Resident Evil Village: observed ingame during this test session. Measured native FPS: 20.8. Recorded duration: 207s.",
+        "notes": "",
+        "issues": []
+      },
+      "contributor": {
+        "publicId": "tester-09480baa640f",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.8"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA18008/s_7a6a8344e4b64b4fa61e97bded75e032/screenshots/01.webp",
+          "caption": "Resident Evil Village — capture 1 · 2026-12-15T04:55:43.949Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA18008/s_7a6a8344e4b64b4fa61e97bded75e032/screenshots/02.webp",
+          "caption": "Resident Evil Village — capture 2 · 2026-12-15T04:56:45.301Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA18008/s_7a6a8344e4b64b4fa61e97bded75e032/screenshots/03.webp",
+          "caption": "Resident Evil Village — capture 3 · 2026-12-15T04:57:47.281Z"
+        }
+      ]
+    },
     {
       "reportId": "s_3bafecefc6644c56b4fb3e7e3b9b6143",
       "schemaVersion": 2,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T03:21:53Z",
+  "generatedAt": "2026-12-15T09:20:24Z",
   "currentRelease": "v0.2.8",
   "gameCount": 145,
   "games": [
@@ -2783,26 +2783,26 @@
       "cusaId": "CUSA18008",
       "title": "Resident Evil Village",
       "general": {
-        "score": 25,
-        "status": "boots",
+        "score": 75,
+        "status": "ingame",
         "confidence": "low",
         "reportCount": 1,
         "testerCount": 1,
         "deviceCount": 1,
-        "releaseTag": "v0.2.4",
-        "hasCurrentReports": false,
+        "releaseTag": "v0.2.8",
+        "hasCurrentReports": true,
         "performance": {
-          "min": 58.63,
-          "max": 58.63,
-          "average": 58.63,
+          "min": 20.77,
+          "max": 20.77,
+          "average": 20.77,
           "sampleCount": 1
         }
       },
-      "reportCount": 1,
-      "socCount": 1,
-      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA18008/s_3bafecefc6644c56b4fb3e7e3b9b6143/screenshots/01.webp",
-      "latestStatus": "boots",
-      "latestTestedAt": "2026-10-04T17:38:46.462884Z"
+      "reportCount": 2,
+      "socCount": 2,
+      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA18008/s_7a6a8344e4b64b4fa61e97bded75e032/screenshots/03.webp",
+      "latestStatus": "ingame",
+      "latestTestedAt": "2026-12-15T04:55:44.623218Z"
     },
     {
       "cusaId": "CUSA18093",
