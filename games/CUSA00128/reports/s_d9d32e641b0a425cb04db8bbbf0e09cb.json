@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_d9d32e641b0a425cb04db8bbbf0e09cb",
+  "cusaId": "CUSA00128",
+  "testedAt": "2026-12-15T23:29:41.959787Z",
+  "status": "menus",
+  "game": {
+    "version": "01.00",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.8",
+    "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+  },
+  "device": {
+    "manufacturer": "samsung",
+    "model": "SM-S931B",
+    "socId": "sm8750",
+    "socName": "SM8750",
+    "gpu": "Unknown",
+    "androidVersion": "17",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "turnip-a7b1209e9cd4e87a",
+    "type": "turnip",
+    "name": "Turnip Gen8 V36",
+    "version": "v36",
+    "build": "a7b1209e9cd4e87a",
+    "source": "StevenMXZ/Adreno-Tools-Drivers v36"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": true,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "general.big_core_affinity": true,
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-a7b1209e9cd4e87a",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "SAFE",
+    "adrenoTurboMode": false,
+    "bigCoreAffinity": true,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "FIFA 14: observed menus during this test session. Measured native FPS: 37.9. Recorded duration: 300s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-b295a273a122"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.8"
+  },
+  "performance": {
+    "nativeAverageFps": 37.93,
+    "testDurationSeconds": 300,
+    "framePacing": "stuttery",
+    "nativeOnePercentLowFps": 29.43
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA00128/s_d9d32e641b0a425cb04db8bbbf0e09cb/screenshots/01.webp",
+        "sha256": "a241587f0edeb67627bbf406d26ac67cb2b60ca645b0131335bf58521de52adc",
+        "caption": "FIFA 14 — capture 1 · 2026-12-15T23:29:41.873Z"
+      },
+      {
+        "path": "assets/CUSA00128/s_d9d32e641b0a425cb04db8bbbf0e09cb/screenshots/02.webp",
+        "sha256": "d6ba851ce898ca0b0e62cf11e9ca997ec931b3fa52f13eccaa6de0bb6efe3084",
+        "caption": "FIFA 14 — capture 2 · 2026-12-15T23:32:10.573Z"
+      },
+      {
+        "path": "assets/CUSA00128/s_d9d32e641b0a425cb04db8bbbf0e09cb/screenshots/03.webp",
+        "sha256": "e8b6334927b225d23067d8de600333474148bee52b94ffa69fe073da8cc5d247",
+        "caption": "FIFA 14 — capture 3 · 2026-12-15T23:33:37.269Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA00128/s_d9d32e641b0a425cb04db8bbbf0e09cb/logs/01-application.log.gz",
+        "sha256": "92c3bf72bf20ee34b05882b2ff29581ceda40c679a24a0ff0e31646002b7365e",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA00128/s_d9d32e641b0a425cb04db8bbbf0e09cb/logs/02-shadps4.log.gz",
+        "sha256": "2bbdca914a31a4a3828805b6899e96f69acfe509f59f577ecc43db0f84b6eee3",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
