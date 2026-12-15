@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T03:21:15Z",
+  "generatedAt": "2026-12-15T03:21:28Z",
   "currentRelease": "v0.2.8",
   "gameCount": 145,
   "games": [
@@ -360,24 +360,24 @@
       "general": {
         "score": 75,
         "status": "ingame",
-        "confidence": "medium",
-        "reportCount": 2,
-        "testerCount": 2,
-        "deviceCount": 2,
-        "releaseTag": "v0.2.5",
-        "hasCurrentReports": false,
+        "confidence": "low",
+        "reportCount": 1,
+        "testerCount": 1,
+        "deviceCount": 1,
+        "releaseTag": "v0.2.8",
+        "hasCurrentReports": true,
         "performance": {
-          "min": 8.67,
-          "max": 15.02,
-          "average": 11.84,
-          "sampleCount": 2
+          "min": 18.53,
+          "max": 18.53,
+          "average": 18.53,
+          "sampleCount": 1
         }
       },
-      "reportCount": 3,
+      "reportCount": 4,
       "socCount": 3,
-      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA00552/s_ade799b029e24abda28bc677afe6620f/screenshots/03.webp",
+      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA00552/s_ce4d2c391a52493b8fa9af85bfc22ad8/screenshots/03.webp",
       "latestStatus": "ingame",
-      "latestTestedAt": "2026-11-14T15:50:00.683160Z"
+      "latestTestedAt": "2026-12-14T23:18:58.831645Z"
     },
     {
       "cusaId": "CUSA00556",
@@ -2664,20 +2664,20 @@
         "reportCount": 1,
         "testerCount": 1,
         "deviceCount": 1,
-        "releaseTag": "v0.2.5",
+        "releaseTag": "v0.2.7",
         "hasCurrentReports": false,
         "performance": {
-          "min": 56.86,
-          "max": 56.86,
-          "average": 56.86,
+          "min": 21.63,
+          "max": 21.63,
+          "average": 21.63,
           "sampleCount": 1
         }
       },
-      "reportCount": 1,
-      "socCount": 1,
-      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA17374/s_c72d62b5ba574e1bb9c5dc0a0a99297e/screenshots/03.webp",
+      "reportCount": 2,
+      "socCount": 2,
+      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA17374/s_fc94a6337cc94046b754978dbeccd273/screenshots/03.webp",
       "latestStatus": "ingame",
-      "latestTestedAt": "2026-10-13T16:46:28.155007Z"
+      "latestTestedAt": "2026-12-14T17:17:12.700087Z"
     },
     {
       "cusaId": "CUSA17425",

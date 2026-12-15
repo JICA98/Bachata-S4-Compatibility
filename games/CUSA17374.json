@@ -14,16 +14,59 @@
     "reportCount": 1,
     "testerCount": 1,
     "deviceCount": 1,
-    "releaseTag": "v0.2.5",
+    "releaseTag": "v0.2.7",
     "hasCurrentReports": false,
     "performance": {
-      "min": 56.86,
-      "max": 56.86,
-      "average": 56.86,
+      "min": 21.63,
+      "max": 21.63,
+      "average": 21.63,
       "sampleCount": 1
     }
   },
   "socs": {
+    "sm8550": {
+      "score": 75,
+      "status": "ingame",
+      "confidence": "low",
+      "reportCount": 1,
+      "testerCount": 1,
+      "deviceCount": 1,
+      "releaseTag": "v0.2.7",
+      "hasCurrentReports": false,
+      "performance": {
+        "min": 21.63,
+        "max": 21.63,
+        "average": 21.63,
+        "sampleCount": 1
+      },
+      "recommendedSetup": {
+        "label": "known-working",
+        "reportId": "s_fc94a6337cc94046b754978dbeccd273",
+        "supportingReports": 1,
+        "supportingTesters": 1,
+        "driver": {
+          "id": "turnip-77f4435ceb1944c3",
+          "type": "turnip",
+          "name": "Turnip gen8 v5",
+          "version": "26.2.99",
+          "build": "77f4435ceb1944c3"
+        },
+        "config": {
+          "requiredOverrides": {
+            "general.big_core_affinity": true,
+            "gpu.readbacks_mode": 0
+          },
+          "driverId": "turnip-77f4435ceb1944c3",
+          "guestBackend": "FEX",
+          "frameGenerationMode": "OFF",
+          "fexPreset": "PERFORMANCE",
+          "adrenoTurboMode": true,
+          "bigCoreAffinity": true,
+          "maliGpuOptimizations": false
+        },
+        "patches": []
+      }
+    },
     "sm8850": {
       "score": 75,
       "status": "ingame",
@@ -70,12 +113,90 @@
     }
   },
   "families": {
+    "adreno7": [
+      "sm8550"
+    ],
     "adreno8": [
       "sm8850"
     ]
   },
-  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA17374/s_c72d62b5ba574e1bb9c5dc0a0a99297e/screenshots/03.webp",
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA17374/s_fc94a6337cc94046b754978dbeccd273/screenshots/03.webp",
   "reports": [
+    {
+      "reportId": "s_fc94a6337cc94046b754978dbeccd273",
+      "schemaVersion": 2,
+      "testedAt": "2026-12-14T17:17:12.700087Z",
+      "status": "ingame",
+      "release": {
+        "tag": "v0.2.7",
+        "commit": "d61255db14c114885c2922880938081859c66415"
+      },
+      "gameVersion": "01.01",
+      "device": {
+        "manufacturer": "samsung",
+        "model": "SM-F946B",
+        "socId": "sm8550",
+        "socName": "Snapdragon 8 Gen 2",
+        "gpu": "Adreno 740",
+        "androidVersion": "17",
+        "ramBucketGb": 12
+      },
+      "driver": {
+        "id": "turnip-77f4435ceb1944c3",
+        "type": "turnip",
+        "name": "Turnip gen8 v5",
+        "version": "26.2.99",
+        "build": "77f4435ceb1944c3"
+      },
+      "config": {
+        "requiredOverrides": {
+          "general.big_core_affinity": true,
+          "gpu.readbacks_mode": 0
+        },
+        "driverId": "turnip-77f4435ceb1944c3",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "OFF",
+        "fexPreset": "PERFORMANCE",
+        "adrenoTurboMode": true,
+        "bigCoreAffinity": true,
+        "maliGpuOptimizations": false
+      },
+      "patches": [],
+      "performance": {
+        "nativeAverageFps": 21.63,
+        "nativeOnePercentLowFps": 13.91,
+        "outputAverageFps": null,
+        "testDurationSeconds": 692,
+        "framePacing": "stuttery"
+      },
+      "result": {
+        "summary": "KAMENRIDER memory of heroez: observed ingame during this test session. Measured native FPS: 21.6. Recorded duration: 692s.",
+        "notes": "",
+        "issues": []
+      },
+      "contributor": {
+        "publicId": "tester-aaee9614c664",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.7"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA17374/s_fc94a6337cc94046b754978dbeccd273/screenshots/01.webp",
+          "caption": "KAMENRIDER memory of heroez — capture 1 · 2026-12-14T17:17:12.183Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA17374/s_fc94a6337cc94046b754978dbeccd273/screenshots/02.webp",
+          "caption": "KAMENRIDER memory of heroez — capture 2 · 2026-12-14T17:21:46.695Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA17374/s_fc94a6337cc94046b754978dbeccd273/screenshots/03.webp",
+          "caption": "KAMENRIDER memory of heroez — capture 3 · 2026-12-14T17:23:32.319Z"
+        }
+      ]
+    },
     {
       "reportId": "s_c72d62b5ba574e1bb9c5dc0a0a99297e",
       "schemaVersion": 2,
