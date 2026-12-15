@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_593b0c164a284aba935713f637df6441",
+  "cusaId": "CUSA39420",
+  "testedAt": "2026-12-15T06:11:33.949628Z",
+  "status": "ingame",
+  "game": {
+    "version": "01.00",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.8",
+    "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+  },
+  "device": {
+    "manufacturer": "nubia",
+    "model": "NX819J",
+    "socId": "sm8975",
+    "socName": "SM8975",
+    "gpu": "Unknown",
+    "androidVersion": "17",
+    "ramBucketGb": 16
+  },
+  "driver": {
+    "id": "turnip-3a3da776b614550f",
+    "type": "turnip",
+    "name": "Turnip v27.0.0-R3",
+    "version": "26.99.99",
+    "build": "3a3da776b614550f"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1590,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0,
+      "gpu.internal_screen_width": 1590
+    },
+    "driverId": "turnip-3a3da776b614550f",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "DEFAULT",
+    "adrenoTurboMode": false,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "Hollow Knight: Silksong: observed ingame during this test session. Measured native FPS: 58.7. Recorded duration: 346s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-b24ef96e946e"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.8"
+  },
+  "performance": {
+    "nativeAverageFps": 58.67,
+    "testDurationSeconds": 346,
+    "framePacing": "severe-stutter",
+    "nativeOnePercentLowFps": 8.44
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA39420/s_593b0c164a284aba935713f637df6441/screenshots/01.webp",
+        "sha256": "47dffbb891df9572456584a50ccccad28d9613ea76ecc876db2cf5e4b0f642c9",
+        "caption": "Hollow Knight: Silksong — capture 1 · 2026-12-15T06:11:33.450Z"
+      },
+      {
+        "path": "assets/CUSA39420/s_593b0c164a284aba935713f637df6441/screenshots/02.webp",
+        "sha256": "f9b59b6bf38d8257159a0429bbaeeb24cb7b178266134b1b2a5dc92ed6db2810",
+        "caption": "Hollow Knight: Silksong — capture 2 · 2026-12-15T06:12:35.710Z"
+      },
+      {
+        "path": "assets/CUSA39420/s_593b0c164a284aba935713f637df6441/screenshots/03.webp",
+        "sha256": "bbb06f51650688e3edcae9c3fd2c11167e9632ecfc8d3c780e26f58c9bf32f62",
+        "caption": "Hollow Knight: Silksong — capture 3 · 2026-12-15T06:15:24.838Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA39420/s_593b0c164a284aba935713f637df6441/logs/01-application.log.gz",
+        "sha256": "b50f8d6d50a04b1eef6a838d0a34044852bf8ea86356bdcebac6d00bc40a86d6",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA39420/s_593b0c164a284aba935713f637df6441/logs/02-shadps4.log.gz",
+        "sha256": "d97ed011ec266c7877e9be1f7878f97620d143e96026eed3b2ad72b5752206f1",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}

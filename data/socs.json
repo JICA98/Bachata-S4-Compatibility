@@ -435,6 +435,15 @@
         "Helio P22T",
         "MT8768T"
       ]
+    },
+    "sm8975": {
+      "name": "SM8975",
+      "vendor": "Qualcomm",
+      "gpu": "Adreno 850",
+      "family": "adreno8",
+      "aliases": [
+        "SM8975"
+      ]
     }
   }
 }
