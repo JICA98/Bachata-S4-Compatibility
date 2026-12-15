@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_ab9faac01c6348de84072025236a0ee4",
+  "cusaId": "CUSA02509",
+  "testedAt": "2026-12-15T14:50:21.085745Z",
+  "status": "ingame",
+  "game": {
+    "version": "01.02",
+    "region": "North America"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "samsung",
+    "model": "SM-S942U",
+    "socId": "sm8850",
+    "socName": "Snapdragon 8 Elite Gen 5",
+    "gpu": "Adreno 840",
+    "androidVersion": "17",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "turnip-77f4435ceb1944c3",
+    "type": "turnip",
+    "name": "Turnip gen8 v5",
+    "version": "26.2.99",
+    "build": "77f4435ceb1944c3",
+    "source": "JICA98/bachata-s4-drivers gen8-v5"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-77f4435ceb1944c3",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "PERFORMANCE",
+    "adrenoTurboMode": false,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "Saint Seiya: Soldiers' Soul: observed ingame during this test session. Measured native FPS: 58.9. Recorded duration: 380s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-37c5ba26830e"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "performance": {
+    "nativeAverageFps": 58.86,
+    "testDurationSeconds": 380,
+    "framePacing": "minor-stutter",
+    "nativeOnePercentLowFps": 32.54
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA02509/s_ab9faac01c6348de84072025236a0ee4/screenshots/01.webp",
+        "sha256": "1037369efb09ba257006ad5303624cc081e5d02b50b95039dfe7a6ab1009be8e",
+        "caption": "Saint Seiya: Soldiers' Soul — capture 1 · 2026-12-15T14:50:20.861Z"
+      },
+      {
+        "path": "assets/CUSA02509/s_ab9faac01c6348de84072025236a0ee4/screenshots/02.webp",
+        "sha256": "622a4c6623de3288332c6862ae7385d8bf5ac49b5ebed53c746ab4ca5d4eba43",
+        "caption": "Saint Seiya: Soldiers' Soul — capture 2 · 2026-12-15T14:51:25.917Z"
+      },
+      {
+        "path": "assets/CUSA02509/s_ab9faac01c6348de84072025236a0ee4/screenshots/03.webp",
+        "sha256": "1184fbdb5e60599a7893eb2546c41a61140e64d2ce17a24c33f9bc21daa2d53a",
+        "caption": "Saint Seiya: Soldiers' Soul — capture 3 · 2026-12-15T14:52:59.225Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA02509/s_ab9faac01c6348de84072025236a0ee4/logs/01-application.log.gz",
+        "sha256": "1094b7db10bc81f79f311670e0e7d4caf5ff70263a43b06a78bf209de46694d2",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA02509/s_ab9faac01c6348de84072025236a0ee4/logs/02-shadps4.log.gz",
+        "sha256": "87ec9a84f221a6a8409d13c4fe773d4946978de9093d5c6f12ffa271263e77a8",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
