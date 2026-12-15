@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 2,
+  "generatedForRelease": "v0.2.8",
+  "game": {
+    "cusaId": "CUSA39420",
+    "title": "Hollow Knight: Silksong",
+    "region": "Europe",
+    "publisher": "Unknown"
+  },
+  "general": {
+    "score": 75,
+    "status": "ingame",
+    "confidence": "low",
+    "reportCount": 1,
+    "testerCount": 1,
+    "deviceCount": 1,
+    "releaseTag": "v0.2.8",
+    "hasCurrentReports": true,
+    "performance": {
+      "min": 58.67,
+      "max": 58.67,
+      "average": 58.67,
+      "sampleCount": 1
+    }
+  },
+  "socs": {
+    "sm8975": {
+      "score": 75,
+      "status": "ingame",
+      "confidence": "low",
+      "reportCount": 1,
+      "testerCount": 1,
+      "deviceCount": 1,
+      "releaseTag": "v0.2.8",
+      "hasCurrentReports": true,
+      "performance": {
+        "min": 58.67,
+        "max": 58.67,
+        "average": 58.67,
+        "sampleCount": 1
+      },
+      "recommendedSetup": {
+        "label": "known-working",
+        "reportId": "s_593b0c164a284aba935713f637df6441",
+        "supportingReports": 1,
+        "supportingTesters": 1,
+        "driver": {
+          "id": "turnip-3a3da776b614550f",
+          "type": "turnip",
+          "name": "Turnip v27.0.0-R3",
+          "version": "26.99.99",
+          "build": "3a3da776b614550f"
+        },
+        "config": {
+          "requiredOverrides": {
+            "gpu.readbacks_mode": 0,
+            "gpu.internal_screen_width": 1590
+          },
+          "driverId": "turnip-3a3da776b614550f",
+          "guestBackend": "FEX",
+          "frameGenerationMode": "OFF",
+          "fexPreset": "DEFAULT",
+          "adrenoTurboMode": false,
+          "bigCoreAffinity": false,
+          "maliGpuOptimizations": false
+        },
+        "patches": []
+      }
+    }
+  },
+  "families": {
+    "adreno8": [
+      "sm8975"
+    ]
+  },
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA39420/s_593b0c164a284aba935713f637df6441/screenshots/03.webp",
+  "reports": [
+    {
+      "reportId": "s_593b0c164a284aba935713f637df6441",
+      "schemaVersion": 2,
+      "testedAt": "2026-12-15T06:11:33.949628Z",
+      "status": "ingame",
+      "release": {
+        "tag": "v0.2.8",
+        "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+      },
+      "gameVersion": "01.00",
+      "device": {
+        "manufacturer": "nubia",
+        "model": "NX819J",
+        "socId": "sm8975",
+        "socName": "SM8975",
+        "gpu": "Unknown",
+        "androidVersion": "17",
+        "ramBucketGb": 16
+      },
+      "driver": {
+        "id": "turnip-3a3da776b614550f",
+        "type": "turnip",
+        "name": "Turnip v27.0.0-R3",
+        "version": "26.99.99",
+        "build": "3a3da776b614550f"
+      },
+      "config": {
+        "requiredOverrides": {
+          "gpu.readbacks_mode": 0,
+          "gpu.internal_screen_width": 1590
+        },
+        "driverId": "turnip-3a3da776b614550f",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "OFF",
+        "fexPreset": "DEFAULT",
+        "adrenoTurboMode": false,
+        "bigCoreAffinity": false,
+        "maliGpuOptimizations": false
+      },
+      "patches": [],
+      "performance": {
+        "nativeAverageFps": 58.67,
+        "nativeOnePercentLowFps": 8.44,
+        "outputAverageFps": null,
+        "testDurationSeconds": 346,
+        "framePacing": "severe-stutter"
+      },
+      "result": {
+        "summary": "Hollow Knight: Silksong: observed ingame during this test session. Measured native FPS: 58.7. Recorded duration: 346s.",
+        "notes": "",
+        "issues": []
+      },
+      "contributor": {
+        "publicId": "tester-b24ef96e946e",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.8"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA39420/s_593b0c164a284aba935713f637df6441/screenshots/01.webp",
+          "caption": "Hollow Knight: Silksong — capture 1 · 2026-12-15T06:11:33.450Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA39420/s_593b0c164a284aba935713f637df6441/screenshots/02.webp",
+          "caption": "Hollow Knight: Silksong — capture 2 · 2026-12-15T06:12:35.710Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA39420/s_593b0c164a284aba935713f637df6441/screenshots/03.webp",
+          "caption": "Hollow Knight: Silksong — capture 3 · 2026-12-15T06:15:24.838Z"
+        }
+      ]
+    }
+  ]
+}
