@@ -3,7 +3,7 @@
   "reportId": "s_593b0c164a284aba935713f637df6441",
   "cusaId": "CUSA39420",
   "testedAt": "2026-12-15T06:11:33.949628Z",
-  "status": "playable",
+  "status": "ingame",
   "game": {
     "version": "01.00",
     "region": "Europe"
@@ -55,7 +55,7 @@
   },
   "patches": [],
   "result": {
-    "summary": "Hollow Knight: Silksong: observed playable during this test session. Measured native FPS: 58.7. Recorded duration: 346s.",
+    "summary": "Hollow Knight: Silksong: observed ingame during this test session. Measured native FPS: 58.7. Recorded duration: 346s.",
     "notes": "",
     "issues": []
   },
