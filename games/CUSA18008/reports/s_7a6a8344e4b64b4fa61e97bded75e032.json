@@ -3,7 +3,7 @@
   "reportId": "s_7a6a8344e4b64b4fa61e97bded75e032",
   "cusaId": "CUSA18008",
   "testedAt": "2026-12-15T04:55:44.623218Z",
-  "status": "boots",
+  "status": "ingame",
   "game": {
     "version": "01.13",
     "region": "Europe"
@@ -67,7 +67,7 @@
     }
   ],
   "result": {
-    "summary": "Resident Evil Village: observed boots during this test session. Measured native FPS: 20.8. Recorded duration: 207s.",
+    "summary": "Resident Evil Village: observed ingame during this test session. Measured native FPS: 20.8. Recorded duration: 207s.",
     "notes": "",
     "issues": []
   },
