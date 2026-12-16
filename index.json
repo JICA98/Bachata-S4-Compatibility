@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T15:19:07Z",
+  "generatedAt": "2026-12-16T03:18:11Z",
   "currentRelease": "v0.2.8",
-  "gameCount": 146,
+  "gameCount": 147,
   "games": [
     {
       "cusaId": "CUSA00003",
@@ -153,6 +153,31 @@
       "thumbnail": "https://bachatas4.games/evidence/assets/CUSA00093/s_4468b4bb11ad4b418ffd09c860217973/screenshots/03.webp",
       "latestStatus": "ingame",
       "latestTestedAt": "2026-10-24T23:22:38.900386Z"
+    },
+    {
+      "cusaId": "CUSA00128",
+      "title": "FIFA 14",
+      "general": {
+        "score": 45,
+        "status": "menus",
+        "confidence": "low",
+        "reportCount": 1,
+        "testerCount": 1,
+        "deviceCount": 1,
+        "releaseTag": "v0.2.8",
+        "hasCurrentReports": true,
+        "performance": {
+          "min": 26.8,
+          "max": 26.8,
+          "average": 26.8,
+          "sampleCount": 1
+        }
+      },
+      "reportCount": 1,
+      "socCount": 1,
+      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA00128/s_cb5373f5a584445a851a9de8be3eaeef/screenshots/03.webp",
+      "latestStatus": "menus",
+      "latestTestedAt": "2026-12-15T20:39:55.981972Z"
     },
     {
       "cusaId": "CUSA00184",
