@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 2,
+  "cusaId": "CUSA07202",
+  "title": "ACE COMBAT™ 7: SKIES UNKNOWN",
+  "region": "Europe",
+  "publisher": "Unknown",
+  "canonicalIssue": {
+    "repository": "JICA98/Bachata-S4-Compatibility",
+    "number": 980
+  },
+  "legacyIssues": []
+}
