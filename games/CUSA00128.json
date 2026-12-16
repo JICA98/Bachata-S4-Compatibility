@@ -17,9 +17,9 @@
     "releaseTag": "v0.2.8",
     "hasCurrentReports": true,
     "performance": {
-      "min": 26.8,
-      "max": 26.8,
-      "average": 26.8,
+      "min": 37.93,
+      "max": 37.93,
+      "average": 37.93,
       "sampleCount": 1
     }
   },
@@ -34,9 +34,9 @@
       "releaseTag": "v0.2.8",
       "hasCurrentReports": true,
       "performance": {
-        "min": 26.8,
-        "max": 26.8,
-        "average": 26.8,
+        "min": 37.93,
+        "max": 37.93,
+        "average": 37.93,
         "sampleCount": 1
       },
       "recommendedSetup": null
@@ -47,8 +47,83 @@
       "sm8750"
     ]
   },
-  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA00128/s_cb5373f5a584445a851a9de8be3eaeef/screenshots/03.webp",
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA00128/s_d9d32e641b0a425cb04db8bbbf0e09cb/screenshots/03.webp",
   "reports": [
+    {
+      "reportId": "s_d9d32e641b0a425cb04db8bbbf0e09cb",
+      "schemaVersion": 2,
+      "testedAt": "2026-12-15T23:29:41.959787Z",
+      "status": "menus",
+      "release": {
+        "tag": "v0.2.8",
+        "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+      },
+      "gameVersion": "01.00",
+      "device": {
+        "manufacturer": "samsung",
+        "model": "SM-S931B",
+        "socId": "sm8750",
+        "socName": "SM8750",
+        "gpu": "Unknown",
+        "androidVersion": "17",
+        "ramBucketGb": 12
+      },
+      "driver": {
+        "id": "turnip-a7b1209e9cd4e87a",
+        "type": "turnip",
+        "name": "Turnip Gen8 V36",
+        "version": "v36",
+        "build": "a7b1209e9cd4e87a"
+      },
+      "config": {
+        "requiredOverrides": {
+          "general.big_core_affinity": true,
+          "gpu.readbacks_mode": 0
+        },
+        "driverId": "turnip-a7b1209e9cd4e87a",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "OFF",
+        "fexPreset": "SAFE",
+        "adrenoTurboMode": false,
+        "bigCoreAffinity": true,
+        "maliGpuOptimizations": false
+      },
+      "patches": [],
+      "performance": {
+        "nativeAverageFps": 37.93,
+        "nativeOnePercentLowFps": 29.43,
+        "outputAverageFps": null,
+        "testDurationSeconds": 300,
+        "framePacing": "stuttery"
+      },
+      "result": {
+        "summary": "FIFA 14: observed menus during this test session. Measured native FPS: 37.9. Recorded duration: 300s.",
+        "notes": "",
+        "issues": []
+      },
+      "contributor": {
+        "publicId": "tester-b295a273a122",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.8"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA00128/s_d9d32e641b0a425cb04db8bbbf0e09cb/screenshots/01.webp",
+          "caption": "FIFA 14 — capture 1 · 2026-12-15T23:29:41.873Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA00128/s_d9d32e641b0a425cb04db8bbbf0e09cb/screenshots/02.webp",
+          "caption": "FIFA 14 — capture 2 · 2026-12-15T23:32:10.573Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA00128/s_d9d32e641b0a425cb04db8bbbf0e09cb/screenshots/03.webp",
+          "caption": "FIFA 14 — capture 3 · 2026-12-15T23:33:37.269Z"
+        }
+      ]
+    },
     {
       "reportId": "s_cb5373f5a584445a851a9de8be3eaeef",
       "schemaVersion": 2,
