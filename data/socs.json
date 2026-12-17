@@ -444,6 +444,16 @@
       "aliases": [
         "SM8975"
       ]
+    },
+    "s5e8835": {
+      "name": "Exynos 1380",
+      "vendor": "Samsung",
+      "gpu": "Mali-G68 MP5",
+      "family": "mali",
+      "aliases": [
+        "S5E8835",
+        "Exynos 1380"
+      ]
     }
   }
 }
