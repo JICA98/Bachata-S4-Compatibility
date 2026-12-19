@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_b6684deb10fc4bb08bdccba142c02799",
+  "cusaId": "CUSA01968",
+  "testedAt": "2026-11-29T18:24:29.417126Z",
+  "status": "nothing",
+  "game": {
+    "version": "01.13",
+    "region": "North America"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "samsung",
+    "model": "SM-S926B",
+    "socId": "s5e9945",
+    "socName": "Exynos 2400",
+    "gpu": "Xclipse 940",
+    "androidVersion": "17",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "system-vortek",
+    "type": "system",
+    "name": "System Vulkan",
+    "version": "S926BXXUIEZJB",
+    "build": "CP2A.260605.016.S926BXXUIEZJB"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "system-vortek",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "DEFAULT",
+    "adrenoTurboMode": false,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [
+    {
+      "id": "unverified-60-fps-0100",
+      "preset": "mobile-performance",
+      "revision": "2026.11.28.9447706269968809261"
+    }
+  ],
+  "result": {
+    "summary": "CUSA01968: session ended at SESSION_STOPPING; exit code -1. No game frame was reached.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-52c5390d0d59"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "evidence": {
+    "screenshots": [],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA01968/s_b6684deb10fc4bb08bdccba142c02799/logs/01-application.log.gz",
+        "sha256": "5bb639717b7126608823c08ffa44fd0987ed57d57eafca55a72d091eed42e8a5",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA01968/s_b6684deb10fc4bb08bdccba142c02799/logs/02-shadps4.log.gz",
+        "sha256": "a62d21376113163b70d8abbb69824e7a9c6e4b8c98e17b6df1e528bf47d13195",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
