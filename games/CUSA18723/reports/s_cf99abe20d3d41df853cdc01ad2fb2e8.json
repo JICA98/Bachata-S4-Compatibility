@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_cf99abe20d3d41df853cdc01ad2fb2e8",
+  "cusaId": "CUSA18723",
+  "testedAt": "2026-12-10T11:44:12.943806Z",
+  "status": "nothing",
+  "game": {
+    "version": "Unknown",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "unreleased",
+    "commit": "6f7e87b6417e651a6bf2a1f9e87aa6f9a3d22562"
+  },
+  "device": {
+    "manufacturer": "Xiaomi",
+    "model": "2511FPC34G",
+    "socId": "mt6899",
+    "socName": "MT6899",
+    "gpu": "Unknown",
+    "androidVersion": "16",
+    "ramBucketGb": 8
+  },
+  "driver": {
+    "id": "panvk-a1c25dfbc785cde8",
+    "type": "turnip",
+    "name": "PanVK V2",
+    "version": "2.2.0",
+    "build": "a1c25dfbc785cde8",
+    "source": "Bachata-local/panvk-v2-g615-composed 2.2.0"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "panvk-a1c25dfbc785cde8",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "PERFORMANCE",
+    "adrenoTurboMode": false,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": true
+  },
+  "patches": [],
+  "result": {
+    "summary": "CUSA18723: session ended at SESSION_STOPPING; exit code 135. No game frame was reached.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-3a513a53c503"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.4"
+  },
+  "evidence": {
+    "screenshots": [],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA18723/s_cf99abe20d3d41df853cdc01ad2fb2e8/logs/01-application.log.gz",
+        "sha256": "34845a7fede915a360e183f7b6fdabd83d1979edf7a4dd4e083660a0f1fcafe3",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA18723/s_cf99abe20d3d41df853cdc01ad2fb2e8/logs/02-shadps4.log.gz",
+        "sha256": "e56152f8da1152120a63c217fc46c587b28bb13a8df915064c27415ffece7e61",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
