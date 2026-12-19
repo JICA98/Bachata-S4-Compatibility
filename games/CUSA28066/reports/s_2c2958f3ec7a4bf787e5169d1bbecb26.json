@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_2c2958f3ec7a4bf787e5169d1bbecb26",
+  "cusaId": "CUSA28066",
+  "testedAt": "2026-12-02T07:47:08.338536Z",
+  "status": "boots",
+  "game": {
+    "version": "01.02",
+    "region": "North America"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "Xiaomi",
+    "model": "24117RK2CC",
+    "socId": "sm8650",
+    "socName": "SM8650",
+    "gpu": "Unknown",
+    "androidVersion": "17",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "turnip-ee5dda7a5c67966f",
+    "type": "turnip",
+    "name": "Turnip mojo-26.1 v2",
+    "version": "26.1.0",
+    "build": "ee5dda7a5c67966f",
+    "source": "JICA98/bachata-s4-drivers mojo-26.1-v2"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-ee5dda7a5c67966f",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "PERFORMANCE",
+    "adrenoTurboMode": false,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "FAR: Changing Tides: observed boots during this test session. Measured native FPS: 13.8. Recorded duration: 39s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-8f8a3aa4f28f"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "performance": {
+    "nativeAverageFps": 13.78,
+    "testDurationSeconds": 39,
+    "framePacing": "stuttery"
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA28066/s_2c2958f3ec7a4bf787e5169d1bbecb26/screenshots/01.webp",
+        "sha256": "907d89b159d2e6e85786503513498581a7f65ec808dd6669d550c88e67190145",
+        "caption": "FAR: Changing Tides — capture 1 · 2026-12-02T07:47:07.842Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA28066/s_2c2958f3ec7a4bf787e5169d1bbecb26/logs/01-application.log.gz",
+        "sha256": "22104d97349bfd8b0168e6aafe62e882a5d2dfb8c496624d294f58b3e56a1474",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA28066/s_2c2958f3ec7a4bf787e5169d1bbecb26/logs/02-shadps4.log.gz",
+        "sha256": "6bf7a9a122fde95675e1fc8a0a3d31df98ec81867764ed217d8b41f20b82d848",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
