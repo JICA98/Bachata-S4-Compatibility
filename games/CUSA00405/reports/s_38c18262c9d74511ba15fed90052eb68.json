@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_38c18262c9d74511ba15fed90052eb68",
+  "cusaId": "CUSA00405",
+  "testedAt": "2026-11-29T06:42:59.373751Z",
+  "status": "boots",
+  "game": {
+    "version": "01.00",
+    "region": "North America"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "samsung",
+    "model": "SM-S948U",
+    "socId": "sm8850",
+    "socName": "SM8850",
+    "gpu": "Unknown",
+    "androidVersion": "16",
+    "ramBucketGb": 16
+  },
+  "driver": {
+    "id": "turnip-77f4435ceb1944c3",
+    "type": "turnip",
+    "name": "Turnip gen8 v5",
+    "version": "26.2.99",
+    "build": "77f4435ceb1944c3",
+    "source": "JICA98/bachata-s4-drivers gen8-v5"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": true,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": true,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": true
+    },
+    "requiredOverrides": {
+      "general.big_core_affinity": true,
+      "gpu.dump_shaders": true,
+      "gpu.readbacks_mode": 0,
+      "vulkan.vkcrash_diagnostic_enabled": true
+    },
+    "driverId": "turnip-77f4435ceb1944c3",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "CUSTOM",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": true,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "Tetris® Ultimate: observed boots during this test session. Measured native FPS: 59.7. Recorded duration: 209s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-901c11ae5304"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "performance": {
+    "nativeAverageFps": 59.73,
+    "testDurationSeconds": 209,
+    "framePacing": "smooth",
+    "nativeOnePercentLowFps": 35.57
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA00405/s_38c18262c9d74511ba15fed90052eb68/screenshots/01.webp",
+        "sha256": "6b706d3fd0858233b160ea52204b4e75612b8b50d52fe6fb97c3f297e9ffc350",
+        "caption": "Tetris® Ultimate — capture 1 · 2026-11-29T06:42:59.267Z"
+      },
+      {
+        "path": "assets/CUSA00405/s_38c18262c9d74511ba15fed90052eb68/screenshots/02.webp",
+        "sha256": "22ef84aa2f95791b626a09d1fd81479f86fc499bc4491487fd418d4ebbc92e61",
+        "caption": "Tetris® Ultimate — capture 2 · 2026-11-29T06:44:16.383Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA00405/s_38c18262c9d74511ba15fed90052eb68/logs/01-application.log.gz",
+        "sha256": "97a1aaa70b92932faef488be345b4af790de1d1248850586c82ce0b36769af5a",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA00405/s_38c18262c9d74511ba15fed90052eb68/logs/02-shadps4.log.gz",
+        "sha256": "0a24b9fa9dbcdbc9d686b286ee2040fdef4961bff3c8e18652e8d113deeb0990",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
