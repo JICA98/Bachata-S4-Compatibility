@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_85d70eb0494b4a6ea81304992a3f2cb4",
+  "cusaId": "CUSA04711",
+  "testedAt": "2026-12-09T03:21:41.697453Z",
+  "status": "nothing",
+  "game": {
+    "version": "01.01",
+    "region": "Asia"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "samsung",
+    "model": "SM-F956N",
+    "socId": "sm8650",
+    "socName": "SM8650",
+    "gpu": "Unknown",
+    "androidVersion": "17",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "turnip-77f4435ceb1944c3",
+    "type": "turnip",
+    "name": "Turnip gen8 v5",
+    "version": "26.2.99",
+    "build": "77f4435ceb1944c3",
+    "source": "JICA98/bachata-s4-drivers gen8-v5"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-77f4435ceb1944c3",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "ZEROFG_2X",
+    "fexPreset": "PERFORMANCE",
+    "adrenoTurboMode": false,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "슈퍼로봇대전OG The Moon Dwellers: observed nothing during this test session.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-7109b4a2d6ef"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA04711/s_85d70eb0494b4a6ea81304992a3f2cb4/screenshots/01.webp",
+        "sha256": "d2bef51687262b603e843f5d8921ed8a61df432d566eb0ff030df72527483c1f",
+        "caption": "슈퍼로봇대전OG The Moon Dwellers — capture 1 · 2026-12-09T03:21:41.365Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA04711/s_85d70eb0494b4a6ea81304992a3f2cb4/logs/01-application.log.gz",
+        "sha256": "97a957fcb14408e03f2bfe249d528eda251620efaa2560a0dc8ae285dcad83b6",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA04711/s_85d70eb0494b4a6ea81304992a3f2cb4/logs/02-shadps4.log.gz",
+        "sha256": "aabbc30f2ee041f7519beb0303aa209836667fcc97a8784a6355232fd512606e",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
