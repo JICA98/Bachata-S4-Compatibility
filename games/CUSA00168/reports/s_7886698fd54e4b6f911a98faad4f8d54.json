@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_7886698fd54e4b6f911a98faad4f8d54",
+  "cusaId": "CUSA00168",
+  "testedAt": "2026-12-02T14:33:51.139638Z",
+  "status": "boots",
+  "game": {
+    "version": "01.00",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "samsung",
+    "model": "SM-F956U1",
+    "socId": "sm8650",
+    "socName": "SM8650",
+    "gpu": "Unknown",
+    "androidVersion": "17",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "turnip-ee5dda7a5c67966f",
+    "type": "turnip",
+    "name": "Turnip mojo-26.1 v2",
+    "version": "26.1.0",
+    "build": "ee5dda7a5c67966f",
+    "source": "JICA98/bachata-s4-drivers mojo-26.1-v2"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": true,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.copy_gpu_buffers": true,
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-ee5dda7a5c67966f",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "SAFE",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": true,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "Need for Speed™ Rivals: observed boots during this test session. Measured native FPS: 30.0. Recorded duration: 92s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-8071dfed304a"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "performance": {
+    "nativeAverageFps": 29.95,
+    "testDurationSeconds": 92,
+    "framePacing": "smooth",
+    "nativeOnePercentLowFps": 29
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA00168/s_7886698fd54e4b6f911a98faad4f8d54/screenshots/01.webp",
+        "sha256": "5a8ff53621f4a4511cd1ff35144fed2888dcee51e30b8764f0b0076d3937fa72",
+        "caption": "Need for Speed™ Rivals — capture 1 · 2026-12-02T14:33:50.966Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA00168/s_7886698fd54e4b6f911a98faad4f8d54/logs/01-application.log.gz",
+        "sha256": "f714d78af963ef79a246d25f9ff6b4845045e7e4778cb4ab546d9f8e6340eb58",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA00168/s_7886698fd54e4b6f911a98faad4f8d54/logs/02-shadps4.log.gz",
+        "sha256": "fe18c12408b4bc8da444c20bf2ef9e2519ae9bbe731e54dd1c7de6f9d522e504",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
