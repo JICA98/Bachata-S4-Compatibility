@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_f8ed0eb7e97a4f0fa5528255aee07230",
+  "cusaId": "CUSA00900",
+  "testedAt": "2026-12-07T05:46:12.143176Z",
+  "status": "boots",
+  "game": {
+    "version": "01.09",
+    "region": "North America"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "samsung",
+    "model": "SM-S948B",
+    "socId": "sm8850",
+    "socName": "Snapdragon 8 Elite Gen 5",
+    "gpu": "Adreno 840",
+    "androidVersion": "17",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "turnip-ee5dda7a5c67966f",
+    "type": "turnip",
+    "name": "Turnip mojo-26.1 v2",
+    "version": "26.1.0",
+    "build": "ee5dda7a5c67966f",
+    "source": "JICA98/bachata-s4-drivers mojo-26.1-v2"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-ee5dda7a5c67966f",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "DEFAULT",
+    "adrenoTurboMode": false,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "CUSA00900: session ended at SESSION_STOPPING; exit code 135. A frame was rendered; further progress is unverified.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-83d788ef8b9c"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "performance": {
+    "nativeAverageFps": 29.83,
+    "testDurationSeconds": 94,
+    "framePacing": "smooth",
+    "nativeOnePercentLowFps": 26
+  },
+  "evidence": {
+    "screenshots": [],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA00900/s_f8ed0eb7e97a4f0fa5528255aee07230/logs/01-application.log.gz",
+        "sha256": "c92c465c33d6b7e54779cec5961ac6b394220d73100d9f43a467ff0d6831bea5",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA00900/s_f8ed0eb7e97a4f0fa5528255aee07230/logs/02-shadps4.log.gz",
+        "sha256": "feed4b596215ddb30f20c52ee0c7ce7ffd0335ba0214b5edea84888af694c471",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
