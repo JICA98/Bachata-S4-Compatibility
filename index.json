@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T03:18:25Z",
+  "generatedAt": "2026-12-20T03:18:28Z",
   "currentRelease": "v0.2.8",
-  "gameCount": 147,
+  "gameCount": 148,
   "games": [
     {
       "cusaId": "CUSA00003",
@@ -1753,6 +1753,31 @@
       "thumbnail": "https://bachatas4.games/evidence/assets/CUSA07399/20260802T103831Z-v0-1-6-oneplus-13-snapdragon-8-elite-mesa-turnip-26-2-0-devel/screenshots/03.webp",
       "latestStatus": "menus",
       "latestTestedAt": "2026-08-02T10:38:31Z"
+    },
+    {
+      "cusaId": "CUSA07408",
+      "title": "God of War",
+      "general": {
+        "score": 75,
+        "status": "ingame",
+        "confidence": "low",
+        "reportCount": 1,
+        "testerCount": 1,
+        "deviceCount": 1,
+        "releaseTag": "v0.2.8",
+        "hasCurrentReports": true,
+        "performance": {
+          "min": 17.52,
+          "max": 17.52,
+          "average": 17.52,
+          "sampleCount": 1
+        }
+      },
+      "reportCount": 1,
+      "socCount": 1,
+      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA07408/s_0f6a75839a444dce85bd08bebde0d5d7/screenshots/03.webp",
+      "latestStatus": "ingame",
+      "latestTestedAt": "2026-12-19T21:37:21.574855Z"
     },
     {
       "cusaId": "CUSA07737",

@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 2,
+  "generatedForRelease": "v0.2.8",
+  "game": {
+    "cusaId": "CUSA07408",
+    "title": "God of War",
+    "region": "North America",
+    "publisher": "Unknown"
+  },
+  "general": {
+    "score": 75,
+    "status": "ingame",
+    "confidence": "low",
+    "reportCount": 1,
+    "testerCount": 1,
+    "deviceCount": 1,
+    "releaseTag": "v0.2.8",
+    "hasCurrentReports": true,
+    "performance": {
+      "min": 17.52,
+      "max": 17.52,
+      "average": 17.52,
+      "sampleCount": 1
+    }
+  },
+  "socs": {
+    "sm8475": {
+      "score": 75,
+      "status": "ingame",
+      "confidence": "low",
+      "reportCount": 1,
+      "testerCount": 1,
+      "deviceCount": 1,
+      "releaseTag": "v0.2.8",
+      "hasCurrentReports": true,
+      "performance": {
+        "min": 17.52,
+        "max": 17.52,
+        "average": 17.52,
+        "sampleCount": 1
+      },
+      "recommendedSetup": {
+        "label": "known-working",
+        "reportId": "s_0f6a75839a444dce85bd08bebde0d5d7",
+        "supportingReports": 1,
+        "supportingTesters": 1,
+        "driver": {
+          "id": "turnip-ee5dda7a5c67966f",
+          "type": "turnip",
+          "name": "Turnip mojo-26.1 v2",
+          "version": "26.1.0",
+          "build": "ee5dda7a5c67966f"
+        },
+        "config": {
+          "requiredOverrides": {
+            "general.big_core_affinity": true,
+            "gpu.readbacks_mode": 0
+          },
+          "driverId": "turnip-ee5dda7a5c67966f",
+          "guestBackend": "FEX",
+          "frameGenerationMode": "LSFG_2X",
+          "fexPreset": "PERFORMANCE",
+          "adrenoTurboMode": true,
+          "bigCoreAffinity": true,
+          "maliGpuOptimizations": false
+        },
+        "patches": [
+          {
+            "id": "move-fixed-map-below-39-bit-limit",
+            "preset": "mobile-540p-low-graphics",
+            "revision": "2026.12.14.8111765906929230805"
+          },
+          {
+            "id": "render-resolution-960x540",
+            "preset": "mobile-540p-low-graphics",
+            "revision": "2026.12.14.8111765906929230805"
+          },
+          {
+            "id": "sun-shadows-only",
+            "preset": "mobile-540p-low-graphics",
+            "revision": "2026.12.14.8111765906929230805"
+          },
+          {
+            "id": "volumetric-fog-off",
+            "preset": "mobile-540p-low-graphics",
+            "revision": "2026.12.14.8111765906929230805"
+          }
+        ]
+      }
+    }
+  },
+  "families": {
+    "adreno7": [
+      "sm8475"
+    ]
+  },
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA07408/s_0f6a75839a444dce85bd08bebde0d5d7/screenshots/03.webp",
+  "reports": [
+    {
+      "reportId": "s_0f6a75839a444dce85bd08bebde0d5d7",
+      "schemaVersion": 2,
+      "testedAt": "2026-12-19T21:37:21.574855Z",
+      "status": "ingame",
+      "release": {
+        "tag": "v0.2.8",
+        "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+      },
+      "gameVersion": "01.35",
+      "device": {
+        "manufacturer": "OnePlus",
+        "model": "PHK110",
+        "socId": "sm8475",
+        "socName": "SM8475",
+        "gpu": "Unknown",
+        "androidVersion": "16",
+        "ramBucketGb": 12
+      },
+      "driver": {
+        "id": "turnip-ee5dda7a5c67966f",
+        "type": "turnip",
+        "name": "Turnip mojo-26.1 v2",
+        "version": "26.1.0",
+        "build": "ee5dda7a5c67966f"
+      },
+      "config": {
+        "requiredOverrides": {
+          "general.big_core_affinity": true,
+          "gpu.readbacks_mode": 0
+        },
+        "driverId": "turnip-ee5dda7a5c67966f",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "LSFG_2X",
+        "fexPreset": "PERFORMANCE",
+        "adrenoTurboMode": true,
+        "bigCoreAffinity": true,
+        "maliGpuOptimizations": false
+      },
+      "patches": [
+        {
+          "id": "move-fixed-map-below-39-bit-limit",
+          "preset": "mobile-540p-low-graphics",
+          "revision": "2026.12.14.8111765906929230805"
+        },
+        {
+          "id": "render-resolution-960x540",
+          "preset": "mobile-540p-low-graphics",
+          "revision": "2026.12.14.8111765906929230805"
+        },
+        {
+          "id": "sun-shadows-only",
+          "preset": "mobile-540p-low-graphics",
+          "revision": "2026.12.14.8111765906929230805"
+        },
+        {
+          "id": "volumetric-fog-off",
+          "preset": "mobile-540p-low-graphics",
+          "revision": "2026.12.14.8111765906929230805"
+        }
+      ],
+      "performance": {
+        "nativeAverageFps": 17.52,
+        "nativeOnePercentLowFps": 3.64,
+        "outputAverageFps": 34.98,
+        "testDurationSeconds": 256,
+        "framePacing": "stuttery"
+      },
+      "result": {
+        "summary": "God of War: observed ingame during this test session. Measured native FPS: 17.5. Recorded duration: 256s.",
+        "notes": "there is a huge crash after some gameplay it freezes the phone for at least 5 minutes before the device restarts again",
+        "issues": [
+          "some-sounds-issues-maybe-because-of-the-low-fps-weak-performance"
+        ]
+      },
+      "contributor": {
+        "publicId": "tester-ddb3b92fdeee",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.8"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA07408/s_0f6a75839a444dce85bd08bebde0d5d7/screenshots/01.webp",
+          "caption": "God of War — capture 1 · 2026-12-19T21:37:20.998Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA07408/s_0f6a75839a444dce85bd08bebde0d5d7/screenshots/02.webp",
+          "caption": "God of War — capture 2 · 2026-12-19T21:38:50.102Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA07408/s_0f6a75839a444dce85bd08bebde0d5d7/screenshots/03.webp",
+          "caption": "God of War — capture 3 · 2026-12-19T21:39:53.238Z"
+        }
+      ]
+    }
+  ]
+}
