@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T03:18:28Z",
+  "generatedAt": "2026-12-21T03:18:51Z",
   "currentRelease": "v0.2.8",
-  "gameCount": 148,
+  "gameCount": 149,
   "games": [
     {
       "cusaId": "CUSA00003",
@@ -978,6 +978,31 @@
       "thumbnail": "https://bachatas4.games/evidence/assets/CUSA02320/s_04609e75b10c4d989421c22af474d221/screenshots/03.webp",
       "latestStatus": "ingame",
       "latestTestedAt": "2026-10-01T02:54:02.127843Z"
+    },
+    {
+      "cusaId": "CUSA02369",
+      "title": "HITMAN",
+      "general": {
+        "score": 75,
+        "status": "ingame",
+        "confidence": "low",
+        "reportCount": 1,
+        "testerCount": 1,
+        "deviceCount": 1,
+        "releaseTag": "v0.2.8",
+        "hasCurrentReports": true,
+        "performance": {
+          "min": 14.46,
+          "max": 14.46,
+          "average": 14.46,
+          "sampleCount": 1
+        }
+      },
+      "reportCount": 1,
+      "socCount": 1,
+      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA02369/s_ac4773a46b6f4200913457d5ab968b99/screenshots/03.webp",
+      "latestStatus": "ingame",
+      "latestTestedAt": "2026-12-21T00:24:34.816784Z"
     },
     {
       "cusaId": "CUSA02412",
