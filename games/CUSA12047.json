@@ -8,18 +8,18 @@
     "publisher": "Unknown"
   },
   "general": {
-    "score": 25,
-    "status": "boots",
+    "score": 75,
+    "status": "ingame",
     "confidence": "low",
     "reportCount": 1,
     "testerCount": 1,
     "deviceCount": 1,
-    "releaseTag": "v0.2.4",
-    "hasCurrentReports": false,
+    "releaseTag": "v0.2.8",
+    "hasCurrentReports": true,
     "performance": {
-      "min": 55.19,
-      "max": 55.19,
-      "average": 55.19,
+      "min": 23.88,
+      "max": 23.88,
+      "average": 23.88,
       "sampleCount": 1
     }
   },
@@ -40,15 +40,134 @@
         "sampleCount": 1
       },
       "recommendedSetup": null
+    },
+    "sm8750": {
+      "score": 75,
+      "status": "ingame",
+      "confidence": "low",
+      "reportCount": 1,
+      "testerCount": 1,
+      "deviceCount": 1,
+      "releaseTag": "v0.2.8",
+      "hasCurrentReports": true,
+      "performance": {
+        "min": 23.88,
+        "max": 23.88,
+        "average": 23.88,
+        "sampleCount": 1
+      },
+      "recommendedSetup": {
+        "label": "known-working",
+        "reportId": "s_876d0256fd974db6a867372779465e61",
+        "supportingReports": 1,
+        "supportingTesters": 1,
+        "driver": {
+          "id": "turnip-59e779c26558590b",
+          "type": "turnip",
+          "name": "Turnip v27.0.0-R4-patched",
+          "version": "26.99.99",
+          "build": "59e779c26558590b"
+        },
+        "config": {
+          "requiredOverrides": {
+            "gpu.readbacks_mode": 0
+          },
+          "driverId": "turnip-59e779c26558590b",
+          "guestBackend": "FEX",
+          "frameGenerationMode": "LSFG_2X",
+          "fexPreset": "SAFE",
+          "adrenoTurboMode": false,
+          "bigCoreAffinity": false,
+          "maliGpuOptimizations": false
+        },
+        "patches": []
+      }
     }
   },
   "families": {
     "mali-g": [
       "mt6899"
+    ],
+    "adreno8": [
+      "sm8750"
     ]
   },
-  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA12047/s_291390720d074750a7528f36505f15e9/screenshots/01.webp",
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA12047/s_876d0256fd974db6a867372779465e61/screenshots/03.webp",
   "reports": [
+    {
+      "reportId": "s_876d0256fd974db6a867372779465e61",
+      "schemaVersion": 2,
+      "testedAt": "2026-12-20T22:42:15.818848Z",
+      "status": "ingame",
+      "release": {
+        "tag": "v0.2.8",
+        "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+      },
+      "gameVersion": "01.00",
+      "device": {
+        "manufacturer": "OnePlus",
+        "model": "CPH2649",
+        "socId": "sm8750",
+        "socName": "Snapdragon 8 Elite",
+        "gpu": "Adreno 830",
+        "androidVersion": "17",
+        "ramBucketGb": 16
+      },
+      "driver": {
+        "id": "turnip-59e779c26558590b",
+        "type": "turnip",
+        "name": "Turnip v27.0.0-R4-patched",
+        "version": "26.99.99",
+        "build": "59e779c26558590b"
+      },
+      "config": {
+        "requiredOverrides": {
+          "gpu.readbacks_mode": 0
+        },
+        "driverId": "turnip-59e779c26558590b",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "LSFG_2X",
+        "fexPreset": "SAFE",
+        "adrenoTurboMode": false,
+        "bigCoreAffinity": false,
+        "maliGpuOptimizations": false
+      },
+      "patches": [],
+      "performance": {
+        "nativeAverageFps": 23.88,
+        "nativeOnePercentLowFps": 9.33,
+        "outputAverageFps": 47.68,
+        "testDurationSeconds": 237,
+        "framePacing": "severe-stutter"
+      },
+      "result": {
+        "summary": "Sekiro: Shadows Die Twice: observed ingame during this test session. Measured native FPS: 23.9. Recorded duration: 237s.",
+        "notes": "",
+        "issues": []
+      },
+      "contributor": {
+        "publicId": "tester-655fec018780",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.8"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA12047/s_876d0256fd974db6a867372779465e61/screenshots/01.webp",
+          "caption": "Sekiro: Shadows Die Twice — capture 1 · 2026-12-20T22:42:15.724Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA12047/s_876d0256fd974db6a867372779465e61/screenshots/02.webp",
+          "caption": "Sekiro: Shadows Die Twice — capture 2 · 2026-12-20T22:43:20.352Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA12047/s_876d0256fd974db6a867372779465e61/screenshots/03.webp",
+          "caption": "Sekiro: Shadows Die Twice — capture 3 · 2026-12-20T22:44:23.188Z"
+        }
+      ]
+    },
     {
       "reportId": "s_291390720d074750a7528f36505f15e9",
       "schemaVersion": 2,
