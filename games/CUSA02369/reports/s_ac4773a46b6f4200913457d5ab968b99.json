@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_ac4773a46b6f4200913457d5ab968b99",
+  "cusaId": "CUSA02369",
+  "testedAt": "2026-12-21T00:24:34.816784Z",
+  "status": "ingame",
+  "game": {
+    "version": "01.37",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.8",
+    "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+  },
+  "device": {
+    "manufacturer": "meizu",
+    "model": "MEIZU 21",
+    "socId": "sm8650",
+    "socName": "SM8650",
+    "gpu": "Unknown",
+    "androidVersion": "14",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "turnip-1b594cbce6b01618",
+    "type": "turnip",
+    "name": "Turnip main 27.0-devel glibc (f2ccbe6)",
+    "version": "26.99.99",
+    "build": "1b594cbce6b01618",
+    "source": "local/mesa-main-27 main-27.0-f2ccbe6"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-1b594cbce6b01618",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "DEFAULT",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "CUSA02369: session ended at SESSION_STOPPING; exit code 0. A frame was rendered; further progress is unverified.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-a6d51e2732a5"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.8"
+  },
+  "performance": {
+    "nativeAverageFps": 14.46,
+    "testDurationSeconds": 425,
+    "framePacing": "severe-stutter",
+    "nativeOnePercentLowFps": 3.93
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA02369/s_ac4773a46b6f4200913457d5ab968b99/screenshots/01.webp",
+        "sha256": "7bbc80aaa6481b175095f71ecfa087cec400c65100adc2dacf3635fbb1f592d8",
+        "caption": "HITMAN — capture 1 · 2026-12-21T00:24:32.679Z"
+      },
+      {
+        "path": "assets/CUSA02369/s_ac4773a46b6f4200913457d5ab968b99/screenshots/02.webp",
+        "sha256": "ad0a2be1e4bcc22909aa3232405f9547a2f7c08f35c9cc205088ed8150adc516",
+        "caption": "HITMAN — capture 2 · 2026-12-21T00:25:44.363Z"
+      },
+      {
+        "path": "assets/CUSA02369/s_ac4773a46b6f4200913457d5ab968b99/screenshots/03.webp",
+        "sha256": "0dcf162e217ac681e585e4295cafb4c918bb157fdfc0394d96d5a66e4a9785c2",
+        "caption": "HITMAN — capture 3 · 2026-12-21T00:30:14.047Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA02369/s_ac4773a46b6f4200913457d5ab968b99/logs/01-application.log.gz",
+        "sha256": "b6d490748ed588233623ce343ad1a3ac9fffb339465a881ddfdf1235fa8d27a8",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA02369/s_ac4773a46b6f4200913457d5ab968b99/logs/02-shadps4.log.gz",
+        "sha256": "880550a3d78349a0a6d94e4056bb8b9264eca15bb0789b5adf883cdd180fc280",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
