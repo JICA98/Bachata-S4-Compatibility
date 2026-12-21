@@ -3,7 +3,7 @@
   "reportId": "s_876d0256fd974db6a867372779465e61",
   "cusaId": "CUSA12047",
   "testedAt": "2026-12-20T22:42:15.818848Z",
-  "status": "playable",
+  "status": "ingame",
   "game": {
     "version": "01.00",
     "region": "North America"
@@ -54,7 +54,7 @@
   },
   "patches": [],
   "result": {
-    "summary": "Sekiro: Shadows Die Twice: observed playable during this test session. Measured native FPS: 23.9. Recorded duration: 237s.",
+    "summary": "Sekiro: Shadows Die Twice: observed ingame during this test session. Measured native FPS: 23.9. Recorded duration: 237s.",
     "notes": "",
     "issues": []
   },
@@ -77,17 +77,17 @@
       {
         "path": "assets/CUSA12047/s_876d0256fd974db6a867372779465e61/screenshots/01.webp",
         "sha256": "8d9f8c0649c8027ffd75301422570eaca80f681c991c35f71739228faa824e99",
-        "caption": "Sekiro: Shadows Die Twice — capture 1 · 2026-12-20T22:42:15.724Z"
+        "caption": "Sekiro: Shadows Die Twice \u2014 capture 1 \u00b7 2026-12-20T22:42:15.724Z"
       },
       {
         "path": "assets/CUSA12047/s_876d0256fd974db6a867372779465e61/screenshots/02.webp",
         "sha256": "9f6b12c78965fdbceef0016fce0961b3d5b6458e956bf0d4908c7ceedb416888",
-        "caption": "Sekiro: Shadows Die Twice — capture 2 · 2026-12-20T22:43:20.352Z"
+        "caption": "Sekiro: Shadows Die Twice \u2014 capture 2 \u00b7 2026-12-20T22:43:20.352Z"
       },
       {
         "path": "assets/CUSA12047/s_876d0256fd974db6a867372779465e61/screenshots/03.webp",
         "sha256": "cf3788d3ed2e959243cd35ed6de1ca6c11ac48de908391b75f1ac929d309618e",
-        "caption": "Sekiro: Shadows Die Twice — capture 3 · 2026-12-20T22:44:23.188Z"
+        "caption": "Sekiro: Shadows Die Twice \u2014 capture 3 \u00b7 2026-12-20T22:44:23.188Z"
       }
     ],
     "diagnostics": [
