@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_876d0256fd974db6a867372779465e61",
+  "cusaId": "CUSA12047",
+  "testedAt": "2026-12-20T22:42:15.818848Z",
+  "status": "ingame",
+  "game": {
+    "version": "01.00",
+    "region": "North America"
+  },
+  "release": {
+    "tag": "v0.2.8",
+    "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+  },
+  "device": {
+    "manufacturer": "OnePlus",
+    "model": "CPH2649",
+    "socId": "sm8750",
+    "socName": "Snapdragon 8 Elite",
+    "gpu": "Adreno 830",
+    "androidVersion": "17",
+    "ramBucketGb": 16
+  },
+  "driver": {
+    "id": "turnip-59e779c26558590b",
+    "type": "turnip",
+    "name": "Turnip v27.0.0-R4-patched",
+    "version": "26.99.99",
+    "build": "59e779c26558590b"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-59e779c26558590b",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "LSFG_2X",
+    "fexPreset": "SAFE",
+    "adrenoTurboMode": false,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "Sekiro: Shadows Die Twice: observed ingame during this test session. Measured native FPS: 23.9. Recorded duration: 237s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-655fec018780"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.8"
+  },
+  "performance": {
+    "nativeAverageFps": 23.88,
+    "testDurationSeconds": 237,
+    "framePacing": "severe-stutter",
+    "nativeOnePercentLowFps": 9.33,
+    "outputAverageFps": 47.68
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA12047/s_876d0256fd974db6a867372779465e61/screenshots/01.webp",
+        "sha256": "8d9f8c0649c8027ffd75301422570eaca80f681c991c35f71739228faa824e99",
+        "caption": "Sekiro: Shadows Die Twice \u2014 capture 1 \u00b7 2026-12-20T22:42:15.724Z"
+      },
+      {
+        "path": "assets/CUSA12047/s_876d0256fd974db6a867372779465e61/screenshots/02.webp",
+        "sha256": "9f6b12c78965fdbceef0016fce0961b3d5b6458e956bf0d4908c7ceedb416888",
+        "caption": "Sekiro: Shadows Die Twice \u2014 capture 2 \u00b7 2026-12-20T22:43:20.352Z"
+      },
+      {
+        "path": "assets/CUSA12047/s_876d0256fd974db6a867372779465e61/screenshots/03.webp",
+        "sha256": "cf3788d3ed2e959243cd35ed6de1ca6c11ac48de908391b75f1ac929d309618e",
+        "caption": "Sekiro: Shadows Die Twice \u2014 capture 3 \u00b7 2026-12-20T22:44:23.188Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA12047/s_876d0256fd974db6a867372779465e61/logs/01-application.log.gz",
+        "sha256": "d9f5613fcbc83ed9577370c58282c6d599fc0b36b9163bd6cbf76099cede2529",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA12047/s_876d0256fd974db6a867372779465e61/logs/02-shadps4.log.gz",
+        "sha256": "34bfe0f242d437aab452212dfa8fbf9b27acac8d24f3cb08d428082d70e8bad1",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
