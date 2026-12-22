@@ -3,7 +3,7 @@
   "reportId": "s_bb716fc44f674087a579a4e70fa10f08",
   "cusaId": "CUSA24899",
   "testedAt": "2026-12-22T00:56:39.142576Z",
-  "status": "boots",
+  "status": "ingame",
   "game": {
     "version": "01.00",
     "region": "Europe"
@@ -56,7 +56,7 @@
   },
   "patches": [],
   "result": {
-    "summary": "Stray: observed boots during this test session. Measured native FPS: 20.2. Recorded duration: 560s.\n\nThere is major texture tearing, but it is playable.",
+    "summary": "Stray: observed ingame during this test session. Measured native FPS: 20.2. Recorded duration: 560s.\n\nThere is major texture tearing, but it is playable.",
     "notes": "",
     "issues": []
   },
