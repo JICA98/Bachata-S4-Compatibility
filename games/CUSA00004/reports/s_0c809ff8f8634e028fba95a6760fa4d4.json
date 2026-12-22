@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_0c809ff8f8634e028fba95a6760fa4d4",
+  "cusaId": "CUSA00004",
+  "testedAt": "2026-12-15T10:57:03.737060Z",
+  "status": "boots",
+  "game": {
+    "version": "01.00",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.8",
+    "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+  },
+  "device": {
+    "manufacturer": "vivo",
+    "model": "I2405",
+    "socId": "sm8735",
+    "socName": "Snapdragon 8s Gen 4",
+    "gpu": "Adreno 825",
+    "androidVersion": "17",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "turnip-aa9a0bef9138a30a",
+    "type": "turnip",
+    "name": "Turnip Gen8 patched V41",
+    "version": "26.99.99",
+    "build": "aa9a0bef9138a30a"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-aa9a0bef9138a30a",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "LSFG_2X",
+    "fexPreset": "DEFAULT",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [
+    {
+      "id": "disable-depth-of-field",
+      "preset": "mobile-performance",
+      "revision": "2026.12.14.8111765906929230805"
+    }
+  ],
+  "result": {
+    "summary": "CUSA00004: session ended at SESSION_STOPPING; exit code -1. A frame was rendered; further progress is unverified.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-09480baa640f"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.8"
+  },
+  "performance": {
+    "nativeAverageFps": 9.55,
+    "testDurationSeconds": 75,
+    "framePacing": "severe-stutter",
+    "nativeOnePercentLowFps": 1.55,
+    "outputAverageFps": 16.33
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA00004/s_0c809ff8f8634e028fba95a6760fa4d4/screenshots/01.webp",
+        "sha256": "cb8e3f90316fe66477f95edde1bb19e8aef29467b1089d9956642b1f68a08523",
+        "caption": "inFAMOUS™ Second Son — capture 1 · 2026-12-15T10:57:03.480Z"
+      },
+      {
+        "path": "assets/CUSA00004/s_0c809ff8f8634e028fba95a6760fa4d4/screenshots/02.webp",
+        "sha256": "00f0396960d708c7df96fb2bd267bba5ddf4f1bc51b357fc3468ddb9f43f19a8",
+        "caption": "inFAMOUS™ Second Son — capture 2 · 2026-12-15T10:58:05.912Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA00004/s_0c809ff8f8634e028fba95a6760fa4d4/logs/01-application.log.gz",
+        "sha256": "afa522006eb50de16bbebfe8b15af11e95e3c665dd3f6d55beaff499bd09c816",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA00004/s_0c809ff8f8634e028fba95a6760fa4d4/logs/02-shadps4.log.gz",
+        "sha256": "f3f76408d3c68131ef86685874ed2b3470e7d8fb76b1f3e5c495e9743f378964",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
