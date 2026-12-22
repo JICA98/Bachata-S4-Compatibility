@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_bb716fc44f674087a579a4e70fa10f08",
+  "cusaId": "CUSA24899",
+  "testedAt": "2026-12-22T00:56:39.142576Z",
+  "status": "ingame",
+  "game": {
+    "version": "01.00",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.8",
+    "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+  },
+  "device": {
+    "manufacturer": "nubia",
+    "model": "NX809J",
+    "socId": "sm8850",
+    "socName": "Snapdragon 8 Elite Gen 5",
+    "gpu": "Adreno 840",
+    "androidVersion": "16",
+    "ramBucketGb": 24
+  },
+  "driver": {
+    "id": "turnip-1b594cbce6b01618",
+    "type": "turnip",
+    "name": "Turnip main 27.0-devel glibc (f2ccbe6)",
+    "version": "26.99.99",
+    "build": "1b594cbce6b01618",
+    "source": "local/mesa-main-27 main-27.0-f2ccbe6"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": true,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "general.big_core_affinity": true,
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-1b594cbce6b01618",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "LSFG_2X",
+    "fexPreset": "PERFORMANCE",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": true,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "Stray: observed ingame during this test session. Measured native FPS: 20.2. Recorded duration: 560s.\n\nThere is major texture tearing, but it is playable.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-66bbda83f53c"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.8"
+  },
+  "performance": {
+    "nativeAverageFps": 20.01,
+    "testDurationSeconds": 619,
+    "framePacing": "severe-stutter",
+    "nativeOnePercentLowFps": 2.47,
+    "outputAverageFps": 39.96
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA24899/s_bb716fc44f674087a579a4e70fa10f08/screenshots/01.webp",
+        "sha256": "ad230cc5e4f518c9a4aec0d6660e20025194b6685d194441ad07e340ae4b797f",
+        "caption": "Stray — capture 1 · 2026-12-22T00:56:36.021Z"
+      },
+      {
+        "path": "assets/CUSA24899/s_bb716fc44f674087a579a4e70fa10f08/screenshots/02.webp",
+        "sha256": "44d02d351d1169a7bd70f8e1bbe58c9de9b9b1c8f35c559b1e77221bcd22f65e",
+        "caption": "Stray — capture 2 · 2026-12-22T00:57:59.073Z"
+      },
+      {
+        "path": "assets/CUSA24899/s_bb716fc44f674087a579a4e70fa10f08/screenshots/03.webp",
+        "sha256": "98869b801458947f89ddebec1259316552c8b39fbeb21ae43d755b405c7ff10c",
+        "caption": "Stray — capture 3 · 2026-12-22T01:03:21.573Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA24899/s_bb716fc44f674087a579a4e70fa10f08/logs/01-application.log.gz",
+        "sha256": "f1091404a61c192cfabcf051df0872ab5c432aaaab65a0e7332a83f952e245ea",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA24899/s_bb716fc44f674087a579a4e70fa10f08/logs/02-shadps4.log.gz",
+        "sha256": "458ed4d8f0c4aa4f7fe20bf870534a10981692e2d026e0a4346755a65004f4c2",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
