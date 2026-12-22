@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T03:19:49Z",
+  "generatedAt": "2026-12-22T03:20:25Z",
   "currentRelease": "v0.2.8",
   "gameCount": 149,
   "games": [
@@ -3008,26 +3008,26 @@
       "cusaId": "CUSA24899",
       "title": "Stray",
       "general": {
-        "score": 0,
-        "status": "nothing",
+        "score": 75,
+        "status": "ingame",
         "confidence": "low",
         "reportCount": 1,
         "testerCount": 1,
         "deviceCount": 1,
-        "releaseTag": "v0.2.4",
-        "hasCurrentReports": false,
+        "releaseTag": "v0.2.8",
+        "hasCurrentReports": true,
         "performance": {
-          "min": null,
-          "max": null,
-          "average": null,
-          "sampleCount": 0
+          "min": 20.01,
+          "max": 20.01,
+          "average": 20.01,
+          "sampleCount": 1
         }
       },
-      "reportCount": 2,
-      "socCount": 1,
-      "thumbnail": null,
-      "latestStatus": "nothing",
-      "latestTestedAt": "2026-10-02T02:30:23.058308Z"
+      "reportCount": 3,
+      "socCount": 2,
+      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA24899/s_bb716fc44f674087a579a4e70fa10f08/screenshots/03.webp",
+      "latestStatus": "ingame",
+      "latestTestedAt": "2026-12-22T00:56:39.142576Z"
     },
     {
       "cusaId": "CUSA25090",
