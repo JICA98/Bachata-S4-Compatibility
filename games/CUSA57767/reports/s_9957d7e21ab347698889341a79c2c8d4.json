@@ -3,7 +3,7 @@
   "reportId": "s_9957d7e21ab347698889341a79c2c8d4",
   "cusaId": "CUSA57767",
   "testedAt": "2026-12-23T02:54:26.408099Z",
-  "status": "playable",
+  "status": "ingame",
   "game": {
     "version": "01.00",
     "region": "North America"
@@ -55,7 +55,7 @@
   },
   "patches": [],
   "result": {
-    "summary": "God of War Sons of Sparta: observed playable during this test session. Measured native FPS: 55.0. Recorded duration: 162s.",
+    "summary": "God of War Sons of Sparta: observed ingame during this test session. Measured native FPS: 55.0. Recorded duration: 162s.",
     "notes": "",
     "issues": []
   },
