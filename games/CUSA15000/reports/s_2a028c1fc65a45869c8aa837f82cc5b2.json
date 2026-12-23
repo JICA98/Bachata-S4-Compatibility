@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_2a028c1fc65a45869c8aa837f82cc5b2",
+  "cusaId": "CUSA15000",
+  "testedAt": "2026-12-23T20:31:14.004725Z",
+  "status": "playable",
+  "game": {
+    "version": "01.00",
+    "region": "Japan"
+  },
+  "release": {
+    "tag": "v0.2.8",
+    "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+  },
+  "device": {
+    "manufacturer": "Xiaomi",
+    "model": "25053RT47C",
+    "socId": "sm8735",
+    "socName": "SM8735",
+    "gpu": "Unknown",
+    "androidVersion": "17",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "turnip-7de273e2f306beaa",
+    "type": "turnip",
+    "name": "Turnip Gen8 V41",
+    "version": "26.99.99",
+    "build": "7de273e2f306beaa"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": true,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": true,
+      "gpu.dump_shaders": true,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "general.big_core_affinity": true,
+      "gpu.copy_gpu_buffers": true,
+      "gpu.dump_shaders": true,
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-7de273e2f306beaa",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "PERFORMANCE",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": true,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "MOBILE SUIT GUNDAM EXTREME VS. MAXIBOOST ON: observed playable during this test session. Measured native FPS: 48.8-60. Recorded duration: 147s.",
+    "notes": "",
+    "issues": [
+      "60-fps"
+    ]
+  },
+  "contributor": {
+    "publicId": "tester-b3b7c7b96916"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.8"
+  },
+  "performance": {
+    "nativeAverageFps": 49.01,
+    "testDurationSeconds": 215,
+    "framePacing": "stuttery",
+    "nativeOnePercentLowFps": 28.26
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA15000/s_2a028c1fc65a45869c8aa837f82cc5b2/screenshots/01.webp",
+        "sha256": "bb46039761d33ab933d1e00a1b7e980fa3c4a451a0b0a1be44a432517e572b5a",
+        "caption": "MOBILE SUIT GUNDAM EXTREME VS. MAXIBOOST ON — capture 1 · 2026-12-23T20:31:13.671Z"
+      },
+      {
+        "path": "assets/CUSA15000/s_2a028c1fc65a45869c8aa837f82cc5b2/screenshots/02.webp",
+        "sha256": "f5b296081e5d5172d107342920f81c536a614e42bd9f3959d2fb7baa1b922aea",
+        "caption": "MOBILE SUIT GUNDAM EXTREME VS. MAXIBOOST ON — capture 2 · 2026-12-23T20:32:15.651Z"
+      },
+      {
+        "path": "assets/CUSA15000/s_2a028c1fc65a45869c8aa837f82cc5b2/screenshots/03.webp",
+        "sha256": "0313676dbf7e2b10d66f04f0b666de773acc9fa9a42ebb4c080b2a83a4e5ace3",
+        "caption": "MOBILE SUIT GUNDAM EXTREME VS. MAXIBOOST ON — capture 3 · 2026-12-23T20:33:21.075Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA15000/s_2a028c1fc65a45869c8aa837f82cc5b2/logs/01-application.log.gz",
+        "sha256": "1fb525abd7be2c14ad051f6c73009db6d03eb96431a9be88d9266bc49ffca36c",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA15000/s_2a028c1fc65a45869c8aa837f82cc5b2/logs/02-shadps4.log.gz",
+        "sha256": "0ccc014125fec8ad1bf276de091a111ffe069e963be68139f007014cd3d6edea",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
