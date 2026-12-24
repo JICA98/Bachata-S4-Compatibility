@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 2,
+  "generatedForRelease": "v0.2.8",
+  "game": {
+    "cusaId": "CUSA15000",
+    "title": "MOBILE SUIT GUNDAM EXTREME VS. MAXIBOOST ON",
+    "region": "Japan",
+    "publisher": "Unknown"
+  },
+  "general": {
+    "score": 75,
+    "status": "ingame",
+    "confidence": "low",
+    "reportCount": 1,
+    "testerCount": 1,
+    "deviceCount": 1,
+    "releaseTag": "v0.2.8",
+    "hasCurrentReports": true,
+    "performance": {
+      "min": 49.01,
+      "max": 49.01,
+      "average": 49.01,
+      "sampleCount": 1
+    }
+  },
+  "socs": {
+    "sm8735": {
+      "score": 75,
+      "status": "ingame",
+      "confidence": "low",
+      "reportCount": 1,
+      "testerCount": 1,
+      "deviceCount": 1,
+      "releaseTag": "v0.2.8",
+      "hasCurrentReports": true,
+      "performance": {
+        "min": 49.01,
+        "max": 49.01,
+        "average": 49.01,
+        "sampleCount": 1
+      },
+      "recommendedSetup": {
+        "label": "known-working",
+        "reportId": "s_2a028c1fc65a45869c8aa837f82cc5b2",
+        "supportingReports": 1,
+        "supportingTesters": 1,
+        "driver": {
+          "id": "turnip-7de273e2f306beaa",
+          "type": "turnip",
+          "name": "Turnip Gen8 V41",
+          "version": "26.99.99",
+          "build": "7de273e2f306beaa"
+        },
+        "config": {
+          "requiredOverrides": {
+            "general.big_core_affinity": true,
+            "gpu.copy_gpu_buffers": true,
+            "gpu.dump_shaders": true,
+            "gpu.readbacks_mode": 0
+          },
+          "driverId": "turnip-7de273e2f306beaa",
+          "guestBackend": "FEX",
+          "frameGenerationMode": "OFF",
+          "fexPreset": "PERFORMANCE",
+          "adrenoTurboMode": true,
+          "bigCoreAffinity": true,
+          "maliGpuOptimizations": false
+        },
+        "patches": []
+      }
+    }
+  },
+  "families": {
+    "adreno8": [
+      "sm8735"
+    ]
+  },
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA15000/s_2a028c1fc65a45869c8aa837f82cc5b2/screenshots/03.webp",
+  "reports": [
+    {
+      "reportId": "s_2a028c1fc65a45869c8aa837f82cc5b2",
+      "schemaVersion": 2,
+      "testedAt": "2026-12-23T20:31:14.004725Z",
+      "status": "ingame",
+      "release": {
+        "tag": "v0.2.8",
+        "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+      },
+      "gameVersion": "01.00",
+      "device": {
+        "manufacturer": "Xiaomi",
+        "model": "25053RT47C",
+        "socId": "sm8735",
+        "socName": "SM8735",
+        "gpu": "Unknown",
+        "androidVersion": "17",
+        "ramBucketGb": 12
+      },
+      "driver": {
+        "id": "turnip-7de273e2f306beaa",
+        "type": "turnip",
+        "name": "Turnip Gen8 V41",
+        "version": "26.99.99",
+        "build": "7de273e2f306beaa"
+      },
+      "config": {
+        "requiredOverrides": {
+          "general.big_core_affinity": true,
+          "gpu.copy_gpu_buffers": true,
+          "gpu.dump_shaders": true,
+          "gpu.readbacks_mode": 0
+        },
+        "driverId": "turnip-7de273e2f306beaa",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "OFF",
+        "fexPreset": "PERFORMANCE",
+        "adrenoTurboMode": true,
+        "bigCoreAffinity": true,
+        "maliGpuOptimizations": false
+      },
+      "patches": [],
+      "performance": {
+        "nativeAverageFps": 49.01,
+        "nativeOnePercentLowFps": 28.26,
+        "outputAverageFps": null,
+        "testDurationSeconds": 215,
+        "framePacing": "stuttery"
+      },
+      "result": {
+        "summary": "MOBILE SUIT GUNDAM EXTREME VS. MAXIBOOST ON: observed ingame during this test session. Measured native FPS: 48.8-60. Recorded duration: 147s.",
+        "notes": "",
+        "issues": [
+          "60-fps"
+        ]
+      },
+      "contributor": {
+        "publicId": "tester-b3b7c7b96916",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.8"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA15000/s_2a028c1fc65a45869c8aa837f82cc5b2/screenshots/01.webp",
+          "caption": "MOBILE SUIT GUNDAM EXTREME VS. MAXIBOOST ON — capture 1 · 2026-12-23T20:31:13.671Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA15000/s_2a028c1fc65a45869c8aa837f82cc5b2/screenshots/02.webp",
+          "caption": "MOBILE SUIT GUNDAM EXTREME VS. MAXIBOOST ON — capture 2 · 2026-12-23T20:32:15.651Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA15000/s_2a028c1fc65a45869c8aa837f82cc5b2/screenshots/03.webp",
+          "caption": "MOBILE SUIT GUNDAM EXTREME VS. MAXIBOOST ON — capture 3 · 2026-12-23T20:33:21.075Z"
+        }
+      ]
+    }
+  ]
+}

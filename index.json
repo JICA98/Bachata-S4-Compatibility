@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T03:19:15Z",
+  "generatedAt": "2026-12-24T03:19:09Z",
   "currentRelease": "v0.2.8",
-  "gameCount": 149,
+  "gameCount": 150,
   "games": [
     {
       "cusaId": "CUSA00003",
@@ -2628,6 +2628,31 @@
       "thumbnail": "https://bachatas4.games/evidence/assets/CUSA14209/s_c3b10500941d4609b1c4b564b05811e1/screenshots/03.webp",
       "latestStatus": "ingame",
       "latestTestedAt": "2026-10-20T00:24:24.268894Z"
+    },
+    {
+      "cusaId": "CUSA15000",
+      "title": "MOBILE SUIT GUNDAM EXTREME VS. MAXIBOOST ON",
+      "general": {
+        "score": 75,
+        "status": "ingame",
+        "confidence": "low",
+        "reportCount": 1,
+        "testerCount": 1,
+        "deviceCount": 1,
+        "releaseTag": "v0.2.8",
+        "hasCurrentReports": true,
+        "performance": {
+          "min": 49.01,
+          "max": 49.01,
+          "average": 49.01,
+          "sampleCount": 1
+        }
+      },
+      "reportCount": 1,
+      "socCount": 1,
+      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA15000/s_2a028c1fc65a45869c8aa837f82cc5b2/screenshots/03.webp",
+      "latestStatus": "ingame",
+      "latestTestedAt": "2026-12-23T20:31:14.004725Z"
     },
     {
       "cusaId": "CUSA15001",
