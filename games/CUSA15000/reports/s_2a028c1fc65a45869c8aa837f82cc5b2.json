@@ -3,7 +3,7 @@
   "reportId": "s_2a028c1fc65a45869c8aa837f82cc5b2",
   "cusaId": "CUSA15000",
   "testedAt": "2026-12-23T20:31:14.004725Z",
-  "status": "playable",
+  "status": "ingame",
   "game": {
     "version": "01.00",
     "region": "Japan"
@@ -57,7 +57,7 @@
   },
   "patches": [],
   "result": {
-    "summary": "MOBILE SUIT GUNDAM EXTREME VS. MAXIBOOST ON: observed playable during this test session. Measured native FPS: 48.8-60. Recorded duration: 147s.",
+    "summary": "MOBILE SUIT GUNDAM EXTREME VS. MAXIBOOST ON: observed ingame during this test session. Measured native FPS: 48.8-60. Recorded duration: 147s.",
     "notes": "",
     "issues": [
       "60-fps"
