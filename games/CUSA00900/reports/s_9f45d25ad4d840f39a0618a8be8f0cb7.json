@@ -3,7 +3,7 @@
   "reportId": "s_9f45d25ad4d840f39a0618a8be8f0cb7",
   "cusaId": "CUSA00900",
   "testedAt": "2026-12-25T13:57:04.332170Z",
-  "status": "boots",
+  "status": "ingame",
   "game": {
     "version": "01.09",
     "region": "North America"
@@ -134,7 +134,7 @@
     }
   ],
   "result": {
-    "summary": "Bloodborne: observed boots during this test session. Measured native FPS: 42.6. Recorded duration: 537s.",
+    "summary": "Bloodborne: observed ingame during this test session. Measured native FPS: 42.6. Recorded duration: 537s.",
     "notes": "",
     "issues": []
   },
