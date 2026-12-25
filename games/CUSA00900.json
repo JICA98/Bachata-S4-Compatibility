@@ -284,8 +284,161 @@
       "sm8850"
     ]
   },
-  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA00900/s_069495dac2da48d8820b22bb4f3e46e8/screenshots/03.webp",
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA00900/s_9f45d25ad4d840f39a0618a8be8f0cb7/screenshots/03.webp",
   "reports": [
+    {
+      "reportId": "s_9f45d25ad4d840f39a0618a8be8f0cb7",
+      "schemaVersion": 2,
+      "testedAt": "2026-12-25T13:57:04.332170Z",
+      "status": "ingame",
+      "release": {
+        "tag": "v0.2.5",
+        "commit": "433c7f30a66c205dff5c3261431e550957f5d447"
+      },
+      "gameVersion": "01.09",
+      "device": {
+        "manufacturer": "nubia",
+        "model": "NX809J",
+        "socId": "sm8850",
+        "socName": "Snapdragon 8 Elite Gen 5",
+        "gpu": "Adreno 840",
+        "androidVersion": "16",
+        "ramBucketGb": 16
+      },
+      "driver": {
+        "id": "turnip-77f4435ceb1944c3",
+        "type": "turnip",
+        "name": "Turnip gen8 v5",
+        "version": "26.2.99",
+        "build": "77f4435ceb1944c3"
+      },
+      "config": {
+        "requiredOverrides": {
+          "general.big_core_affinity": true,
+          "gpu.copy_gpu_buffers": true,
+          "gpu.readbacks_mode": 0
+        },
+        "driverId": "turnip-77f4435ceb1944c3",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "OFF",
+        "fexPreset": "PERFORMANCE",
+        "adrenoTurboMode": true,
+        "bigCoreAffinity": true,
+        "maliGpuOptimizations": false
+      },
+      "patches": [
+        {
+          "id": "better-aa",
+          "revision": "2026.10.14.11637158210346386359"
+        },
+        {
+          "id": "bloodborne-disable-http",
+          "revision": "2026.10.14.11637158210346386359"
+        },
+        {
+          "id": "bloodborne-no-aa",
+          "revision": "2026.10.14.11637158210346386359"
+        },
+        {
+          "id": "bloodborne-no-dof",
+          "revision": "2026.10.14.11637158210346386359"
+        },
+        {
+          "id": "bloodborne-no-dynamic-shadows",
+          "revision": "2026.10.14.11637158210346386359"
+        },
+        {
+          "id": "bloodborne-no-ssao",
+          "revision": "2026.10.14.11637158210346386359"
+        },
+        {
+          "id": "bloodborne-performance",
+          "revision": "2026.10.14.11637158210346386359"
+        },
+        {
+          "id": "bloodborne-resolution-1280x720",
+          "revision": "2026.10.14.11637158210346386359"
+        },
+        {
+          "id": "enable-taa",
+          "revision": "2026.10.14.11637158210346386359"
+        },
+        {
+          "id": "fmod-crash-fix",
+          "revision": "2026.10.14.11637158210346386359"
+        },
+        {
+          "id": "intel-12th-gen-sfx-workaround",
+          "revision": "2026.10.14.11637158210346386359"
+        },
+        {
+          "id": "intel-black-tonemap-fix",
+          "revision": "2026.10.14.11637158210346386359"
+        },
+        {
+          "id": "lower-specific-renders-perf-increase",
+          "revision": "2026.10.14.11637158210346386359"
+        },
+        {
+          "id": "model-lod-2-highest",
+          "revision": "2026.10.14.11637158210346386359"
+        },
+        {
+          "id": "optimal-1080p",
+          "revision": "2026.10.14.11637158210346386359"
+        },
+        {
+          "id": "player-no-dead-read-note",
+          "revision": "2026.10.14.11637158210346386359"
+        },
+        {
+          "id": "rgba8f-color-space-perf-increase",
+          "revision": "2026.10.14.11637158210346386359"
+        },
+        {
+          "id": "skip-intro-warning-message",
+          "revision": "2026.10.14.11637158210346386359"
+        },
+        {
+          "id": "uncap-fps",
+          "revision": "2026.10.14.11637158210346386359"
+        }
+      ],
+      "performance": {
+        "nativeAverageFps": 42.58,
+        "nativeOnePercentLowFps": 30.55,
+        "outputAverageFps": null,
+        "testDurationSeconds": 537,
+        "framePacing": "minor-stutter"
+      },
+      "result": {
+        "summary": "Bloodborne: observed ingame during this test session. Measured native FPS: 42.6. Recorded duration: 537s.",
+        "notes": "",
+        "issues": []
+      },
+      "contributor": {
+        "publicId": "tester-47ec8f290e8f",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.5"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA00900/s_9f45d25ad4d840f39a0618a8be8f0cb7/screenshots/01.webp",
+          "caption": "Bloodborne — capture 1 · 2026-12-25T13:57:04.059Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA00900/s_9f45d25ad4d840f39a0618a8be8f0cb7/screenshots/02.webp",
+          "caption": "Bloodborne — capture 2 · 2026-12-25T13:59:05.499Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA00900/s_9f45d25ad4d840f39a0618a8be8f0cb7/screenshots/03.webp",
+          "caption": "Bloodborne — capture 3 · 2026-12-25T14:00:25.127Z"
+        }
+      ]
+    },
     {
       "reportId": "s_069495dac2da48d8820b22bb4f3e46e8",
       "schemaVersion": 2,
