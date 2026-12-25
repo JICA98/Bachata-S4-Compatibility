@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_b3c5d2b5f34441a4ba38eb37b0aa300d",
+  "cusaId": "CUSA01623",
+  "testedAt": "2026-12-10T14:34:47.419080Z",
+  "status": "nothing",
+  "game": {
+    "version": "01.00",
+    "region": "North America"
+  },
+  "release": {
+    "tag": "v0.2.7",
+    "commit": "d61255db14c114885c2922880938081859c66415"
+  },
+  "device": {
+    "manufacturer": "Xiaomi",
+    "model": "24115RA8EG",
+    "socId": "sm7635",
+    "socName": "Snapdragon 7s Gen 3",
+    "gpu": "Adreno 710",
+    "androidVersion": "16",
+    "ramBucketGb": 8
+  },
+  "driver": {
+    "id": "turnip-77f4435ceb1944c3",
+    "type": "turnip",
+    "name": "Turnip gen8 v5",
+    "version": "26.2.99",
+    "build": "77f4435ceb1944c3",
+    "source": "JICA98/bachata-s4-drivers gen8-v5"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-77f4435ceb1944c3",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "CUSTOM",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": true,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "CUSA01623: session ended at SESSION_STOPPING; exit code 0. A frame was rendered; further progress is unverified.",
+    "notes": "phone xaiomi 14 note pro plus",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-8c5682bc31d6"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.7"
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA01623/s_b3c5d2b5f34441a4ba38eb37b0aa300d/screenshots/01.webp",
+        "sha256": "21a3e6d291ff7ad868b2a5da4042287b7e6327e43388065a386e2847d976e528",
+        "caption": "God of War III Remastered — capture 1 · 2026-12-10T14:34:47.074Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA01623/s_b3c5d2b5f34441a4ba38eb37b0aa300d/logs/01-application.log.gz",
+        "sha256": "c930d6b3340530f5f62d383138bb985bf2e88fd8d858c60a6696fc2aeae4e3e0",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA01623/s_b3c5d2b5f34441a4ba38eb37b0aa300d/logs/02-shadps4.log.gz",
+        "sha256": "5d9f1218dddfeb57e5cb7c954783c8b4a1aff364da11f1432550fc6fb1c96d3f",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
