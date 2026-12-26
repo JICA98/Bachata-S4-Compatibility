@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_2e35887207764cb38e42d72c4d13eb4e",
+  "cusaId": "CUSA12636",
+  "testedAt": "2026-12-26T14:25:27.597460Z",
+  "status": "ingame",
+  "game": {
+    "version": "01.00",
+    "region": "North America"
+  },
+  "release": {
+    "tag": "v0.2.8",
+    "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+  },
+  "device": {
+    "manufacturer": "OnePlus",
+    "model": "OPD2514",
+    "socId": "sm8850p",
+    "socName": "SM8850P",
+    "gpu": "Unknown",
+    "androidVersion": "17",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "turnip-ee5dda7a5c67966f",
+    "type": "turnip",
+    "name": "Turnip mojo-26.1 v2",
+    "version": "26.1.0",
+    "build": "ee5dda7a5c67966f",
+    "source": "JICA98/bachata-s4-drivers mojo-26.1-v2"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": false,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-ee5dda7a5c67966f",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "PERFORMANCE",
+    "adrenoTurboMode": false,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "Persona 3: Dancing in Moonlight: observed ingame during this test session. Measured native FPS: 59.3. Recorded duration: 672s.",
+    "notes": "not too bad, stable 45-60 fps on snapdragon 8 elite gen5\nidk if it's coz of Bluetooth but I can notice a small input delay from my DualSense controller sometimes\nfully playable tho if u get used to it",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-922f7135d382"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.8"
+  },
+  "performance": {
+    "nativeAverageFps": 59.32,
+    "testDurationSeconds": 672,
+    "framePacing": "smooth",
+    "nativeOnePercentLowFps": 52.91
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA12636/s_2e35887207764cb38e42d72c4d13eb4e/screenshots/01.webp",
+        "sha256": "6f3c567f715b056cde00f1475a3064e0b5cf540deb3ddcdeb84c418a5d4416a4",
+        "caption": "Persona 3: Dancing in Moonlight — capture 1 · 2026-12-26T14:25:27.454Z"
+      },
+      {
+        "path": "assets/CUSA12636/s_2e35887207764cb38e42d72c4d13eb4e/screenshots/02.webp",
+        "sha256": "cff958e94b286981d9e1828fe3a180eadafe88d38dc8e13d04e8ec42c2a44104",
+        "caption": "Persona 3: Dancing in Moonlight — capture 2 · 2026-12-26T14:27:09.986Z"
+      },
+      {
+        "path": "assets/CUSA12636/s_2e35887207764cb38e42d72c4d13eb4e/screenshots/03.webp",
+        "sha256": "8b6cdfb2fabd6aa835852ac202d18cf12e8ca545a5c22a5bd25832a33e8c813f",
+        "caption": "Persona 3: Dancing in Moonlight — capture 3 · 2026-12-26T14:30:32.594Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA12636/s_2e35887207764cb38e42d72c4d13eb4e/logs/01-application.log.gz",
+        "sha256": "7676b75e0415357fbc338f9d9fbd7b19ee93ba6f35e07af5b6c0c8959eec21cc",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA12636/s_2e35887207764cb38e42d72c4d13eb4e/logs/02-shadps4.log.gz",
+        "sha256": "f5dfca2d3e1ddac1e0a67da1a44e7f67e6bd6d1271fc50e6b4b410300017f68d",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
