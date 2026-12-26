@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T15:18:53Z",
+  "generatedAt": "2026-12-26T15:17:47Z",
   "currentRelease": "v0.2.8",
-  "gameCount": 150,
+  "gameCount": 151,
   "games": [
     {
       "cusaId": "CUSA00003",
@@ -2428,6 +2428,31 @@
       "thumbnail": "https://bachatas4.games/evidence/assets/CUSA12398/s_f420e70792884a568a458f060af4c0ff/screenshots/03.webp",
       "latestStatus": "menus",
       "latestTestedAt": "2026-10-13T03:53:04.188268Z"
+    },
+    {
+      "cusaId": "CUSA12636",
+      "title": "Persona 3: Dancing in Moonlight",
+      "general": {
+        "score": 75,
+        "status": "ingame",
+        "confidence": "low",
+        "reportCount": 1,
+        "testerCount": 1,
+        "deviceCount": 1,
+        "releaseTag": "v0.2.8",
+        "hasCurrentReports": true,
+        "performance": {
+          "min": 59.32,
+          "max": 59.32,
+          "average": 59.32,
+          "sampleCount": 1
+        }
+      },
+      "reportCount": 1,
+      "socCount": 1,
+      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA12636/s_2e35887207764cb38e42d72c4d13eb4e/screenshots/03.webp",
+      "latestStatus": "ingame",
+      "latestTestedAt": "2026-12-26T14:25:27.597460Z"
     },
     {
       "cusaId": "CUSA12779",
