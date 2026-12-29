@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_15a156320b7247e6ad1c1a22013c5213",
+  "cusaId": "CUSA00722",
+  "testedAt": "2026-12-29T16:24:03.739855Z",
+  "status": "ingame",
+  "game": {
+    "version": "01.00",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.8",
+    "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+  },
+  "device": {
+    "manufacturer": "samsung",
+    "model": "SM-S931B",
+    "socId": "sm8750",
+    "socName": "SM8750",
+    "gpu": "Unknown",
+    "androidVersion": "17",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "turnip-1b594cbce6b01618",
+    "type": "turnip",
+    "name": "Turnip main 27.0-devel glibc (f2ccbe6)",
+    "version": "26.99.99",
+    "build": "1b594cbce6b01618",
+    "source": "local/mesa-main-27 main-27.0-f2ccbe6"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": true,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": true,
+      "gpu.dump_shaders": true,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": true
+    },
+    "requiredOverrides": {
+      "general.big_core_affinity": true,
+      "gpu.copy_gpu_buffers": true,
+      "gpu.dump_shaders": true,
+      "gpu.readbacks_mode": 0,
+      "vulkan.vkcrash_diagnostic_enabled": true
+    },
+    "driverId": "turnip-1b594cbce6b01618",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "SAFE",
+    "adrenoTurboMode": false,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "CUSA00722: session ended at SESSION_STOPPING; exit code 0. A frame was rendered; further progress is unverified. PT BR : O jogo está funcionando, porém o desempenho ainda não está agradável além disso o celular apresenta um alto nível de aquecimento. (Samsung s25)",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-d7b8637843f0"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.8"
+  },
+  "performance": {
+    "nativeAverageFps": 26.06,
+    "testDurationSeconds": 176,
+    "framePacing": "severe-stutter",
+    "nativeOnePercentLowFps": 4.07
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA00722/s_15a156320b7247e6ad1c1a22013c5213/screenshots/01.webp",
+        "sha256": "4ecc2f61dd4fde2e046c605e5784c2f2b33688b6eebe83e382f0fc157e57befe",
+        "caption": "FIFA 15 — capture 1 · 2026-12-29T16:24:03.294Z"
+      },
+      {
+        "path": "assets/CUSA00722/s_15a156320b7247e6ad1c1a22013c5213/screenshots/02.webp",
+        "sha256": "f48e144c8c0d9a3639516a9d03b095d65fc741066800cf6f923f4beb4f38b3c3",
+        "caption": "FIFA 15 — capture 2 · 2026-12-29T16:25:10.086Z"
+      },
+      {
+        "path": "assets/CUSA00722/s_15a156320b7247e6ad1c1a22013c5213/screenshots/03.webp",
+        "sha256": "37b61262a0b7df0cfea9bb68e0b4debfdcfd9452418a2cc708c9dc7a31987f0c",
+        "caption": "FIFA 15 — capture 3 · 2026-12-29T16:26:32.642Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA00722/s_15a156320b7247e6ad1c1a22013c5213/logs/01-application.log.gz",
+        "sha256": "73578584630b4e6ff15742b0f6aeb75d207096c7fccb494f8f688a8c30238125",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA00722/s_15a156320b7247e6ad1c1a22013c5213/logs/02-shadps4.log.gz",
+        "sha256": "4756876dd3a21adc41404cc5b8369b985c803086a96ca05e8eea16deb1bcd3ec",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
