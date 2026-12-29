@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_b3a76058819943efbf36ed0d67050be5",
+  "cusaId": "CUSA00722",
+  "testedAt": "2026-12-29T16:17:14.404895Z",
+  "status": "ingame",
+  "game": {
+    "version": "01.00",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.8",
+    "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+  },
+  "device": {
+    "manufacturer": "samsung",
+    "model": "SM-S931B",
+    "socId": "sm8750",
+    "socName": "SM8750",
+    "gpu": "Unknown",
+    "androidVersion": "17",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "turnip-1b594cbce6b01618",
+    "type": "turnip",
+    "name": "Turnip main 27.0-devel glibc (f2ccbe6)",
+    "version": "26.99.99",
+    "build": "1b594cbce6b01618",
+    "source": "local/mesa-main-27 main-27.0-f2ccbe6"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": true,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": true,
+      "gpu.dump_shaders": true,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": true
+    },
+    "requiredOverrides": {
+      "general.big_core_affinity": true,
+      "gpu.copy_gpu_buffers": true,
+      "gpu.dump_shaders": true,
+      "gpu.readbacks_mode": 0,
+      "vulkan.vkcrash_diagnostic_enabled": true
+    },
+    "driverId": "turnip-1b594cbce6b01618",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "SAFE",
+    "adrenoTurboMode": false,
+    "bigCoreAffinity": false,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "FIFA 15: observed ingame during this test session. Measured native FPS: 27.7. Recorded duration: 298s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-d7b8637843f0"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.8"
+  },
+  "performance": {
+    "nativeAverageFps": 27.71,
+    "testDurationSeconds": 298,
+    "framePacing": "severe-stutter",
+    "nativeOnePercentLowFps": 9.31
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA00722/s_b3a76058819943efbf36ed0d67050be5/screenshots/01.webp",
+        "sha256": "e4e17285d35916883d1e89bfef8ff0a224baef5cf3e4e72cee8ad1781f6a6f6f",
+        "caption": "FIFA 15 — capture 1 · 2026-12-29T16:17:14.126Z"
+      },
+      {
+        "path": "assets/CUSA00722/s_b3a76058819943efbf36ed0d67050be5/screenshots/02.webp",
+        "sha256": "3fe5d4e6a42cdcabdeb72530fe41fb3e91e267f336e841bf716664e1d7c1774a",
+        "caption": "FIFA 15 — capture 2 · 2026-12-29T16:18:36.018Z"
+      },
+      {
+        "path": "assets/CUSA00722/s_b3a76058819943efbf36ed0d67050be5/screenshots/03.webp",
+        "sha256": "25a174d19fde6d3da17213981c1f78a888f3b2c59e92eafda9bc6ee13acc9129",
+        "caption": "FIFA 15 — capture 3 · 2026-12-29T16:20:08.366Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA00722/s_b3a76058819943efbf36ed0d67050be5/logs/01-application.log.gz",
+        "sha256": "2fc46e688994c4c21bbf15e13d1f9fc2006210d657fe1362f854016fbdd9d743",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA00722/s_b3a76058819943efbf36ed0d67050be5/logs/02-shadps4.log.gz",
+        "sha256": "cdd76e1a22c43095510faf174427d5f9bbc59c0eb73e6fe9451f79b76853bbb0",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
