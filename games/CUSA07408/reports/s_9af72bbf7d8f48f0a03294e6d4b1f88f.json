@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_9af72bbf7d8f48f0a03294e6d4b1f88f",
+  "cusaId": "CUSA07408",
+  "testedAt": "2026-12-30T16:10:30.390509Z",
+  "status": "nothing",
+  "game": {
+    "version": "01.00",
+    "region": "North America"
+  },
+  "release": {
+    "tag": "v0.2.8",
+    "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+  },
+  "device": {
+    "manufacturer": "motorola",
+    "model": "motorola edge 70",
+    "socId": "sm7750",
+    "socName": "Snapdragon 7 Gen 4",
+    "gpu": "Adreno 722",
+    "androidVersion": "17",
+    "ramBucketGb": 8
+  },
+  "driver": {
+    "id": "turnip-1b594cbce6b01618",
+    "type": "turnip",
+    "name": "Turnip main 27.0-devel glibc (f2ccbe6)",
+    "version": "26.99.99",
+    "build": "1b594cbce6b01618",
+    "source": "local/mesa-main-27 main-27.0-f2ccbe6"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": true,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": true
+    },
+    "requiredOverrides": {
+      "general.big_core_affinity": true,
+      "gpu.readbacks_mode": 0,
+      "vulkan.vkcrash_diagnostic_enabled": true
+    },
+    "driverId": "turnip-1b594cbce6b01618",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "PERFORMANCE",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": true,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "CUSA07408: session ended at SESSION_STOPPING; exit code 134. No game frame was reached.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-c715f119a997"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.8"
+  },
+  "evidence": {
+    "screenshots": [],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA07408/s_9af72bbf7d8f48f0a03294e6d4b1f88f/logs/01-application.log.gz",
+        "sha256": "fb6aa63f5a2a40ab64282f8e87aa849db7e9949accda326500612867c705328f",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA07408/s_9af72bbf7d8f48f0a03294e6d4b1f88f/logs/02-shadps4.log.gz",
+        "sha256": "7489882228e91a63475583debc53e8e2a98b13dafade3475b9d5cd83ec5a0f36",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
