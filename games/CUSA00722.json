@@ -17,9 +17,9 @@
     "releaseTag": "v0.2.8",
     "hasCurrentReports": true,
     "performance": {
-      "min": 27.71,
-      "max": 27.71,
-      "average": 27.71,
+      "min": 26.06,
+      "max": 26.06,
+      "average": 26.06,
       "sampleCount": 1
     }
   },
@@ -34,14 +34,14 @@
       "releaseTag": "v0.2.8",
       "hasCurrentReports": true,
       "performance": {
-        "min": 27.71,
-        "max": 27.71,
-        "average": 27.71,
+        "min": 26.06,
+        "max": 26.06,
+        "average": 26.06,
         "sampleCount": 1
       },
       "recommendedSetup": {
         "label": "known-working",
-        "reportId": "s_b3a76058819943efbf36ed0d67050be5",
+        "reportId": "s_15a156320b7247e6ad1c1a22013c5213",
         "supportingReports": 1,
         "supportingTesters": 1,
         "driver": {
@@ -76,8 +76,86 @@
       "sm8750"
     ]
   },
-  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA00722/s_b3a76058819943efbf36ed0d67050be5/screenshots/03.webp",
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA00722/s_15a156320b7247e6ad1c1a22013c5213/screenshots/03.webp",
   "reports": [
+    {
+      "reportId": "s_15a156320b7247e6ad1c1a22013c5213",
+      "schemaVersion": 2,
+      "testedAt": "2026-12-29T16:24:03.739855Z",
+      "status": "ingame",
+      "release": {
+        "tag": "v0.2.8",
+        "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+      },
+      "gameVersion": "01.00",
+      "device": {
+        "manufacturer": "samsung",
+        "model": "SM-S931B",
+        "socId": "sm8750",
+        "socName": "SM8750",
+        "gpu": "Unknown",
+        "androidVersion": "17",
+        "ramBucketGb": 12
+      },
+      "driver": {
+        "id": "turnip-1b594cbce6b01618",
+        "type": "turnip",
+        "name": "Turnip main 27.0-devel glibc (f2ccbe6)",
+        "version": "26.99.99",
+        "build": "1b594cbce6b01618"
+      },
+      "config": {
+        "requiredOverrides": {
+          "general.big_core_affinity": true,
+          "gpu.copy_gpu_buffers": true,
+          "gpu.dump_shaders": true,
+          "gpu.readbacks_mode": 0,
+          "vulkan.vkcrash_diagnostic_enabled": true
+        },
+        "driverId": "turnip-1b594cbce6b01618",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "OFF",
+        "fexPreset": "SAFE",
+        "adrenoTurboMode": false,
+        "bigCoreAffinity": false,
+        "maliGpuOptimizations": false
+      },
+      "patches": [],
+      "performance": {
+        "nativeAverageFps": 26.06,
+        "nativeOnePercentLowFps": 4.07,
+        "outputAverageFps": null,
+        "testDurationSeconds": 176,
+        "framePacing": "severe-stutter"
+      },
+      "result": {
+        "summary": "CUSA00722: session ended at SESSION_STOPPING; exit code 0. A frame was rendered; further progress is unverified. PT BR : O jogo está funcionando, porém o desempenho ainda não está agradável além disso o celular apresenta um alto nível de aquecimento. (Samsung s25)",
+        "notes": "",
+        "issues": []
+      },
+      "contributor": {
+        "publicId": "tester-d7b8637843f0",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.8"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA00722/s_15a156320b7247e6ad1c1a22013c5213/screenshots/01.webp",
+          "caption": "FIFA 15 — capture 1 · 2026-12-29T16:24:03.294Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA00722/s_15a156320b7247e6ad1c1a22013c5213/screenshots/02.webp",
+          "caption": "FIFA 15 — capture 2 · 2026-12-29T16:25:10.086Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA00722/s_15a156320b7247e6ad1c1a22013c5213/screenshots/03.webp",
+          "caption": "FIFA 15 — capture 3 · 2026-12-29T16:26:32.642Z"
+        }
+      ]
+    },
     {
       "reportId": "s_b3a76058819943efbf36ed0d67050be5",
       "schemaVersion": 2,
