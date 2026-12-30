@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_3ebc6c97705a4252b878825750824142",
+  "cusaId": "CUSA03196",
+  "testedAt": "2026-12-30T04:30:45.685343Z",
+  "status": "boots",
+  "game": {
+    "version": "01.00",
+    "region": "Japan"
+  },
+  "release": {
+    "tag": "v0.2.8",
+    "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+  },
+  "device": {
+    "manufacturer": "Xiaomi",
+    "model": "26077PC53G",
+    "socId": "sm8850",
+    "socName": "SM8850",
+    "gpu": "Unknown",
+    "androidVersion": "16",
+    "ramBucketGb": 16
+  },
+  "driver": {
+    "id": "turnip-ee5dda7a5c67966f",
+    "type": "turnip",
+    "name": "Turnip mojo-26.1 v2",
+    "version": "26.1.0",
+    "build": "ee5dda7a5c67966f",
+    "source": "JICA98/bachata-s4-drivers mojo-26.1-v2"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": true,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": true,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "general.big_core_affinity": true,
+      "gpu.readbacks_mode": 0,
+      "gpu.present_rb_swap": true
+    },
+    "driverId": "turnip-ee5dda7a5c67966f",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "DEFAULT",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": true,
+    "maliGpuOptimizations": true
+  },
+  "patches": [],
+  "result": {
+    "summary": "CUSA03196: session ended at SESSION_STOPPING; exit code 133. A frame was rendered; further progress is unverified.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-e693a941761b"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.8"
+  },
+  "performance": {
+    "nativeAverageFps": 16.26,
+    "testDurationSeconds": 364,
+    "framePacing": "severe-stutter",
+    "nativeOnePercentLowFps": 2.94
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA03196/s_3ebc6c97705a4252b878825750824142/screenshots/01.webp",
+        "sha256": "9cb54fba833d0d628bcc55d582c4a4563008b8f25a7e9cb355be45b2355f9792",
+        "caption": "クローズ BURNING EDGE — capture 1 · 2026-12-30T04:30:43.768Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA03196/s_3ebc6c97705a4252b878825750824142/logs/01-application.log.gz",
+        "sha256": "1cc0434087f2118fac28d4012fd2d1f5a0a5309bb3a92eb0ab5b4158330a1524",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA03196/s_3ebc6c97705a4252b878825750824142/logs/02-shadps4.log.gz",
+        "sha256": "19232d97639db19c1a91c1e980668d308173af23078c6ae0f038885f530f7f9d",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
