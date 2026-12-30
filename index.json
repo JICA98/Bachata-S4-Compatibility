@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-27T09:17:49Z",
+  "generatedAt": "2026-12-30T03:17:52Z",
   "currentRelease": "v0.2.8",
-  "gameCount": 151,
+  "gameCount": 152,
   "games": [
     {
       "cusaId": "CUSA00003",
@@ -428,6 +428,31 @@
       "thumbnail": "https://bachatas4.games/evidence/assets/CUSA00556/s_1e4b349ce3e64b30bb6c388c1508c534/screenshots/03.webp",
       "latestStatus": "ingame",
       "latestTestedAt": "2026-10-13T21:12:55.836936Z"
+    },
+    {
+      "cusaId": "CUSA00722",
+      "title": "FIFA 15",
+      "general": {
+        "score": 75,
+        "status": "ingame",
+        "confidence": "low",
+        "reportCount": 1,
+        "testerCount": 1,
+        "deviceCount": 1,
+        "releaseTag": "v0.2.8",
+        "hasCurrentReports": true,
+        "performance": {
+          "min": 27.71,
+          "max": 27.71,
+          "average": 27.71,
+          "sampleCount": 1
+        }
+      },
+      "reportCount": 1,
+      "socCount": 1,
+      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA00722/s_b3a76058819943efbf36ed0d67050be5/screenshots/03.webp",
+      "latestStatus": "ingame",
+      "latestTestedAt": "2026-12-29T16:17:14.404895Z"
     },
     {
       "cusaId": "CUSA00785",

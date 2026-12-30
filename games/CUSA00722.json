@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 2,
+  "generatedForRelease": "v0.2.8",
+  "game": {
+    "cusaId": "CUSA00722",
+    "title": "FIFA 15",
+    "region": "Europe",
+    "publisher": "Unknown"
+  },
+  "general": {
+    "score": 75,
+    "status": "ingame",
+    "confidence": "low",
+    "reportCount": 1,
+    "testerCount": 1,
+    "deviceCount": 1,
+    "releaseTag": "v0.2.8",
+    "hasCurrentReports": true,
+    "performance": {
+      "min": 27.71,
+      "max": 27.71,
+      "average": 27.71,
+      "sampleCount": 1
+    }
+  },
+  "socs": {
+    "sm8750": {
+      "score": 75,
+      "status": "ingame",
+      "confidence": "low",
+      "reportCount": 1,
+      "testerCount": 1,
+      "deviceCount": 1,
+      "releaseTag": "v0.2.8",
+      "hasCurrentReports": true,
+      "performance": {
+        "min": 27.71,
+        "max": 27.71,
+        "average": 27.71,
+        "sampleCount": 1
+      },
+      "recommendedSetup": {
+        "label": "known-working",
+        "reportId": "s_b3a76058819943efbf36ed0d67050be5",
+        "supportingReports": 1,
+        "supportingTesters": 1,
+        "driver": {
+          "id": "turnip-1b594cbce6b01618",
+          "type": "turnip",
+          "name": "Turnip main 27.0-devel glibc (f2ccbe6)",
+          "version": "26.99.99",
+          "build": "1b594cbce6b01618"
+        },
+        "config": {
+          "requiredOverrides": {
+            "general.big_core_affinity": true,
+            "gpu.copy_gpu_buffers": true,
+            "gpu.dump_shaders": true,
+            "gpu.readbacks_mode": 0,
+            "vulkan.vkcrash_diagnostic_enabled": true
+          },
+          "driverId": "turnip-1b594cbce6b01618",
+          "guestBackend": "FEX",
+          "frameGenerationMode": "OFF",
+          "fexPreset": "SAFE",
+          "adrenoTurboMode": false,
+          "bigCoreAffinity": false,
+          "maliGpuOptimizations": false
+        },
+        "patches": []
+      }
+    }
+  },
+  "families": {
+    "adreno8": [
+      "sm8750"
+    ]
+  },
+  "thumbnail": "https://bachatas4.games/evidence/assets/CUSA00722/s_b3a76058819943efbf36ed0d67050be5/screenshots/03.webp",
+  "reports": [
+    {
+      "reportId": "s_b3a76058819943efbf36ed0d67050be5",
+      "schemaVersion": 2,
+      "testedAt": "2026-12-29T16:17:14.404895Z",
+      "status": "ingame",
+      "release": {
+        "tag": "v0.2.8",
+        "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+      },
+      "gameVersion": "01.00",
+      "device": {
+        "manufacturer": "samsung",
+        "model": "SM-S931B",
+        "socId": "sm8750",
+        "socName": "SM8750",
+        "gpu": "Unknown",
+        "androidVersion": "17",
+        "ramBucketGb": 12
+      },
+      "driver": {
+        "id": "turnip-1b594cbce6b01618",
+        "type": "turnip",
+        "name": "Turnip main 27.0-devel glibc (f2ccbe6)",
+        "version": "26.99.99",
+        "build": "1b594cbce6b01618"
+      },
+      "config": {
+        "requiredOverrides": {
+          "general.big_core_affinity": true,
+          "gpu.copy_gpu_buffers": true,
+          "gpu.dump_shaders": true,
+          "gpu.readbacks_mode": 0,
+          "vulkan.vkcrash_diagnostic_enabled": true
+        },
+        "driverId": "turnip-1b594cbce6b01618",
+        "guestBackend": "FEX",
+        "frameGenerationMode": "OFF",
+        "fexPreset": "SAFE",
+        "adrenoTurboMode": false,
+        "bigCoreAffinity": false,
+        "maliGpuOptimizations": false
+      },
+      "patches": [],
+      "performance": {
+        "nativeAverageFps": 27.71,
+        "nativeOnePercentLowFps": 9.31,
+        "outputAverageFps": null,
+        "testDurationSeconds": 298,
+        "framePacing": "severe-stutter"
+      },
+      "result": {
+        "summary": "FIFA 15: observed ingame during this test session. Measured native FPS: 27.7. Recorded duration: 298s.",
+        "notes": "",
+        "issues": []
+      },
+      "contributor": {
+        "publicId": "tester-d7b8637843f0",
+        "displayName": null
+      },
+      "provenance": {
+        "captureType": "app-captured",
+        "appBuild": "0.2.8"
+      },
+      "screenshots": [
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA00722/s_b3a76058819943efbf36ed0d67050be5/screenshots/01.webp",
+          "caption": "FIFA 15 — capture 1 · 2026-12-29T16:17:14.126Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA00722/s_b3a76058819943efbf36ed0d67050be5/screenshots/02.webp",
+          "caption": "FIFA 15 — capture 2 · 2026-12-29T16:18:36.018Z"
+        },
+        {
+          "url": "https://bachatas4.games/evidence/assets/CUSA00722/s_b3a76058819943efbf36ed0d67050be5/screenshots/03.webp",
+          "caption": "FIFA 15 — capture 3 · 2026-12-29T16:20:08.366Z"
+        }
+      ]
+    }
+  ]
+}
