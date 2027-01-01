@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_232c8c16972e48f98ccf4a1bddb79945",
+  "cusaId": "CUSA08251",
+  "testedAt": "2027-01-01T01:02:25.601812Z",
+  "status": "nothing",
+  "game": {
+    "version": "01.00",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.8",
+    "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+  },
+  "device": {
+    "manufacturer": "vivo",
+    "model": "I2501",
+    "socId": "sm8850",
+    "socName": "SM8850",
+    "gpu": "Unknown",
+    "androidVersion": "17",
+    "ramBucketGb": 16
+  },
+  "driver": {
+    "id": "turnip-77f4435ceb1944c3",
+    "type": "turnip",
+    "name": "Turnip gen8 v5",
+    "version": "26.2.99",
+    "build": "77f4435ceb1944c3",
+    "source": "JICA98/bachata-s4-drivers gen8-v5"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": true,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 1280,
+      "gpu.internal_screen_height": 720,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "general.big_core_affinity": true,
+      "gpu.readbacks_mode": 0
+    },
+    "driverId": "turnip-77f4435ceb1944c3",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "PERFORMANCE",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": true,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "PRO EVOLUTION SOCCER 2018: observed nothing during this test session. Measured native FPS: 60.2. Recorded duration: 257s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-451bf227e74e"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.8"
+  },
+  "performance": {
+    "nativeAverageFps": 60.17,
+    "testDurationSeconds": 257,
+    "framePacing": "smooth",
+    "nativeOnePercentLowFps": 60.14
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA08251/s_232c8c16972e48f98ccf4a1bddb79945/screenshots/01.webp",
+        "sha256": "8d9f8c0649c8027ffd75301422570eaca80f681c991c35f71739228faa824e99",
+        "caption": "PRO EVOLUTION SOCCER 2018 — capture 1 · 2027-01-01T01:02:25.478Z"
+      },
+      {
+        "path": "assets/CUSA08251/s_232c8c16972e48f98ccf4a1bddb79945/screenshots/02.webp",
+        "sha256": "8d9f8c0649c8027ffd75301422570eaca80f681c991c35f71739228faa824e99",
+        "caption": "PRO EVOLUTION SOCCER 2018 — capture 2 · 2027-01-01T01:03:31.406Z"
+      },
+      {
+        "path": "assets/CUSA08251/s_232c8c16972e48f98ccf4a1bddb79945/screenshots/03.webp",
+        "sha256": "8d9f8c0649c8027ffd75301422570eaca80f681c991c35f71739228faa824e99",
+        "caption": "PRO EVOLUTION SOCCER 2018 — capture 3 · 2027-01-01T01:04:33.570Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA08251/s_232c8c16972e48f98ccf4a1bddb79945/logs/01-application.log.gz",
+        "sha256": "22c57b9d46ef288aea172f4a1b14c0f5868e36ef9896fec2f0ef3824a0152d71",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA08251/s_232c8c16972e48f98ccf4a1bddb79945/logs/02-shadps4.log.gz",
+        "sha256": "65ee5a8484a0b6087db37ce4b2f0c0ee2f01cab7681bccab6912b6e9b7115c2c",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
