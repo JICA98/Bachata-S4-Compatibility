@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 2,
+  "reportId": "s_702d8c088fef442cb995514a78f8eedd",
+  "cusaId": "CUSA08798",
+  "testedAt": "2027-01-01T03:34:00.528596Z",
+  "status": "ingame",
+  "game": {
+    "version": "01.00",
+    "region": "Europe"
+  },
+  "release": {
+    "tag": "v0.2.8",
+    "commit": "6196df92e892d4bb4a1ce03d33a3043aaa89e335"
+  },
+  "device": {
+    "manufacturer": "samsung",
+    "model": "SM-S938B",
+    "socId": "sm8750",
+    "socName": "SM8750",
+    "gpu": "Unknown",
+    "androidVersion": "17",
+    "ramBucketGb": 12
+  },
+  "driver": {
+    "id": "turnip-ee5dda7a5c67966f",
+    "type": "turnip",
+    "name": "Turnip mojo-26.1 v2",
+    "version": "26.1.0",
+    "build": "ee5dda7a5c67966f",
+    "source": "JICA98/bachata-s4-drivers mojo-26.1-v2"
+  },
+  "config": {
+    "settings": {
+      "general.big_core_affinity": true,
+      "general.neo_mode": false,
+      "gpu.copy_gpu_buffers": false,
+      "gpu.dump_shaders": false,
+      "gpu.readbacks_mode": 0,
+      "gpu.vblank_frequency": 60,
+      "gpu.internal_screen_width": 960,
+      "gpu.internal_screen_height": 540,
+      "gpu.present_rb_swap": false,
+      "vulkan.vkcrash_diagnostic_enabled": false
+    },
+    "requiredOverrides": {
+      "general.big_core_affinity": true,
+      "gpu.readbacks_mode": 0,
+      "gpu.internal_screen_width": 960,
+      "gpu.internal_screen_height": 540
+    },
+    "driverId": "turnip-ee5dda7a5c67966f",
+    "guestBackend": "FEX",
+    "frameGenerationMode": "OFF",
+    "fexPreset": "PERFORMANCE",
+    "adrenoTurboMode": true,
+    "bigCoreAffinity": true,
+    "maliGpuOptimizations": false
+  },
+  "patches": [],
+  "result": {
+    "summary": "Darksiders III: observed ingame during this test session. Measured native FPS: 18.5. Recorded duration: 255s.",
+    "notes": "",
+    "issues": []
+  },
+  "contributor": {
+    "publicId": "tester-ca165444077d"
+  },
+  "provenance": {
+    "captureType": "app-captured",
+    "appBuild": "0.2.8"
+  },
+  "performance": {
+    "nativeAverageFps": 18.47,
+    "testDurationSeconds": 255,
+    "framePacing": "stuttery",
+    "nativeOnePercentLowFps": 9.1
+  },
+  "evidence": {
+    "screenshots": [
+      {
+        "path": "assets/CUSA08798/s_702d8c088fef442cb995514a78f8eedd/screenshots/01.webp",
+        "sha256": "40bd28078f52043c5565870dedc169f1653f7240342ca22ecd2541799623564b",
+        "caption": "Darksiders III — capture 1 · 2027-01-01T03:33:58.315Z"
+      },
+      {
+        "path": "assets/CUSA08798/s_702d8c088fef442cb995514a78f8eedd/screenshots/02.webp",
+        "sha256": "08402183fcde93be607d3b520ee5363aca4f09ca5727d253069b0c5d12602388",
+        "caption": "Darksiders III — capture 2 · 2027-01-01T03:35:00.067Z"
+      },
+      {
+        "path": "assets/CUSA08798/s_702d8c088fef442cb995514a78f8eedd/screenshots/03.webp",
+        "sha256": "756eb36300e283ab44126fa0c76fc96a178cb04af15f10f963558734be87745a",
+        "caption": "Darksiders III — capture 3 · 2027-01-01T03:36:04.763Z"
+      }
+    ],
+    "diagnostics": [
+      {
+        "path": "assets/CUSA08798/s_702d8c088fef442cb995514a78f8eedd/logs/01-application.log.gz",
+        "sha256": "19e9dab3cccae6cc07961a6059b051dcb58b21c3e0a0012a654c479a317937b4",
+        "label": "Bachata application log"
+      },
+      {
+        "path": "assets/CUSA08798/s_702d8c088fef442cb995514a78f8eedd/logs/02-shadps4.log.gz",
+        "sha256": "2c65e269a1232771b7950d96cc14bd95fb7f71aec1b1eb4b5efdfd82e0065622",
+        "label": "shadPS4 session log"
+      }
+    ]
+  }
+}
