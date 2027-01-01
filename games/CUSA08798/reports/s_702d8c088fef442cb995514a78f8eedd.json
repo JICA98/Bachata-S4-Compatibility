@@ -3,7 +3,7 @@
   "reportId": "s_702d8c088fef442cb995514a78f8eedd",
   "cusaId": "CUSA08798",
   "testedAt": "2027-01-01T03:34:00.528596Z",
-  "status": "boots",
+  "status": "ingame",
   "game": {
     "version": "01.00",
     "region": "Europe"
@@ -58,7 +58,7 @@
   },
   "patches": [],
   "result": {
-    "summary": "Darksiders III: observed boots during this test session. Measured native FPS: 18.5. Recorded duration: 255s.",
+    "summary": "Darksiders III: observed ingame during this test session. Measured native FPS: 18.5. Recorded duration: 255s.",
     "notes": "",
     "issues": []
   },
