@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T03:18:10Z",
+  "generatedAt": "2027-01-01T09:19:40Z",
   "currentRelease": "v0.2.8",
-  "gameCount": 152,
+  "gameCount": 153,
   "games": [
     {
       "cusaId": "CUSA00003",
@@ -2003,6 +2003,31 @@
       "thumbnail": "https://bachatas4.games/evidence/assets/CUSA08692/20260802T043608Z-v0-1-6-oneplus-13-snapdragon-8-elite-mesa-turnip-26-3-0-devel/screenshots/02.webp",
       "latestStatus": "ingame",
       "latestTestedAt": "2026-08-02T04:36:08Z"
+    },
+    {
+      "cusaId": "CUSA08798",
+      "title": "Darksiders III",
+      "general": {
+        "score": 75,
+        "status": "ingame",
+        "confidence": "low",
+        "reportCount": 1,
+        "testerCount": 1,
+        "deviceCount": 1,
+        "releaseTag": "v0.2.8",
+        "hasCurrentReports": true,
+        "performance": {
+          "min": 18.47,
+          "max": 18.47,
+          "average": 18.47,
+          "sampleCount": 1
+        }
+      },
+      "reportCount": 1,
+      "socCount": 1,
+      "thumbnail": "https://bachatas4.games/evidence/assets/CUSA08798/s_702d8c088fef442cb995514a78f8eedd/screenshots/03.webp",
+      "latestStatus": "ingame",
+      "latestTestedAt": "2027-01-01T03:34:00.528596Z"
     },
     {
       "cusaId": "CUSA08801",
